@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.ai/aifinalizesection/
 
 **Inheritance:** AiSection
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Methods**
 | **Name** | **Description** |

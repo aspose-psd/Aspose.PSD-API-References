@@ -1,7 +1,7 @@
 ---
 title: DataStreamSupporter Class
 type: docs
-weight: 1030
+weight: 1020
 url: /python-net/aspose.psd/datastreamsupporter/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/datastreamsupporter/
 
 **Inheritance:** DisposableObject
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

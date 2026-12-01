@@ -1,7 +1,7 @@
 ---
 title: Blend Class
 type: docs
-weight: 360
+weight: 350
 url: /python-net/aspose.psd/blend/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/blend/
 
 **Full Name:** aspose.psd.Blend
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

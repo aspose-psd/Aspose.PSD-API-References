@@ -1,7 +1,7 @@
 ---
 title: BlendRange Class
 type: docs
-weight: 140
+weight: 130
 url: /python-net/aspose.psd.fileformats.psd.layers/blendrange/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers/blendrange/
 
 **Full Name:** aspose.psd.fileformats.psd.layers.BlendRange
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

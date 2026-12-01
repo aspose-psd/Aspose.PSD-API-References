@@ -1,7 +1,7 @@
 ---
 title: Shape Class
 type: docs
-weight: 4020
+weight: 4010
 url: /python-net/aspose.psd/shape/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/shape/
 
 **Inheritance:** ObjectWithBounds
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

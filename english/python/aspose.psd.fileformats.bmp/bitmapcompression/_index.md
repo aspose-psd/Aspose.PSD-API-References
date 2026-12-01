@@ -11,7 +11,7 @@ Specifies different bitmap compression methods.
 
 **Full Name:** aspose.psd.fileformats.bmp.BitmapCompression
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

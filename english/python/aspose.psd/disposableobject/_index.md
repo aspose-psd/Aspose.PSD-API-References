@@ -1,7 +1,7 @@
 ---
 title: DisposableObject Class
 type: docs
-weight: 1080
+weight: 1070
 url: /python-net/aspose.psd/disposableobject/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/disposableobject/
 
 **Full Name:** aspose.psd.DisposableObject
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

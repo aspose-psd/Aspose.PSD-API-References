@@ -11,7 +11,7 @@ Represents multipage mode
 
 **Full Name:** aspose.psd.imageoptions.MultiPageMode
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

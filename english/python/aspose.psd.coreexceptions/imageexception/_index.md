@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.coreexceptions/imageexception/
 
 **Full Name:** aspose.psd.coreexceptions.ImageException
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

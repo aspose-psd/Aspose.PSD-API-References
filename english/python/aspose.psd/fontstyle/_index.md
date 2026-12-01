@@ -1,7 +1,7 @@
 ---
 title: FontStyle Enumeration
 type: docs
-weight: 5690
+weight: 5680
 url: /python-net/aspose.psd/fontstyle/
 ---
 
@@ -11,7 +11,7 @@ Specifies style information applied to text.
 
 **Full Name:** aspose.psd.FontStyle
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.shapes/curveshape/
 
 **Inheritance:** IOrderedShape, PolygonShape
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

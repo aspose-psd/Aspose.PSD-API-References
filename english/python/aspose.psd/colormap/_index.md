@@ -1,7 +1,7 @@
 ---
 title: ColorMap Class
 type: docs
-weight: 750
+weight: 740
 url: /python-net/aspose.psd/colormap/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/colormap/
 
 **Full Name:** aspose.psd.ColorMap
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

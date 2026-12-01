@@ -1,7 +1,7 @@
 ---
 title: ColorBlend Class
 type: docs
-weight: 690
+weight: 680
 url: /python-net/aspose.psd/colorblend/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/colorblend/
 
 **Full Name:** aspose.psd.ColorBlend
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

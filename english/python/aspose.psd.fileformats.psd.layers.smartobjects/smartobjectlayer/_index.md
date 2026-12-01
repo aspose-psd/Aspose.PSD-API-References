@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.smartobjects/smartobjectlayer
 
 **Inheritance:** IObjectWithBounds, IRasterImageArgb32PixelLoader, IRasterImageRawDataLoader, Layer
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

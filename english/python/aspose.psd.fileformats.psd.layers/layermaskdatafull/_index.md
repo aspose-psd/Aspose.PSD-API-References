@@ -1,7 +1,7 @@
 ---
 title: LayerMaskDataFull Class
 type: docs
-weight: 980
+weight: 970
 url: /python-net/aspose.psd.fileformats.psd.layers/layermaskdatafull/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers/layermaskdatafull/
 
 **Inheritance:** LayerMaskData
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

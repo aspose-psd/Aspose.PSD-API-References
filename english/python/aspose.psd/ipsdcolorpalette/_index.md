@@ -1,7 +1,7 @@
 ---
 title: IPsdColorPalette Class
 type: docs
-weight: 1990
+weight: 1980
 url: /python-net/aspose.psd/ipsdcolorpalette/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/ipsdcolorpalette/
 
 **Inheritance:** IColorPalette
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

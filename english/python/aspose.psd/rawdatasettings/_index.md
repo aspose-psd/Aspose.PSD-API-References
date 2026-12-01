@@ -1,7 +1,7 @@
 ---
 title: RawDataSettings Class
 type: docs
-weight: 3770
+weight: 3760
 url: /python-net/aspose.psd/rawdatasettings/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/rawdatasettings/
 
 **Full Name:** aspose.psd.RawDataSettings
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

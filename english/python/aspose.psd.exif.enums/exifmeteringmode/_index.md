@@ -11,7 +11,7 @@ exif metering mode enum.
 
 **Full Name:** aspose.psd.exif.enums.ExifMeteringMode
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.imageoptions/psdoptions/
 
 **Inheritance:** ImageOptionsBase
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -39,7 +39,7 @@ url: /python-net/aspose.psd.imageoptions/psdoptions/
 | refresh_image_preview_data | bool | r/w | Gets or sets a value indicating whether [refresh image preview data] - option used to maximize compatibility with another PSD image viewers.<br/>            Please note, text layers drawing to final layout is not supported for Compact Framework platform |
 | remove_global_text_engine_resource | bool | r/w | Gets or sets a value indicating whether - Remove the global text engine resource - Used for some text-layered psd files, in only case, when they can not be opened in Adobe Photoshop after processing (mostly for absent fonts text layers related).<br/>            After using this option, user need to Make next in opened in Photoshop file: Menu "Text" -&gt; "Process absent fonts". After that operation all text will appear again.<br/>            Please note, that this operation may cause some final layout changes. |
 | resolution_settings | [ResolutionSetting](/psd/python-net/aspose.psd/resolutionsetting) | r/w | Gets or sets the resolution settings. |
-| resources | [ResourceBlock[]](/psd/python-net/aspose.psd.fileformats.psd/resourceblock/) | r/w | Gets or sets the psd resources. |
+| resources | [ResourceBlock[]](/psd/python-net/aspose.psd.fileformats.psd/resourceblock/) | r/w | Gets or sets the psd resources.<br/>            <br/>            If value:<br/>            NULL - than save the original ImageResources (default behavior) <br/>            Not Empty - than save the resources passed into this property + [required resources]<br/>            Empty - than only [required resources] be saved. <br/>            <br/>            Required resources: ResolutionInfoResource, XmpResource |
 | source | [Source](/psd/python-net/aspose.psd/source) | r/w | Gets or sets the source to create image in. |
 | update_metadata | bool | r/w | Gets or sets a value indicating whether [update metadata].<br/>            If the value is true, the metadata will be updated while saving an image. |
 | vector_rasterization_options | [VectorRasterizationOptions](/psd/python-net/aspose.psd.imageoptions/vectorrasterizationoptions) | r/w | Gets or sets the vector rasterization options. |

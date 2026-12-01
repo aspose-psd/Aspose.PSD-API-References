@@ -33,8 +33,8 @@ The module is the core for nested modules and the most basic objects used for As
 | [FontSettings](/psd/python-net/aspose.psd/fontsettings/) | General PSD vector formats renderer font settings. |
 | [Graphics](/psd/python-net/aspose.psd/graphics/) | Represents the graphics according to the graphics engine used in the current assembly. |
 | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | Represents a series of connected lines and curves. This class cannot be inherited. |
-| [IAdvancedBufferProcessor](/psd/python-net/aspose.psd/iadvancedbufferprocessor/) | The advanced buffer processor. |
-| [IBufferProcessor](/psd/python-net/aspose.psd/ibufferprocessor/) | The buffer processor. |
+| [IAdvancedBufferProcessor](/psd/python-net/aspose.psd/iadvancedbufferprocessor/) |  |
+| [IBufferProcessor](/psd/python-net/aspose.psd/ibufferprocessor/) |  |
 | [IColorConverter](/psd/python-net/aspose.psd/icolorconverter/) | The color converter. |
 | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The color palette interface. |
 | [IImageCreator](/psd/python-net/aspose.psd/iimagecreator/) | The image creator. |

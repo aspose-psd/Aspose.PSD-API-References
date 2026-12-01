@@ -1,7 +1,7 @@
 ---
 title: Metered Class
 type: docs
-weight: 3030
+weight: 3020
 url: /python-net/aspose.psd/metered/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/metered/
 
 **Full Name:** aspose.psd.Metered
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

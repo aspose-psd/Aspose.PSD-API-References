@@ -1,7 +1,7 @@
 ---
 title: Source Class
 type: docs
-weight: 4210
+weight: 4200
 url: /python-net/aspose.psd/source/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/source/
 
 **Full Name:** aspose.psd.Source
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Methods**
 | **Name** | **Description** |

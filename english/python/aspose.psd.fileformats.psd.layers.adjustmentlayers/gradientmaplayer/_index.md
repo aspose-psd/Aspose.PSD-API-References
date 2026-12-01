@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.adjustmentlayers/gradientmapl
 
 **Inheritance:** IObjectWithBounds, IRasterImageArgb32PixelLoader, IRasterImageRawDataLoader, AdjustmentLayer
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
@@ -42,7 +42,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.adjustmentlayers/gradientmapl
 | fill_opacity | int | r/w |    |
 | filler | byte | r/w |    |
 | flags | [LayerFlags](/psd/python-net/aspose.psd.fileformats.psd.layers/layerflags) | r/w |    |
-| gradient_settings | [BaseGradientFillSettings](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/basegradientfillsettings/) | r/w | Gradient settings instance passed from GrdmResource instance. |
+| gradient_settings | [BaseGradientFillSettings](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/basegradientfillsettings/) | r/w | Gets or sets Gradient settings instance passed from GrdmResource instance. |
 | has_alpha | bool | r |    |
 | has_background_color | bool | r/w |    |
 | has_transparent_color | bool | r/w |    |

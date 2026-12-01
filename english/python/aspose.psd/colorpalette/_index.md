@@ -1,7 +1,7 @@
 ---
 title: ColorPalette Class
 type: docs
-weight: 800
+weight: 790
 url: /python-net/aspose.psd/colorpalette/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/colorpalette/
 
 **Inheritance:** IColorPalette
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |
