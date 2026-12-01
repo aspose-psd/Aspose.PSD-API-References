@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/vectorpathrecord/
 
 **Full Name:** aspose.psd.fileformats.core.vectorpaths.VectorPathRecord
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

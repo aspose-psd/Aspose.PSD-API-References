@@ -1,7 +1,7 @@
 ---
 title: Font Class
 type: docs
-weight: 1340
+weight: 1330
 url: /python-net/aspose.psd/font/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/font/
 
 **Full Name:** aspose.psd.Font
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

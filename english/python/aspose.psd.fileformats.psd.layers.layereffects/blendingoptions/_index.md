@@ -5,13 +5,13 @@ weight: 10
 url: /python-net/aspose.psd.fileformats.psd.layers.layereffects/blendingoptions/
 ---
 
-**Summary:** BlendingOptions. It's a wrapper for Lfx2Resource which provides api for layer effects
+**Summary:** BlendingOptions. It's a wrapper for BaseFxResource which provides api for layer effects
 
 **Module:** [aspose.psd.fileformats.psd.layers.layereffects](/psd/python-net/aspose.psd.fileformats.psd.layers.layereffects/)
 
 **Full Name:** aspose.psd.fileformats.psd.layers.layereffects.BlendingOptions
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

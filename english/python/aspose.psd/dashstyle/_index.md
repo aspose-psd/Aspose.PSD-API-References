@@ -1,7 +1,7 @@
 ---
 title: DashStyle Enumeration
 type: docs
-weight: 5380
+weight: 5370
 url: /python-net/aspose.psd/dashstyle/
 ---
 
@@ -11,7 +11,7 @@ Specifies the style of dashed lines drawn with a [Pen](/psd/python-net/aspose.ps
 
 **Full Name:** aspose.psd.DashStyle
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

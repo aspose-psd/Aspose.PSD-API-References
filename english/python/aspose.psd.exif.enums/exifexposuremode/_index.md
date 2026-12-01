@@ -11,7 +11,7 @@ exif exposure mode enum.
 
 **Full Name:** aspose.psd.exif.enums.ExifExposureMode
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

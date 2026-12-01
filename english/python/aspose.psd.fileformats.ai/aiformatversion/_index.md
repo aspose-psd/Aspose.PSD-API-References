@@ -11,7 +11,7 @@ The Adobe Illustrator Version
 
 **Full Name:** aspose.psd.fileformats.ai.AiFormatVersion
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/colorextensions/
 
 **Full Name:** aspose.psd.extensions.ColorExtensions
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Methods**
 | **Name** | **Description** |

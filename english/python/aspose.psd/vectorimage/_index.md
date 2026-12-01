@@ -1,7 +1,7 @@
 ---
 title: VectorImage Class
 type: docs
-weight: 4700
+weight: 4690
 url: /python-net/aspose.psd/vectorimage/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/vectorimage/
 
 **Inheritance:** IObjectWithBounds, IObjectWithSizeF, Image
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

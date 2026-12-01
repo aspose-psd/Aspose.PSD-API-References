@@ -1,7 +1,7 @@
 ---
 title: StreamContainer Class
 type: docs
-weight: 4230
+weight: 4220
 url: /python-net/aspose.psd/streamcontainer/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/streamcontainer/
 
 **Inheritance:** DisposableObject
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

@@ -1,7 +1,7 @@
 ---
 title: OpenTypeFontsCache Class
 type: docs
-weight: 3190
+weight: 3180
 url: /python-net/aspose.psd/opentypefontscache/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/opentypefontscache/
 
 **Full Name:** aspose.psd.OpenTypeFontsCache
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Methods**
 | **Name** | **Description** |

@@ -1,7 +1,7 @@
 ---
 title: RasterImage Class
 type: docs
-weight: 3740
+weight: 3730
 url: /python-net/aspose.psd/rasterimage/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/rasterimage/
 
 **Inheritance:** IObjectWithBounds, IRasterImageArgb32PixelLoader, IRasterImageRawDataLoader, Image
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

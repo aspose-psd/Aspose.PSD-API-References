@@ -1,7 +1,7 @@
 ---
 title: RectangleF Class
 type: docs
-weight: 3830
+weight: 3820
 url: /python-net/aspose.psd/rectanglef/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/rectanglef/
 
 **Full Name:** aspose.psd.RectangleF
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

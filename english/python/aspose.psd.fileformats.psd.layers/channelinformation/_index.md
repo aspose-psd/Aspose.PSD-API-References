@@ -1,7 +1,7 @@
 ---
 title: ChannelInformation Class
 type: docs
-weight: 230
+weight: 220
 url: /python-net/aspose.psd.fileformats.psd.layers/channelinformation/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers/channelinformation/
 
 **Full Name:** aspose.psd.fileformats.psd.layers.ChannelInformation
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

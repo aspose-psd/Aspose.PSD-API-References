@@ -13,13 +13,12 @@ url: /python-net/aspose.psd.fileformats.psd.layers.layerresources/ptflresource/
 
 **Inheritance:** FillLayerResource
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [PtFlResource()](#PtFlResource__1) | Initializes a new instance of the [PtFlResource](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/ptflresource/) class. |
-| [PtFlResource(pattern_name, pattern_id)](#PtFlResource_pattern_name_pattern_id_2) | Initializes a new instance of the [PtFlResource](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/ptflresource/) class. |
+| [PtFlResource(pattern_name, pattern_id)](#PtFlResource_pattern_name_pattern_id_1) | Initializes a new instance of the [PtFlResource](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/ptflresource/) class. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -43,16 +42,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.layerresources/ptflresource/
 | [save(stream_container, psd_version)](#save_stream_container_psd_version_1) | Saves the resource to the specified stream container. |
 
 
-### Constructor: PtFlResource() {#PtFlResource__1}
-
-
-```
- PtFlResource() 
-```
-
-Initializes a new instance of the [PtFlResource](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/ptflresource/) class.
-
-### Constructor: PtFlResource(pattern_name, pattern_id) {#PtFlResource_pattern_name_pattern_id_2}
+### Constructor: PtFlResource(pattern_name, pattern_id) {#PtFlResource_pattern_name_pattern_id_1}
 
 
 ```

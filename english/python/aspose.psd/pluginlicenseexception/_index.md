@@ -1,7 +1,7 @@
 ---
 title: PluginLicenseException Class
 type: docs
-weight: 3490
+weight: 3480
 url: /python-net/aspose.psd/pluginlicenseexception/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/pluginlicenseexception/
 
 **Full Name:** aspose.psd.PluginLicenseException
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.layerresources.typetoolinfost
 
 **Inheritance:** OSTypeStructure
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -26,8 +26,8 @@ url: /python-net/aspose.psd.fileformats.psd.layers.layerresources.typetoolinfost
 | key | int | r | Gets the structure key. |
 | key_name | [ClassID](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/classid) | r/w | Gets or sets the key name. |
 | length | int | r | Gets the [OSTypeStructure](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/ostypestructure/) length in bytes. |
-| path | string | r/w | Gets or sets the path. |
-| prefix | string | r/w | Gets or sets the path prefix. |
+| path | string | r/w | Gets or sets the path (for TypeTool path format). |
+| prefix | string | r/w | Gets or sets the legacy path prefix (for TypeTool path format). |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |

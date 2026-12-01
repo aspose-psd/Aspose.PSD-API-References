@@ -11,7 +11,7 @@ exif y cb cr positioning enum.
 
 **Full Name:** aspose.psd.exif.enums.ExifYCbCrPositioning
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

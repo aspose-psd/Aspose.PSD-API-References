@@ -1,7 +1,7 @@
 ---
 title: CmykColorHelper Class
 type: docs
-weight: 640
+weight: 630
 url: /python-net/aspose.psd/cmykcolorhelper/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/cmykcolorhelper/
 
 **Full Name:** aspose.psd.CmykColorHelper
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Methods**
 | **Name** | **Description** |

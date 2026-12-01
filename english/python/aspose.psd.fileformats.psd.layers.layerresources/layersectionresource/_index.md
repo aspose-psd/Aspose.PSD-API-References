@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.layerresources/layersectionre
 
 **Inheritance:** LayerResource
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -25,13 +25,13 @@ url: /python-net/aspose.psd.fileformats.psd.layers.layerresources/layersectionre
 | PSB_RESOURCE_SIGNATURE [static] | int | r | The PSB-specific resource signature. |
 | RESOURCE_SIGNATURE [static] | int | r | The common resource signature. |
 | TYPE_TOOL_KEY [static] | int | r | The type tool info key. |
-| blend_mode_key | [BlendMode](/psd/python-net/aspose.psd.fileformats.core.blending/blendmode/) | r/w | Gets or sets the blend mode key. |
+| blend_mode_key | [BlendMode](/psd/python-net/aspose.psd.fileformats.core.blending/blendmode/) | r/w |    |
 | key | int | r | Gets the layer resource key. |
 | length | int | r | Gets the layer resource length in bytes. |
 | psd_version | int | r | Gets the minimal psd version required for layer resource. 0 indicates no restrictions. |
-| section_type | [LayerSectionType](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/layersectiontype) | r/w | Gets or sets the section type. |
+| section_type | [LayerSectionType](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/layersectiontype) | r/w |    |
 | signature | int | r | Gets the signature. |
-| subtype | [LayerSectionSubtype](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/layersectionsubtype) | r/w | Gets or sets the subtype. |
+| subtype | [LayerSectionSubtype](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/layersectionsubtype) | r/w |    |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |

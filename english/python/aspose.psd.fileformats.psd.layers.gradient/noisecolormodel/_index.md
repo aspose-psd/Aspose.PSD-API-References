@@ -11,7 +11,7 @@ Color Model<br/>            When 'Gradient type' = 'Noise', we can assign 'Color
 
 **Full Name:** aspose.psd.fileformats.psd.layers.gradient.NoiseColorModel
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

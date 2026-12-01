@@ -1,7 +1,7 @@
 ---
 title: StringFormat Class
 type: docs
-weight: 4260
+weight: 4250
 url: /python-net/aspose.psd/stringformat/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/stringformat/
 
 **Inheritance:** DisposableObject
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

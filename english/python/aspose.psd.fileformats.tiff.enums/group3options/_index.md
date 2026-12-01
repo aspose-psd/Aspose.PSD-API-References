@@ -11,7 +11,7 @@ Options for CCITT Group 3/4 fax encoding.<br /><br/>            Possible values 
 
 **Full Name:** aspose.psd.fileformats.tiff.enums.Group3Options
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.layerresources/pattresourceda
 
 **Full Name:** aspose.psd.fileformats.psd.layers.layerresources.PattResourceData
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -32,7 +32,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.layerresources/pattresourceda
 | **Name** | **Description** |
 | :- | :- |
 | [save(stream_container)](#save_stream_container_1) | Saves the pattern data. |
-| [set_pattern(pixels, bounds)](#set_pattern_pixels_bounds_2) | Sets the pattern. |
+| [set_pattern(pixels, bounds)](#set_pattern_pixels_bounds_2) | Sets the pattern pixel buffer and target size, updates [PattResourceData.width](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/pattresourcedata/) / [PattResourceData.height](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/pattresourcedata/),<br/>            and stores the data for saving using the default compression mode (0). |
 
 
 ### Constructor: PattResourceData() {#PattResourceData__1}
@@ -66,12 +66,12 @@ Saves the pattern data.
  set_pattern(pixels, bounds) 
 ```
 
-Sets the pattern.
+Sets the pattern pixel buffer and target size, updates [PattResourceData.width](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/pattresourcedata/) / [PattResourceData.height](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/pattresourcedata/),<br/>            and stores the data for saving using the default compression mode (0).
 
 **Parameters:**
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixels | int | The pixels. |
-| bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The bounds. |
+| pixels | int | 32-bit pixels in <c>0xAARRGGBB</c> format. |
+| bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle) | Pixel bounds of the pattern. |
 

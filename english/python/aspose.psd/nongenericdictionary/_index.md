@@ -1,7 +1,7 @@
 ---
 title: NonGenericDictionary Class
 type: docs
-weight: 3110
+weight: 3100
 url: /python-net/aspose.psd/nongenericdictionary/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/nongenericdictionary/
 
 **Full Name:** aspose.psd.NonGenericDictionary
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

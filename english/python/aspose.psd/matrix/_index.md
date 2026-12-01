@@ -1,7 +1,7 @@
 ---
 title: Matrix Class
 type: docs
-weight: 3000
+weight: 2990
 url: /python-net/aspose.psd/matrix/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/matrix/
 
 **Full Name:** aspose.psd.Matrix
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

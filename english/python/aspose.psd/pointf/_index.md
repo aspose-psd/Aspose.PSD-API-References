@@ -1,7 +1,7 @@
 ---
 title: PointF Class
 type: docs
-weight: 3550
+weight: 3540
 url: /python-net/aspose.psd/pointf/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/pointf/
 
 **Full Name:** aspose.psd.PointF
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

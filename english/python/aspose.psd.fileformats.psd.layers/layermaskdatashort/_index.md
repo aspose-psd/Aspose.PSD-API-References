@@ -1,11 +1,11 @@
 ---
 title: LayerMaskDataShort Class
 type: docs
-weight: 990
+weight: 980
 url: /python-net/aspose.psd.fileformats.psd.layers/layermaskdatashort/
 ---
 
-**Summary:** Defines the LayerMaskDataShort class which contains information about the mask data in the PSD file layer<br/>            when the layer has only raster or vector mask but not both. Otherwise, a [LayerMaskDataFull](/psd/python-net/aspose.psd.fileformats.psd.layers/layermaskdatafull/) is used.<br/>            If the layer has only a raster mask the ImageData contains the raster mask data bytes.<br/>            If the layer has only a vector mask the ImageData contains the vector mask rasterized (cached) data bytes.<br/>            The [LayerMaskData.image_data](/psd/python-net/aspose.psd.fileformats.psd.layers/layermaskdata/) bytes length should be equal Width * Height of [LayerMaskData.mask_rectangle](/psd/python-net/aspose.psd.fileformats.psd.layers/layermaskdata/) properties.
+**Summary:** Defines the LayerMaskDataShort class which contains information about the mask data in the PSD file layer<br/>            when the layer has only raster or vector mask but not both. Otherwise, a [LayerMaskDataFull](/psd/python-net/aspose.psd.fileformats.psd.layers/layermaskdatafull/) is used.<br/>            If the layer has only a raster mask the ImageData contains the raster mask data bytes.<br/>            If the layer has only a vector mask the ImageData contains the vector mask rasterized (cached) data bytes.<br/>            The [None](/psd/python-net/aspose.psd.fileformats.psd.layers/layermaskdata/) bytes length should be equal Width * Height of [LayerMaskData.mask_rectangle](/psd/python-net/aspose.psd.fileformats.psd.layers/layermaskdata/) properties.
 
 **Module:** [aspose.psd.fileformats.psd.layers](/psd/python-net/aspose.psd.fileformats.psd.layers/)
 
@@ -13,12 +13,12 @@ url: /python-net/aspose.psd.fileformats.psd.layers/layermaskdatashort/
 
 **Inheritance:** LayerMaskData
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [LayerMaskDataShort()](#LayerMaskDataShort__1) | Initializes a new instance of the LayerMaskDataShort class |
+| [LayerMaskDataShort()](#LayerMaskDataShort__1) | Initializes a new instance of the [LayerMaskDataShort](/psd/python-net/aspose.psd.fileformats.psd.layers/layermaskdatashort/) class. |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -41,5 +41,5 @@ url: /python-net/aspose.psd.fileformats.psd.layers/layermaskdatashort/
  LayerMaskDataShort() 
 ```
 
-Initializes a new instance of the LayerMaskDataShort class
+Initializes a new instance of the [LayerMaskDataShort](/psd/python-net/aspose.psd.fileformats.psd.layers/layermaskdatashort/) class.
 

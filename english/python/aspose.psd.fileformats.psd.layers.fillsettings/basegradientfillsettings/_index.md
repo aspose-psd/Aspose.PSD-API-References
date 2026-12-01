@@ -5,7 +5,7 @@ weight: 20
 url: /python-net/aspose.psd.fileformats.psd.layers.fillsettings/basegradientfillsettings/
 ---
 
-**Summary:** Base gradient definition class. It contains common properties for both types of gradient (Solid and Noise).
+**Summary:** 
 
 **Module:** [aspose.psd.fileformats.psd.layers.fillsettings](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/)
 
@@ -13,24 +13,24 @@ url: /python-net/aspose.psd.fileformats.psd.layers.fillsettings/basegradientfill
 
 **Inheritance:** IFillSettings, IGradientFillSettings, BaseFillSettings
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | align_with_layer | bool | r/w | Gets or sets a value indicating whether [align with layer]. |
 | angle | double | r/w | Gets or sets the angle. |
-| color | [Color](/psd/python-net/aspose.psd/color) | r/w | Gets or sets the color. |
-| color_points | [IGradientColorPoint[]](/psd/python-net/aspose.psd.fileformats.psd.layers/igradientcolorpoint) | r/w | Gets or sets the color points. |
-| dither | bool | r/w | Gets or sets a value indicating whether this [BaseGradientFillSettings](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/basegradientfillsettings/) is dither. |
-| fill_type | [FillType](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/filltype) | r | The fill type. |
-| gradient_mode | [GradientKind](/psd/python-net/aspose.psd.fileformats.psd.layers.gradient/gradientkind/) | r | Gets the mode for this gradient.<br/>            Determines 'Gradient Type' = 'Solid/Noise' (0/1). |
-| gradient_name | string | r/w | Gets or sets the name of the gradient. |
+| color | [Color](/psd/python-net/aspose.psd/color) | r/w |    |
+| color_points | [IGradientColorPoint[]](/psd/python-net/aspose.psd.fileformats.psd.layers/igradientcolorpoint) | r/w |    |
+| dither | bool | r/w | Gets or sets a value indicating whether this [IGradientFillSettings](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/igradientfillsettings/) is dither. |
+| fill_type | [FillType](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/filltype) | r | Gets the type of the fill. |
+| gradient_mode | [GradientKind](/psd/python-net/aspose.psd.fileformats.psd.layers.gradient/gradientkind/) | r/w |    |
+| gradient_name | string | r/w |    |
 | gradient_type | [GradientType](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/gradienttype) | r/w | Gets or sets the type of the gradient. |
-| horizontal_offset | double | r/w | Gets or sets the horizontal offset in percentage. |
-| reverse | bool | r/w | Gets or sets a value indicating whether this [BaseGradientFillSettings](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/basegradientfillsettings/) is reverse. |
-| scale | int | r/w | Gets or sets the scale. |
-| transparency_points | [IGradientTransparencyPoint[]](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/igradienttransparencypoint) | r/w | Gets or sets the transparency points. |
-| vertical_offset | double | r/w | Gets or sets the vertical offset in percentage. |
+| horizontal_offset | double | r/w | Gets or sets the horizontal offset. |
+| reverse | bool | r/w | Gets or sets a value indicating whether this [IGradientFillSettings](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/igradientfillsettings/) is reverse. |
+| scale | int | r/w | Gets or sets the normalized gradient scale (in percent). |
+| transparency_points | [IGradientTransparencyPoint[]](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/igradienttransparencypoint) | r/w |    |
+| vertical_offset | double | r/w | Gets or sets the vertical offset. |
 
 

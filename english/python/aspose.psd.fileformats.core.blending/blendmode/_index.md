@@ -11,7 +11,7 @@ The layer blend mode.
 
 **Full Name:** aspose.psd.fileformats.core.blending.BlendMode
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

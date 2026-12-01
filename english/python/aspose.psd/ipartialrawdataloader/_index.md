@@ -1,7 +1,7 @@
 ---
 title: IPartialRawDataLoader Class
 type: docs
-weight: 1940
+weight: 1930
 url: /python-net/aspose.psd/ipartialrawdataloader/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/ipartialrawdataloader/
 
 **Full Name:** aspose.psd.IPartialRawDataLoader
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Methods**
 | **Name** | **Description** |

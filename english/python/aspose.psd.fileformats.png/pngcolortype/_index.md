@@ -11,7 +11,7 @@ Represents the PNG image color type.
 
 **Full Name:** aspose.psd.fileformats.png.PngColorType
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

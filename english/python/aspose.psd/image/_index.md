@@ -1,7 +1,7 @@
 ---
 title: Image Class
 type: docs
-weight: 2170
+weight: 2160
 url: /python-net/aspose.psd/image/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/image/
 
 **Inheritance:** IObjectWithBounds, DataStreamSupporter
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
