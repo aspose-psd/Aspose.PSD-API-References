@@ -2,6 +2,9 @@
 title: Familia de productos Aspose.PSD
 additionalTitle: Referencias de la API de Aspose
 type: docs
+layout: family
+family: psd
+family_translated: [net]
 weight: 10
 url: /es/
 keywords: Biblioteca Photoshop C#, API Java de Photoshop
