@@ -3,7 +3,7 @@ title: LoadOptions.UseIccProfileConversion
 second_title: Aspose.PSD for .NET API Reference
 description: LoadOptions property. Gets or sets a value indicating whether ICC profile conversion should be applied
 type: docs
-weight: 60
+weight: 70
 url: /net/aspose.psd/loadoptions/useiccprofileconversion/
 ---
 {{< psd/tize >}}

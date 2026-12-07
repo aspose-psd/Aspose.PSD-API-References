@@ -13,6 +13,7 @@ The namespace contains exceptions thrown by any of the core PSD components.
 
 | Class | Description |
 | --- | --- |
+| [CancelRequestedException](./cancelrequestedexception/) | Occurs when a cancellation requested using CancelToken |
 | [CompressorException](./compressorexception/) | The compressor exception. |
 | [DataMissmatchError](./datamissmatcherror/) | Data mismatch exception class |
 | [FrameworkException](./frameworkexception/) | The PSD framework exception. This class is a core class for all Aspose.PSD exceptions. Introduced to discriminate between the exceptions thrown by the Aspose.PSD engine and all other exception types. |

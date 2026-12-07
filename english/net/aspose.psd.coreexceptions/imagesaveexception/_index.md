@@ -3,7 +3,7 @@ title: Class ImageSaveException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.ImageSaveException class. The image save exception. Occurs during image saving
 type: docs
-weight: 630
+weight: 650
 url: /net/aspose.psd.coreexceptions/imagesaveexception/
 ---
 {{< psd/tize >}}

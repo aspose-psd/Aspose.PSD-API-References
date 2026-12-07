@@ -3,7 +3,7 @@ title: Class PsdLoadOptions
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ImageLoadOptions.PsdLoadOptions class. Psd load options
 type: docs
-weight: 5280
+weight: 5300
 url: /net/aspose.psd.imageloadoptions/psdloadoptions/
 ---
 {{< psd/tize >}}
@@ -28,6 +28,7 @@ public class PsdLoadOptions : LoadOptions
 | [AllowNonChangedLayerRepaint](../../aspose.psd.imageloadoptions/psdloadoptions/allownonchangedlayerrepaint/) { get; set; } | Gets or sets whether to preserve original layer pixels during rendering if the layer has not been modified. |
 | [AllowWarpRepaint](../../aspose.psd.imageloadoptions/psdloadoptions/allowwarprepaint/) { get; set; } | Gets or sets whether to save with the rendered image, with or without a warp transform. |
 | [BufferSizeHint](../../aspose.psd/loadoptions/buffersizehint/) { get; set; } | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [CancelToken](../../aspose.psd/loadoptions/canceltoken/) { get; set; } | Gets or sets the [`CancelToken`](../../aspose.psd/loadoptions/canceltoken/) used to cancel load operations. This token is not serialized. |
 | [DataBackgroundColor](../../aspose.psd/loadoptions/databackgroundcolor/) { get; set; } | Gets or sets the [`Image`](../../aspose.psd/image/) background [`Color`](../../aspose.psd/color/). |
 | [DataRecoveryMode](../../aspose.psd/loadoptions/datarecoverymode/) { get; set; } | Gets or sets the data recovery mode. |
 | [IgnoreAlphaChannel](../../aspose.psd.imageloadoptions/psdloadoptions/ignorealphachannel/) { get; set; } | Gets or sets a value indicating whether [ignore alpha channel]. |

@@ -3,7 +3,7 @@ title: Enum LayerEffectsTypes
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Psd.Layers.LayerEffects.LayerEffectsTypes enum. Layer blending effects
 type: docs
-weight: 2370
+weight: 2390
 url: /net/aspose.psd.fileformats.psd.layers.layereffects/layereffectstypes/
 ---
 {{< psd/tize >}}

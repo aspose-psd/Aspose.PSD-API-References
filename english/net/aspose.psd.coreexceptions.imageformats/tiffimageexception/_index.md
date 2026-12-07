@@ -3,7 +3,7 @@ title: Class TiffImageException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.ImageFormats.TiffImageException class. The Tiff image exception
 type: docs
-weight: 610
+weight: 630
 url: /net/aspose.psd.coreexceptions.imageformats/tiffimageexception/
 ---
 {{< psd/tize >}}

@@ -3,7 +3,7 @@ title: Class ReferenceStructure
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Psd.Layers.LayerResources.TypeToolInfoStructures.ReferenceStructure class. The reference structure
 type: docs
-weight: 3650
+weight: 3670
 url: /net/aspose.psd.fileformats.psd.layers.layerresources.typetoolinfostructures/referencestructure/
 ---
 {{< psd/tize >}}

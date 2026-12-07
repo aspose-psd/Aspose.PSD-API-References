@@ -3,7 +3,7 @@ title: Class LimitMemoryException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.LimitMemoryException class. The limit memory exception. Occurs when memory usage should be reduced
 type: docs
-weight: 650
+weight: 670
 url: /net/aspose.psd.coreexceptions/limitmemoryexception/
 ---
 {{< psd/tize >}}

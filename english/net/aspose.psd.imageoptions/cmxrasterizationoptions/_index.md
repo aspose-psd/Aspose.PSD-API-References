@@ -3,7 +3,7 @@ title: Class CmxRasterizationOptions
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ImageOptions.CmxRasterizationOptions class. the CMX exporter options
 type: docs
-weight: 5320
+weight: 5340
 url: /net/aspose.psd.imageoptions/cmxrasterizationoptions/
 ---
 {{< psd/tize >}}
@@ -29,6 +29,7 @@ public class CmxRasterizationOptions : VectorRasterizationOptions
 | [BorderX](../../aspose.psd.imageoptions/vectorrasterizationoptions/borderx/) { get; set; } | Gets or sets the border X. |
 | [BorderY](../../aspose.psd.imageoptions/vectorrasterizationoptions/bordery/) { get; set; } | Gets or sets the border Y. |
 | [BufferSizeHint](../../aspose.psd/imageoptionsbase/buffersizehint/) { get; set; } | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [CancelToken](../../aspose.psd/imageoptionsbase/canceltoken/) { get; set; } | Gets or sets the [`CancelToken`](../../aspose.psd/imageoptionsbase/canceltoken/) used to cancel image creation operations. This token is not serialized. |
 | [CenterDrawing](../../aspose.psd.imageoptions/vectorrasterizationoptions/centerdrawing/) { get; set; } | Gets or sets a value indicating whether center drawing. |
 | virtual [DefaultReplacementFont](../../aspose.psd/imageoptionsbase/defaultreplacementfont/) { get; set; } | Gets or sets the default replacement font (font that will be used to draw text when exporting to raster, if existing layer font in PSD file is not presented in system). To take proper name of default font can be used next code snippet: System.Drawing.Text.InstalledFontCollection col = new System.Drawing.Text.InstalledFontCollection(); System.Drawing.FontFamily[] families = col.Families; string defaultFontName = families[0].Name; PsdLoadOptions psdLoadOptions = new PsdLoadOptions() { DefaultReplacementFont = defaultFontName }); |
 | [Disposed](../../aspose.psd/disposableobject/disposed/) { get; } | Gets a value indicating whether this instance is disposed. |

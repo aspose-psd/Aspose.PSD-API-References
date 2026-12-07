@@ -3,7 +3,7 @@ title: Class ColorMap
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ColorMap class. Defines a map for converting colors. Several methods of the ImageAttributes class adjust image colors by using a colorremap table which is an array of ColorMap structures. Not inheritable
 type: docs
-weight: 340
+weight: 350
 url: /net/aspose.psd/colormap/
 ---
 {{< psd/tize >}}

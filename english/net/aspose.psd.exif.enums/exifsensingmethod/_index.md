@@ -3,7 +3,7 @@ title: Enum ExifSensingMethod
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Exif.Enums.ExifSensingMethod enum. exif sensing method enum
 type: docs
-weight: 950
+weight: 970
 url: /net/aspose.psd.exif.enums/exifsensingmethod/
 ---
 {{< psd/tize >}}

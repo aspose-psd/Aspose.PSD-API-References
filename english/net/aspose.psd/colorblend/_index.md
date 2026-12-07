@@ -3,7 +3,7 @@ title: Class ColorBlend
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ColorBlend class. Defines arrays of colors and positions used for interpolating color blending in a multicolor gradient. This class cannot be inherited
 type: docs
-weight: 310
+weight: 320
 url: /net/aspose.psd/colorblend/
 ---
 {{< psd/tize >}}

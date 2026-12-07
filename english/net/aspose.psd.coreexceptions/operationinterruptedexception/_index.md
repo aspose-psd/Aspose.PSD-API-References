@@ -3,7 +3,7 @@ title: Class OperationInterruptedException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.OperationInterruptedException class. Occurs when an operation is interrupted
 type: docs
-weight: 660
+weight: 680
 url: /net/aspose.psd.coreexceptions/operationinterruptedexception/
 ---
 {{< psd/tize >}}

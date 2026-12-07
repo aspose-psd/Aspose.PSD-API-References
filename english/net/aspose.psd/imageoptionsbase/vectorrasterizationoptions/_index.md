@@ -3,7 +3,7 @@ title: ImageOptionsBase.VectorRasterizationOptions
 second_title: Aspose.PSD for .NET API Reference
 description: ImageOptionsBase property. Gets or sets the vector rasterization options
 type: docs
-weight: 90
+weight: 100
 url: /net/aspose.psd/imageoptionsbase/vectorrasterizationoptions/
 ---
 {{< psd/tize >}}

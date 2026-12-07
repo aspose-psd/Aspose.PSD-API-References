@@ -3,7 +3,7 @@ title: Class PsdImageException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.ImageFormats.PsdImageException class. The psd image exception
 type: docs
-weight: 590
+weight: 610
 url: /net/aspose.psd.coreexceptions.imageformats/psdimageexception/
 ---
 {{< psd/tize >}}

@@ -3,7 +3,7 @@ title: Enum CompositingQuality
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CompositingQuality enum. Specifies the quality level to use during compositing
 type: docs
-weight: 420
+weight: 430
 url: /net/aspose.psd/compositingquality/
 ---
 {{< psd/tize >}}

@@ -3,7 +3,7 @@ title: Enum CompressionMethod
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Psd.CompressionMethod enum. Defines the compression method used for image data
 type: docs
-weight: 1630
+weight: 1650
 url: /net/aspose.psd.fileformats.psd/compressionmethod/
 ---
 {{< psd/tize >}}

@@ -3,7 +3,7 @@ title: Class CmykColorHelper
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CmykColorHelper class. Helper methods to work with CMYK color presented as a signed 32bit integer value. Provides the similar API as the CmykColor struct. Its more lightweight because CMYK color is presented just as Int32 rather than structure with internal fields. Please prefer to use static methods of this class when possible instead of the deprecated CmykColor struct
 type: docs
-weight: 280
+weight: 290
 url: /net/aspose.psd/cmykcolorhelper/
 ---
 {{< psd/tize >}}

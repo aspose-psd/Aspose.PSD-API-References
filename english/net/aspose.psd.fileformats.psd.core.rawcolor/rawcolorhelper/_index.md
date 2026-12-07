@@ -3,7 +3,7 @@ title: Class RawColorHelper
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Psd.Core.RawColor.RawColorHelper class. Raw Color Helper Class helps to create RawColor faster using predefined channel metadata
 type: docs
-weight: 1660
+weight: 1680
 url: /net/aspose.psd.fileformats.psd.core.rawcolor/rawcolorhelper/
 ---
 {{< psd/tize >}}

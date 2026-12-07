@@ -3,7 +3,7 @@ title: Class BevelEmbossEffect
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Psd.Layers.LayerEffects.BevelEmbossEffect class. Represents the Adobe Photoshop bevel and emboss layer effect
 type: docs
-weight: 2290
+weight: 2310
 url: /net/aspose.psd.fileformats.psd.layers.layereffects/bevelembosseffect/
 ---
 {{< psd/tize >}}
@@ -29,6 +29,28 @@ public class BevelEmbossEffect : ILayerEffect
 | Name | Description |
 | --- | --- |
 | [GetEffectBounds](../../aspose.psd.fileformats.psd.layers.layereffects/bevelembosseffect/geteffectbounds/)(Rectangle, int) | Calculates the bounds of the pixels affected by the effect based on the layer bounds and global lighting angle. |
+
+## Examples
+
+The following code demonstrates the BevelEmboss effect.
+
+```csharp
+[C#]
+
+string sourceFile = "file.psd";
+string outputFilePng = "output.png";
+
+using (var psdImage = (PsdImage)Image.Load(sourceFile, new PsdLoadOptions { LoadEffectsResource = true }))
+{
+    var bevelEmbossEffect = psdImage.Layers[1].BlendingOptions.Effects[0] as BevelEmbossEffect;
+
+    bevelEmbossEffect.Opacity = 0;
+    bevelEmbossEffect.BlendMode = BlendMode.DarkerColor;
+
+    var imageOptions = new PsdOptions(psdImage);
+    psdImage.Save(outputFilePng, new PngOptions { ColorType = PngColorType.TruecolorWithAlpha });
+}
+```
 
 ### See Also
 

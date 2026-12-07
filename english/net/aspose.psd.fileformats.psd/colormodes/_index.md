@@ -3,7 +3,7 @@ title: Enum ColorModes
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Psd.ColorModes enum. Represents the psd file format color modes
 type: docs
-weight: 1620
+weight: 1640
 url: /net/aspose.psd.fileformats.psd/colormodes/
 ---
 {{< psd/tize >}}

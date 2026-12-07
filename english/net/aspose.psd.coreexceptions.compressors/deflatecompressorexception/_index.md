@@ -3,7 +3,7 @@ title: Class DeflateCompressorException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.Compressors.DeflateCompressorException class. The Deflate compressor exception
 type: docs
-weight: 440
+weight: 460
 url: /net/aspose.psd.coreexceptions.compressors/deflatecompressorexception/
 ---
 {{< psd/tize >}}

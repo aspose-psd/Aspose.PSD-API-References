@@ -3,7 +3,7 @@ title: Class Jpeg2000Options
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ImageOptions.Jpeg2000Options class. The Jpeg2000 file format options
 type: docs
-weight: 5350
+weight: 5370
 url: /net/aspose.psd.imageoptions/jpeg2000options/
 ---
 {{< psd/tize >}}
@@ -27,6 +27,7 @@ public class Jpeg2000Options : ImageOptionsBase
 | Name | Description |
 | --- | --- |
 | [BufferSizeHint](../../aspose.psd/imageoptionsbase/buffersizehint/) { get; set; } | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [CancelToken](../../aspose.psd/imageoptionsbase/canceltoken/) { get; set; } | Gets or sets the [`CancelToken`](../../aspose.psd/imageoptionsbase/canceltoken/) used to cancel image creation operations. This token is not serialized. |
 | [Codec](../../aspose.psd.imageoptions/jpeg2000options/codec/) { get; set; } | Gets or sets the JPEG2000 codec |
 | [Comments](../../aspose.psd.imageoptions/jpeg2000options/comments/) { get; set; } | Gets or sets the Jpeg comment markers. |
 | [CompressionRatios](../../aspose.psd.imageoptions/jpeg2000options/compressionratios/) { get; set; } | Gets or sets the Array of compression ratio. Different compression ratios for successive layers. The rate specified for each quality level is the desired compression factor. Decreasing ratios required. |

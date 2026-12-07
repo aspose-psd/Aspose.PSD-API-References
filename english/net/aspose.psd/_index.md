@@ -18,6 +18,7 @@ The namespace is the core for nested namespaces and the most basic objects used 
 | [Brush](./brush/) | The base brush class. |
 | [BuildVersionInfo](./buildversioninfo/) | Contains the current build version information. |
 | [Cache](./cache/) | Contains cache settings. |
+| [CancelToken](./canceltoken/) | A lightweight cancellation token implementation used throughout the library. Used for support of .NET Framework 2.0, Python and Java It provides a subset of the functionality of !:System.Threading.CancellationToken. |
 | [CmykColorHelper](./cmykcolorhelper/) | Helper methods to work with CMYK color presented as a signed 32-bit integer value. Provides the similar API as the [`CmykColor`](../aspose.psd/cmykcolor/) struct. It's more lightweight because CMYK color is presented just as Int32 rather than structure with internal fields. Please prefer to use static methods of this class when possible instead of the deprecated [`CmykColor`](../aspose.psd/cmykcolor/) struct. |
 | [ColorBlend](./colorblend/) | Defines arrays of colors and positions used for interpolating color blending in a multicolor gradient. This class cannot be inherited. |
 | [ColorMap](./colormap/) | Defines a map for converting colors. Several methods of the [`ImageAttributes`](../aspose.psd/imageattributes/) class adjust image colors by using a color-remap table, which is an array of [`ColorMap`](../aspose.psd/colormap/) structures. Not inheritable. |

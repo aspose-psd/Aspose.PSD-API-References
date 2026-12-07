@@ -3,7 +3,7 @@ title: Class JpegOptions
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ImageOptions.JpegOptions class. The jpeg file format create options
 type: docs
-weight: 5360
+weight: 5380
 url: /net/aspose.psd.imageoptions/jpegoptions/
 ---
 {{< psd/tize >}}
@@ -28,6 +28,7 @@ public class JpegOptions : ImageOptionsBase
 | --- | --- |
 | [BitsPerChannel](../../aspose.psd.imageoptions/jpegoptions/bitsperchannel/) { get; set; } | Gets or sets bits per channel for lossless jpeg image. Now we support from 2 to 8 bits per channel. |
 | [BufferSizeHint](../../aspose.psd/imageoptionsbase/buffersizehint/) { get; set; } | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [CancelToken](../../aspose.psd/imageoptionsbase/canceltoken/) { get; set; } | Gets or sets the [`CancelToken`](../../aspose.psd/imageoptionsbase/canceltoken/) used to cancel image creation operations. This token is not serialized. |
 | [CmykColorProfile](../../aspose.psd.imageoptions/jpegoptions/cmykcolorprofile/) { get; set; } | The destination CMYK color profile for CMYK jpeg images. Use for saving images. Must be in pair with RGBColorProfile for correct color conversion. |
 | [ColorType](../../aspose.psd.imageoptions/jpegoptions/colortype/) { get; set; } | Gets or sets the color type for jpeg image. |
 | [Comment](../../aspose.psd.imageoptions/jpegoptions/comment/) { get; set; } | Gets or sets the jpeg file comment. |

@@ -3,7 +3,7 @@ title: Enum ExifGPSAltitudeRef
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Exif.Enums.ExifGPSAltitudeRef enum. exif gps altitude ref enum
 type: docs
-weight: 880
+weight: 900
 url: /net/aspose.psd.exif.enums/exifgpsaltituderef/
 ---
 {{< psd/tize >}}

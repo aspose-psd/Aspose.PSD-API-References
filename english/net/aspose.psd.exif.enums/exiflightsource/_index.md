@@ -3,7 +3,7 @@ title: Enum ExifLightSource
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Exif.Enums.ExifLightSource enum. The exif light source
 type: docs
-weight: 900
+weight: 920
 url: /net/aspose.psd.exif.enums/exiflightsource/
 ---
 {{< psd/tize >}}

@@ -3,7 +3,7 @@ title: ImageOptionsBase.XmpData
 second_title: Aspose.PSD for .NET API Reference
 description: ImageOptionsBase property. Gets or sets the XMP metadata container
 type: docs
-weight: 100
+weight: 110
 url: /net/aspose.psd/imageoptionsbase/xmpdata/
 ---
 {{< psd/tize >}}

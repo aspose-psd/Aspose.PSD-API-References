@@ -3,7 +3,7 @@ title: Enum CharacterSet
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CharacterSet enum. Represents the character set used
 type: docs
-weight: 260
+weight: 270
 url: /net/aspose.psd/characterset/
 ---
 {{< psd/tize >}}
