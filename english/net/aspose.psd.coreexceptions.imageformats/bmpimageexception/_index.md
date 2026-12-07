@@ -3,7 +3,7 @@ title: Class BmpImageException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.ImageFormats.BmpImageException class. The bmp image exception
 type: docs
-weight: 510
+weight: 530
 url: /net/aspose.psd.coreexceptions.imageformats/bmpimageexception/
 ---
 {{< psd/tize >}}

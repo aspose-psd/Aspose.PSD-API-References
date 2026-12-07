@@ -3,7 +3,7 @@ title: Class ColorTranslator
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ColorTranslator class. Translates colors to and from GDI Color structures. This class cannot be inherited
 type: docs
-weight: 400
+weight: 410
 url: /net/aspose.psd/colortranslator/
 ---
 {{< psd/tize >}}

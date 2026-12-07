@@ -3,7 +3,7 @@ title: Class ColorMatrix
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ColorMatrix class. Defines a 5 x 5 matrix that contains the coordinates for the RGBA space. Several methods of the ImageAttributes class adjust image colors by using a color matrix. This class cannot be inherited
 type: docs
-weight: 350
+weight: 360
 url: /net/aspose.psd/colormatrix/
 ---
 {{< psd/tize >}}

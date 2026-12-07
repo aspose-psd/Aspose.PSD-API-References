@@ -3,7 +3,7 @@ title: Class Jpeg2000Exception
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.ImageFormats.Jpeg2000Exception class. Exceptions for Jpeg files
 type: docs
-weight: 530
+weight: 550
 url: /net/aspose.psd.coreexceptions.imageformats/jpeg2000exception/
 ---
 {{< psd/tize >}}

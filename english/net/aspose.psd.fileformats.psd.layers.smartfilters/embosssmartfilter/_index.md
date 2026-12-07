@@ -3,7 +3,7 @@ title: Class EmbossSmartFilter
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Psd.Layers.SmartFilters.EmbossSmartFilter class. The Emboss smart filter
 type: docs
-weight: 3870
+weight: 3890
 url: /net/aspose.psd.fileformats.psd.layers.smartfilters/embosssmartfilter/
 ---
 {{< psd/tize >}}

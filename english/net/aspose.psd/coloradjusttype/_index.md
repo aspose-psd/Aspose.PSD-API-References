@@ -3,7 +3,7 @@ title: Enum ColorAdjustType
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ColorAdjustType enum. Specifies which objects use color adjustment information
 type: docs
-weight: 300
+weight: 310
 url: /net/aspose.psd/coloradjusttype/
 ---
 {{< psd/tize >}}

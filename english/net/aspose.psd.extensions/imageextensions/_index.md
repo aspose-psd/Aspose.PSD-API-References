@@ -3,7 +3,7 @@ title: Class ImageExtensions
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Extensions.ImageExtensions class. Contains extension methods for conversions based on Image and Image
 type: docs
-weight: 1130
+weight: 1150
 url: /net/aspose.psd.extensions/imageextensions/
 ---
 {{< psd/tize >}}

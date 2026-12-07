@@ -3,7 +3,7 @@ title: Class CompressorException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.CompressorException class. The compressor exception
 type: docs
-weight: 430
+weight: 450
 url: /net/aspose.psd.coreexceptions/compressorexception/
 ---
 {{< psd/tize >}}

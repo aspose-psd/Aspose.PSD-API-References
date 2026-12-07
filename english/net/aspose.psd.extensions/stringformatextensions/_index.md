@@ -3,7 +3,7 @@ title: Class StringFormatExtensions
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Extensions.StringFormatExtensions class. Contains extension methods for the StringFormat class
 type: docs
-weight: 1200
+weight: 1220
 url: /net/aspose.psd.extensions/stringformatextensions/
 ---
 {{< psd/tize >}}

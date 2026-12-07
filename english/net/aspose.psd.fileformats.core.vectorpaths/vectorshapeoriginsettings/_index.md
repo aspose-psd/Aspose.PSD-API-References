@@ -3,7 +3,7 @@ title: Class VectorShapeOriginSettings
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Core.VectorPaths.VectorShapeOriginSettings class. Vector shape origination settings
 type: docs
-weight: 1450
+weight: 1470
 url: /net/aspose.psd.fileformats.core.vectorpaths/vectorshapeoriginsettings/
 ---
 {{< psd/tize >}}

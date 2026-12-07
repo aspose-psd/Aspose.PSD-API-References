@@ -3,7 +3,7 @@ title: Class ArtBResource
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Psd.Layers.LayerResources.ArtBResource class. The Artboard info data for Resources
 type: docs
-weight: 2530
+weight: 2550
 url: /net/aspose.psd.fileformats.psd.layers.layerresources/artbresource/
 ---
 {{< psd/tize >}}

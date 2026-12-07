@@ -3,7 +3,7 @@ title: ImageOptionsBase.Clone
 second_title: Aspose.PSD for .NET API Reference
 description: ImageOptionsBase method. Clones this instance
 type: docs
-weight: 110
+weight: 120
 url: /net/aspose.psd/imageoptionsbase/clone/
 ---
 {{< psd/tize >}}

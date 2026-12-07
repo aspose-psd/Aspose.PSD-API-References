@@ -3,7 +3,7 @@ title: ImageOptionsBase.Palette
 second_title: Aspose.PSD for .NET API Reference
 description: ImageOptionsBase property. Gets or sets the color palette
 type: docs
-weight: 50
+weight: 60
 url: /net/aspose.psd/imageoptionsbase/palette/
 ---
 {{< psd/tize >}}

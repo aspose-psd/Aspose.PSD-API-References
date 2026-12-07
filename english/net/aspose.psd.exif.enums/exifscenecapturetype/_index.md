@@ -3,7 +3,7 @@ title: Enum ExifSceneCaptureType
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Exif.Enums.ExifSceneCaptureType enum. exif scene capture type enum
 type: docs
-weight: 940
+weight: 960
 url: /net/aspose.psd.exif.enums/exifscenecapturetype/
 ---
 {{< psd/tize >}}

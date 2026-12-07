@@ -3,7 +3,7 @@ title: Class RdOptimizationError
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.RdOptimizationError class. RD optimization error exception class
 type: docs
-weight: 670
+weight: 690
 url: /net/aspose.psd.coreexceptions/rdoptimizationerror/
 ---
 {{< psd/tize >}}

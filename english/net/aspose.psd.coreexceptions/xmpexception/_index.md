@@ -3,7 +3,7 @@ title: Class XmpException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.XmpException class. The exception that is thrown when XMP has invalid structure
 type: docs
-weight: 690
+weight: 710
 url: /net/aspose.psd.coreexceptions/xmpexception/
 ---
 {{< psd/tize >}}

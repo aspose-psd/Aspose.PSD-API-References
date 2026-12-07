@@ -3,7 +3,7 @@ title: Class StreamReadException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.StreamReadException class. The stream reading exception. Caused when stream reading failed due to incorrect offset and bytes count request
 type: docs
-weight: 680
+weight: 700
 url: /net/aspose.psd.coreexceptions/streamreadexception/
 ---
 {{< psd/tize >}}

@@ -3,7 +3,7 @@ title: Class FontExtensions
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Extensions.FontExtensions class. Contains extension methods for the Font class
 type: docs
-weight: 1100
+weight: 1120
 url: /net/aspose.psd.extensions/fontextensions/
 ---
 {{< psd/tize >}}

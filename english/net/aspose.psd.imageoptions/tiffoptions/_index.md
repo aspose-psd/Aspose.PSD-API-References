@@ -3,7 +3,7 @@ title: Class TiffOptions
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ImageOptions.TiffOptions class. The tiff file format options. Note that width and height tags will get overwritten on image creation by width and height parameters so there is no need to specify them directly. Note that many options return a default value but that does not mean that this option is set explicitly as a tag value. To verify the tag is present use Tags property or the corresponding IsTagPresent method
 type: docs
-weight: 5460
+weight: 5480
 url: /net/aspose.psd.imageoptions/tiffoptions/
 ---
 {{< psd/tize >}}
@@ -34,6 +34,7 @@ public class TiffOptions : ImageOptionsBase
 | [BitsPerSample](../../aspose.psd.imageoptions/tiffoptions/bitspersample/) { get; set; } | Gets or sets the bits per sample. |
 | [BufferSizeHint](../../aspose.psd/imageoptionsbase/buffersizehint/) { get; set; } | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
 | [ByteOrder](../../aspose.psd.imageoptions/tiffoptions/byteorder/) { get; set; } | Gets or sets a value indicating the tiff byte order. |
+| [CancelToken](../../aspose.psd/imageoptionsbase/canceltoken/) { get; set; } | Gets or sets the [`CancelToken`](../../aspose.psd/imageoptionsbase/canceltoken/) used to cancel image creation operations. This token is not serialized. |
 | [ColorMap](../../aspose.psd.imageoptions/tiffoptions/colormap/) { get; set; } | Gets or sets the color map. |
 | [CompressedQuality](../../aspose.psd.imageoptions/tiffoptions/compressedquality/) { get; set; } | Gets or sets compressed image quality. Used with the Jpeg compression. |
 | [Compression](../../aspose.psd.imageoptions/tiffoptions/compression/) { get; set; } | Gets or sets the compression. |

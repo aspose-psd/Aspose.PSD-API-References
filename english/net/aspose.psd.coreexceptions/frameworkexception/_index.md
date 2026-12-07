@@ -3,7 +3,7 @@ title: Class FrameworkException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.FrameworkException class. The PSD framework exception. This class is a core class for all Aspose.PSD exceptions. Introduced to discriminate between the exceptions thrown by the Aspose.PSD engine and all other exception types
 type: docs
-weight: 480
+weight: 500
 url: /net/aspose.psd.coreexceptions/frameworkexception/
 ---
 {{< psd/tize >}}

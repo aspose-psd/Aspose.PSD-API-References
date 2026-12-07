@@ -3,7 +3,7 @@ title: Enum ExifExposureMode
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Exif.Enums.ExifExposureMode enum. exif exposure mode enum
 type: docs
-weight: 840
+weight: 860
 url: /net/aspose.psd.exif.enums/exifexposuremode/
 ---
 {{< psd/tize >}}

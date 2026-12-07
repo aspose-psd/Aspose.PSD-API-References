@@ -3,7 +3,7 @@ title: Class CompositeException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CompositeException class. The composite exception
 type: docs
-weight: 410
+weight: 420
 url: /net/aspose.psd/compositeexception/
 ---
 {{< psd/tize >}}

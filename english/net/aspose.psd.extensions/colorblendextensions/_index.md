@@ -3,7 +3,7 @@ title: Class ColorBlendExtensions
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Extensions.ColorBlendExtensions class. Contains ColorBlend extension methods
 type: docs
-weight: 1050
+weight: 1070
 url: /net/aspose.psd.extensions/colorblendextensions/
 ---
 {{< psd/tize >}}

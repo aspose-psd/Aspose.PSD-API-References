@@ -3,7 +3,7 @@ title: Enum ExifWhiteBalance
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Exif.Enums.ExifWhiteBalance enum. exif white balance enum
 type: docs
-weight: 980
+weight: 1000
 url: /net/aspose.psd.exif.enums/exifwhitebalance/
 ---
 {{< psd/tize >}}

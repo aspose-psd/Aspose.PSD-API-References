@@ -3,7 +3,7 @@ title: Enum ExifSubjectDistanceRange
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Exif.Enums.ExifSubjectDistanceRange enum. exif subject distance range enum
 type: docs
-weight: 960
+weight: 980
 url: /net/aspose.psd.exif.enums/exifsubjectdistancerange/
 ---
 {{< psd/tize >}}

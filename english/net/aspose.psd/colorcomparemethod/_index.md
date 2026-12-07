@@ -3,7 +3,7 @@ title: Enum ColorCompareMethod
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ColorCompareMethod enum. Color comparison method to adjust to nearest neighbor
 type: docs
-weight: 330
+weight: 340
 url: /net/aspose.psd/colorcomparemethod/
 ---
 {{< psd/tize >}}

@@ -3,7 +3,7 @@ title: Class ImageLoadException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.ImageLoadException class. The image load exception. Occurs during image loading
 type: docs
-weight: 620
+weight: 640
 url: /net/aspose.psd.coreexceptions/imageloadexception/
 ---
 {{< psd/tize >}}

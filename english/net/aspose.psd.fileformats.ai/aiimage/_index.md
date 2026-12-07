@@ -3,7 +3,7 @@ title: Class AiImage
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Ai.AiImage class. The Adobe Illustrator AI Image
 type: docs
-weight: 1270
+weight: 1290
 url: /net/aspose.psd.fileformats.ai/aiimage/
 ---
 {{< psd/tize >}}

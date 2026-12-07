@@ -3,7 +3,7 @@ title: Class DataMissmatchError
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.DataMissmatchError class. Data mismatch exception class
 type: docs
-weight: 470
+weight: 490
 url: /net/aspose.psd.coreexceptions/datamissmatcherror/
 ---
 {{< psd/tize >}}

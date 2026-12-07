@@ -3,7 +3,7 @@ title: Class ColorPaletteHelper
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ColorPaletteHelper class. Helper class for color palettes manipulation
 type: docs
-weight: 380
+weight: 390
 url: /net/aspose.psd/colorpalettehelper/
 ---
 {{< psd/tize >}}

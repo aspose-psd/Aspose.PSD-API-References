@@ -3,7 +3,7 @@ title: Interface IText
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Psd.Layers.Text.IText interface. Interface for Text Editing for Text Layers
 type: docs
-weight: 3980
+weight: 4000
 url: /net/aspose.psd.fileformats.psd.layers.text/itext/
 ---
 {{< psd/tize >}}

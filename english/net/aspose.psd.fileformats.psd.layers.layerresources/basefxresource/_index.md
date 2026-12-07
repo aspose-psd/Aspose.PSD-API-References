@@ -3,7 +3,7 @@ title: Class BaseFxResource
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Psd.Layers.LayerResources.BaseFxResource class. Base effects resource
 type: docs
-weight: 2560
+weight: 2580
 url: /net/aspose.psd.fileformats.psd.layers.layerresources/basefxresource/
 ---
 {{< psd/tize >}}
