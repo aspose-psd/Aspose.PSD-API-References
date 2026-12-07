@@ -3,7 +3,7 @@ title: Class ImageCreateException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.ImageCreateException class. The image create exception. Occurs during image creation
 type: docs
-weight: 490
+weight: 510
 url: /net/aspose.psd.coreexceptions/imagecreateexception/
 ---
 {{< psd/tize >}}

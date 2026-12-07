@@ -1,7 +1,7 @@
 ---
 title: Point Class
 type: docs
-weight: 3530
+weight: 3520
 url: /python-net/aspose.psd/point/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/point/
 
 **Full Name:** aspose.psd.Point
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

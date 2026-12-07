@@ -11,7 +11,7 @@ The section subtype
 
 **Full Name:** aspose.psd.fileformats.psd.layers.layerresources.LayerSectionSubtype
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

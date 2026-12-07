@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.layerresources/clblresource/
 
 **Inheritance:** BooleanResource
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

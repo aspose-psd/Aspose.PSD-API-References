@@ -3,7 +3,7 @@ title: Class CustomFontData
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CustomFontHandler.CustomFontData class. Custom font data class
 type: docs
-weight: 700
+weight: 720
 url: /net/aspose.psd.customfonthandler/customfontdata/
 ---
 {{< psd/tize >}}

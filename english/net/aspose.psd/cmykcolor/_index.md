@@ -3,7 +3,7 @@ title: Struct CmykColor
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CmykColor struct. The CMYK color of pixel
 type: docs
-weight: 270
+weight: 280
 url: /net/aspose.psd/cmykcolor/
 ---
 {{< psd/tize >}}

@@ -3,7 +3,7 @@ title: Enum ColorChannelFlag
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ColorChannelFlag enum. Specifies individual channels in the CMYK cyan magenta yellow black color space. This enumeration is used by the SetOutputChannel methods
 type: docs
-weight: 320
+weight: 330
 url: /net/aspose.psd/colorchannelflag/
 ---
 {{< psd/tize >}}

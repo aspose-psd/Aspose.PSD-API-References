@@ -3,7 +3,7 @@ title: Enum ColorMatrixFlag
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ColorMatrixFlag enum. Specifies the types of images and colors that will be affected by the color and grayscale adjustment settings of an ImageAttributes
 type: docs
-weight: 360
+weight: 370
 url: /net/aspose.psd/colormatrixflag/
 ---
 {{< psd/tize >}}

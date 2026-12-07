@@ -1,7 +1,7 @@
 ---
 title: IShapeLayer Class
 type: docs
-weight: 790
+weight: 780
 url: /python-net/aspose.psd.fileformats.psd.layers/ishapelayer/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers/ishapelayer/
 
 **Full Name:** aspose.psd.fileformats.psd.layers.IShapeLayer
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

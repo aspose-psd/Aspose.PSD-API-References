@@ -3,7 +3,7 @@ title: LoadOptions.DataRecoveryMode
 second_title: Aspose.PSD for .NET API Reference
 description: LoadOptions property. Gets or sets the data recovery mode
 type: docs
-weight: 40
+weight: 50
 url: /net/aspose.psd/loadoptions/datarecoverymode/
 ---
 {{< psd/tize >}}

@@ -1,7 +1,7 @@
 ---
 title: FileStreamContainer Class
 type: docs
-weight: 1270
+weight: 1260
 url: /python-net/aspose.psd/filestreamcontainer/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/filestreamcontainer/
 
 **Inheritance:** StreamContainer
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

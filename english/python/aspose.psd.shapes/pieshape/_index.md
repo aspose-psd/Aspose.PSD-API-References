@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.shapes/pieshape/
 
 **Inheritance:** EllipseShape
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

@@ -3,7 +3,7 @@ title: Class GifImageException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.ImageFormats.GifImageException class. The Gif image exception
 type: docs
-weight: 520
+weight: 540
 url: /net/aspose.psd.coreexceptions.imageformats/gifimageexception/
 ---
 {{< psd/tize >}}

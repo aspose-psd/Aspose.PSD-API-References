@@ -3,7 +3,7 @@ title: Class ColorPalette
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ColorPalette class. Defines an array of colors that make up a color palette. The colors are 32bit ARGB colors. Not inheritable
 type: docs
-weight: 370
+weight: 380
 url: /net/aspose.psd/colorpalette/
 ---
 {{< psd/tize >}}

@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.fillsettings/ipatternfillsett
 
 **Inheritance:** IFillSettings
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
@@ -22,7 +22,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.fillsettings/ipatternfillsett
 | fill_type | [FillType](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/filltype) | r | Gets the type of the fill. |
 | horizontal_offset | int | r/w | Gets or sets the horizontal offset. |
 | linked | bool | r/w | Gets or sets a value indicating whether this [IPatternFillSettings](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/ipatternfillsettings/) is linked. |
-| pattern_data | int | r/w | Gets or sets the pattern data. |
+| pattern_data | int | r/w | Gets the pattern data. |
 | pattern_height | int | r/w | Gets or sets the height of the pattern. |
 | pattern_id | string | r/w | Gets or sets the pattern identifier. |
 | pattern_name | string | r/w | Gets or sets the name of the pattern. |

@@ -3,7 +3,7 @@ title: ImageOptionsBase.FullFrame
 second_title: Aspose.PSD for .NET API Reference
 description: ImageOptionsBase property. Gets or sets a value indicating whether full frame
 type: docs
-weight: 30
+weight: 40
 url: /net/aspose.psd/imageoptionsbase/fullframe/
 ---
 {{< psd/tize >}}

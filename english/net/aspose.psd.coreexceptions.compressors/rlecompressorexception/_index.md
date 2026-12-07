@@ -3,7 +3,7 @@ title: Class RleCompressorException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.Compressors.RleCompressorException class. The rle compressor exception
 type: docs
-weight: 460
+weight: 480
 url: /net/aspose.psd.coreexceptions.compressors/rlecompressorexception/
 ---
 {{< psd/tize >}}

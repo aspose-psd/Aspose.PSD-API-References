@@ -3,7 +3,7 @@ title: Class PngOptions
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ImageOptions.PngOptions class. The png file format create options
 type: docs
-weight: 5400
+weight: 5420
 url: /net/aspose.psd.imageoptions/pngoptions/
 ---
 {{< psd/tize >}}
@@ -28,6 +28,7 @@ public class PngOptions : ImageOptionsBase
 | --- | --- |
 | [BitDepth](../../aspose.psd.imageoptions/pngoptions/bitdepth/) { get; set; } | The bit depth. |
 | [BufferSizeHint](../../aspose.psd/imageoptionsbase/buffersizehint/) { get; set; } | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [CancelToken](../../aspose.psd/imageoptionsbase/canceltoken/) { get; set; } | Gets or sets the [`CancelToken`](../../aspose.psd/imageoptionsbase/canceltoken/) used to cancel image creation operations. This token is not serialized. |
 | [ColorType](../../aspose.psd.imageoptions/pngoptions/colortype/) { get; set; } | Gets or sets the type of the color. |
 | [CompressionLevel](../../aspose.psd.imageoptions/pngoptions/compressionlevel/) { get; set; } | The png image compression level in the 0-9 range, where 9 is maximum compression and 0 is store mode. |
 | virtual [DefaultReplacementFont](../../aspose.psd/imageoptionsbase/defaultreplacementfont/) { get; set; } | Gets or sets the default replacement font (font that will be used to draw text when exporting to raster, if existing layer font in PSD file is not presented in system). To take proper name of default font can be used next code snippet: System.Drawing.Text.InstalledFontCollection col = new System.Drawing.Text.InstalledFontCollection(); System.Drawing.FontFamily[] families = col.Families; string defaultFontName = families[0].Name; PsdLoadOptions psdLoadOptions = new PsdLoadOptions() { DefaultReplacementFont = defaultFontName }); |

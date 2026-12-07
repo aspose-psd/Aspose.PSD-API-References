@@ -1,7 +1,7 @@
 ---
 title: ColorTranslator Class
 type: docs
-weight: 840
+weight: 830
 url: /python-net/aspose.psd/colortranslator/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/colortranslator/
 
 **Full Name:** aspose.psd.ColorTranslator
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Methods**
 | **Name** | **Description** |

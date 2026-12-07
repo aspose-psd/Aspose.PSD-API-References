@@ -3,7 +3,7 @@ title: ImageOptionsBase.DefaultReplacementFont
 second_title: Aspose.PSD for .NET API Reference
 description: ImageOptionsBase property. Gets or sets the default replacement font font that will be used to draw text when exporting to raster if existing layer font in PSD file is not presented in system. To take proper name of default font can be used next code snippet System.Drawing.Text.InstalledFontCollection col  new System.Drawing.Text.InstalledFontCollection System.Drawing.FontFamily families  col.Families string defaultFontName  families0.Name PsdLoadOptions psdLoadOptions  new PsdLoadOptions  DefaultReplacementFont  defaultFontName 
 type: docs
-weight: 20
+weight: 30
 url: /net/aspose.psd/imageoptionsbase/defaultreplacementfont/
 ---
 {{< psd/tize >}}

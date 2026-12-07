@@ -3,7 +3,7 @@ title: Enum DitheringMethods
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.DitheringMethods enum. The dithering methods used to control color conversion
 type: docs
-weight: 790
+weight: 810
 url: /net/aspose.psd/ditheringmethods/
 ---
 {{< psd/tize >}}

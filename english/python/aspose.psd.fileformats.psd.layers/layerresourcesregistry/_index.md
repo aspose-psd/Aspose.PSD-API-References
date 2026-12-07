@@ -1,7 +1,7 @@
 ---
 title: LayerResourcesRegistry Class
 type: docs
-weight: 1010
+weight: 1000
 url: /python-net/aspose.psd.fileformats.psd.layers/layerresourcesregistry/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers/layerresourcesregistry/
 
 **Full Name:** aspose.psd.fileformats.psd.layers.LayerResourcesRegistry
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

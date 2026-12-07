@@ -1,7 +1,7 @@
 ---
 title: ImageOptionsBase Class
 type: docs
-weight: 2270
+weight: 2260
 url: /python-net/aspose.psd/imageoptionsbase/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/imageoptionsbase/
 
 **Inheritance:** DisposableObject
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

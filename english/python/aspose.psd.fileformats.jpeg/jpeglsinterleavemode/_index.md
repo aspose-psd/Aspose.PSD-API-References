@@ -11,7 +11,7 @@ Defines the interleave mode for multi-component (color) pixel data.
 
 **Full Name:** aspose.psd.fileformats.jpeg.JpegLsInterleaveMode
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

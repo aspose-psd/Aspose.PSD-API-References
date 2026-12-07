@@ -3,7 +3,7 @@ title: Struct Color
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Color struct. The color of the pixel
 type: docs
-weight: 290
+weight: 300
 url: /net/aspose.psd/color/
 ---
 {{< psd/tize >}}

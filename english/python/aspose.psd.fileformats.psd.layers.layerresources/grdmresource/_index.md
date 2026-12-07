@@ -13,12 +13,12 @@ url: /python-net/aspose.psd.fileformats.psd.layers.layerresources/grdmresource/
 
 **Inheritance:** AdjustmentLayerResource
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |
 | :- | :- |
-| [GrdmResource(psd_version)](#GrdmResource_psd_version_1) | Initializes a new instance of the [GrdmResource](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/grdmresource/) class. |
+| [GrdmResource()](#GrdmResource__1) | Initializes a new instance of the GrdmResource class |
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
@@ -36,7 +36,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.layerresources/grdmresource/
 | length | int | r | Gets the layer resource length in bytes. |
 | maximum_color | [RawColor](/psd/python-net/aspose.psd.fileformats.psd.core.rawcolor/rawcolor/) | r/w | Maximum color of PixelDataFormat.Rgba64Bpp format.<br/>            Color has ARGB channels, Each channel is 16bit. |
 | minimum_color | [RawColor](/psd/python-net/aspose.psd.fileformats.psd.core.rawcolor/rawcolor/) | r/w | Minimum color of PixelDataFormat.Rgba64Bpp format.<br/>            Color has ARGB channels, Each channel is 16bit. |
-| psd_version | int | r | Gets the minimal psd version required for layer resource. 0 indicates no restrictions. |
+| psd_version | int | r | Gets the minimal PSD version required for this resource.<br/>            Version 3 is needed when interpolation method is stored explicitly. |
 | reverse | bool | r/w | Is gradient reversed. |
 | rnd_number_seed | int | r/w | The random number seed used to generate colors for Noise gradient. |
 | roughness | int | r/w | Roughness factor<br/>            When 'Gradient type' = 'Noise', we can assign 'Roughness' (0 - 2048). |
@@ -48,22 +48,17 @@ url: /python-net/aspose.psd.fileformats.psd.layers.layerresources/grdmresource/
 | **Name** | **Description** |
 | :- | :- |
 | [save(stream_container, psd_version)](#save_stream_container_psd_version_1) | Saves resource data to the specified stream container. |
+| set_psd_version(value) |    |
 
 
-### Constructor: GrdmResource(psd_version) {#GrdmResource_psd_version_1}
+### Constructor: GrdmResource() {#GrdmResource__1}
 
 
 ```
- GrdmResource(psd_version) 
+ GrdmResource() 
 ```
 
-Initializes a new instance of the [GrdmResource](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources/grdmresource/) class.
-
-**Parameters:**
-
-| Parameter | Type | Description |
-| :- | :- | :- |
-| psd_version | int | The psd version of resource. |
+Initializes a new instance of the GrdmResource class
 
 ### Method: save(stream_container, psd_version) {#save_stream_container_psd_version_1}
 

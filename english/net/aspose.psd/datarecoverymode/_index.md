@@ -3,7 +3,7 @@ title: Enum DataRecoveryMode
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.DataRecoveryMode enum. The data recovery mode
 type: docs
-weight: 740
+weight: 760
 url: /net/aspose.psd/datarecoverymode/
 ---
 {{< psd/tize >}}

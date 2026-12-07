@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.layereffects/
 ## **Classes**
 | **Class** | **Description** |
 | :- | :- |
-| [BlendingOptions](/psd/python-net/aspose.psd.fileformats.psd.layers.layereffects/blendingoptions/) | BlendingOptions. It's a wrapper for Lfx2Resource which provides api for layer effects |
+| [BlendingOptions](/psd/python-net/aspose.psd.fileformats.psd.layers.layereffects/blendingoptions/) | BlendingOptions. It's a wrapper for BaseFxResource which provides api for layer effects |
 | [ColorOverlayEffect](/psd/python-net/aspose.psd.fileformats.psd.layers.layereffects/coloroverlayeffect/) | Color Overlay Layer effect |
 | [DropShadowEffect](/psd/python-net/aspose.psd.fileformats.psd.layers.layereffects/dropshadoweffect/) | Drop Shadow Layer effect |
 | [GradientOverlayEffect](/psd/python-net/aspose.psd.fileformats.psd.layers.layereffects/gradientoverlayeffect/) | Gradient Layer effect |

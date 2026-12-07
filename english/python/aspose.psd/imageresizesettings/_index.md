@@ -1,7 +1,7 @@
 ---
 title: ImageResizeSettings Class
 type: docs
-weight: 2280
+weight: 2270
 url: /python-net/aspose.psd/imageresizesettings/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/imageresizesettings/
 
 **Full Name:** aspose.psd.ImageResizeSettings
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

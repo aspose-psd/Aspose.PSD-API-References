@@ -3,7 +3,7 @@ title: Class FileFormatExtensions
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Extensions.FileFormatExtensions class. Contains FileFormat extension methods
 type: docs
-weight: 1090
+weight: 1110
 url: /net/aspose.psd.extensions/fileformatextensions/
 ---
 {{< psd/tize >}}

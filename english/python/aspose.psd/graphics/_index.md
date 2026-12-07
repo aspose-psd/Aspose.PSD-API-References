@@ -1,7 +1,7 @@
 ---
 title: Graphics Class
 type: docs
-weight: 1550
+weight: 1540
 url: /python-net/aspose.psd/graphics/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/graphics/
 
 **Full Name:** aspose.psd.Graphics
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |

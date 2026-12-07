@@ -3,7 +3,7 @@ title: Class PdfDocumentInfo
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Pdf.PdfDocumentInfo class. This class represents set of metadata for document description
 type: docs
-weight: 1580
+weight: 1600
 url: /net/aspose.psd.fileformats.pdf/pdfdocumentinfo/
 ---
 {{< psd/tize >}}

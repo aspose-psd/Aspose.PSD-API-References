@@ -3,7 +3,7 @@ title: Class AiSection
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.FileFormats.Ai.AiSection class. The Ai format base section
 type: docs
-weight: 1300
+weight: 1320
 url: /net/aspose.psd.fileformats.ai/aisection/
 ---
 {{< psd/tize >}}

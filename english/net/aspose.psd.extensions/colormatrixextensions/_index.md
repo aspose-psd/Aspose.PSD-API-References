@@ -3,7 +3,7 @@ title: Class ColorMatrixExtensions
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Extensions.ColorMatrixExtensions class. The ColorMatrix extension methods
 type: docs
-weight: 1080
+weight: 1100
 url: /net/aspose.psd.extensions/colormatrixextensions/
 ---
 {{< psd/tize >}}

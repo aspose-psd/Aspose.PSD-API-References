@@ -11,7 +11,7 @@ exif color space enum.
 
 **Full Name:** aspose.psd.exif.enums.ExifColorSpace
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

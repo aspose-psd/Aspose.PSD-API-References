@@ -11,7 +11,7 @@ Gradient type
 
 **Full Name:** aspose.psd.fileformats.psd.layers.fillsettings.GradientType
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

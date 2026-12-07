@@ -3,7 +3,7 @@ title: Class GraphicsPathExtensions
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.Extensions.GraphicsPathExtensions class. Contains the GraphicsPath extension methods
 type: docs
-weight: 1110
+weight: 1130
 url: /net/aspose.psd.extensions/graphicspathextensions/
 ---
 {{< psd/tize >}}

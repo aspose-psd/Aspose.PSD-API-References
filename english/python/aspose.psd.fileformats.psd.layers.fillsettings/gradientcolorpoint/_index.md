@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.fillsettings/gradientcolorpoi
 
 **Inheritance:** IGradientColorPoint
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -23,7 +23,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.fillsettings/gradientcolorpoi
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| color | [Color](/psd/python-net/aspose.psd/color) | r/w | Gets or sets the color. |
+| color | [Color](/psd/python-net/aspose.psd/color) | r/w |    |
 | color_mode | short | r/w | Mode for the color to follow |
 | location | int | r/w | Gets or sets the point location on gradient. |
 | median_point_location | int | r/w | Gets or sets the median gradient point location. |

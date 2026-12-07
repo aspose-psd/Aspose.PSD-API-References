@@ -11,7 +11,7 @@ Positioning and size types for graphics scene.
 
 **Full Name:** aspose.psd.imageoptions.PositioningTypes
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

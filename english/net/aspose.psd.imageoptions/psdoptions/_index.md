@@ -3,7 +3,7 @@ title: Class PsdOptions
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ImageOptions.PsdOptions class. The psd file format create options
 type: docs
-weight: 5420
+weight: 5440
 url: /net/aspose.psd.imageoptions/psdoptions/
 ---
 {{< psd/tize >}}
@@ -29,6 +29,7 @@ public class PsdOptions : ImageOptionsBase
 | --- | --- |
 | [BackgroundContents](../../aspose.psd.imageoptions/psdoptions/backgroundcontents/) { get; set; } | Gets or sets the color of background. It can be seen under transparent objects. |
 | [BufferSizeHint](../../aspose.psd/imageoptionsbase/buffersizehint/) { get; set; } | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [CancelToken](../../aspose.psd/imageoptionsbase/canceltoken/) { get; set; } | Gets or sets the [`CancelToken`](../../aspose.psd/imageoptionsbase/canceltoken/) used to cancel image creation operations. This token is not serialized. |
 | [ChannelBitsCount](../../aspose.psd.imageoptions/psdoptions/channelbitscount/) { get; set; } | Gets or sets the bits count per color channel. |
 | [ChannelsCount](../../aspose.psd.imageoptions/psdoptions/channelscount/) { get; set; } | Gets or sets the color channels count. |
 | [ColorMode](../../aspose.psd.imageoptions/psdoptions/colormode/) { get; set; } | Gets or sets the psd color mode. |

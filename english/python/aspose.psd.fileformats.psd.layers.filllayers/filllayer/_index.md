@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.filllayers/filllayer/
 
 **Inheritance:** IObjectWithBounds, IRasterImageArgb32PixelLoader, IRasterImageRawDataLoader, Layer
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
@@ -40,7 +40,7 @@ url: /python-net/aspose.psd.fileformats.psd.layers.filllayers/filllayer/
 | extra_length | int | r |    |
 | file_format | [FileFormat](/psd/python-net/aspose.psd/fileformat) | r |    |
 | fill_opacity | int | r/w |    |
-| fill_settings | [IFillSettings](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/ifillsettings/) | r/w | Gets or sets the fill settings. |
+| fill_settings | [IFillSettings](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/ifillsettings/) | r | Gets or sets the fill settings. |
 | fill_type | [FillType](/psd/python-net/aspose.psd.fileformats.psd.layers.fillsettings/filltype/) | r | Gets the type of the fill. |
 | filler | byte | r/w |    |
 | flags | [LayerFlags](/psd/python-net/aspose.psd.fileformats.psd.layers/layerflags) | r/w |    |

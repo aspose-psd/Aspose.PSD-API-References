@@ -11,7 +11,7 @@ Types of warp rotation
 
 **Full Name:** aspose.psd.fileformats.psd.layers.warp.WarpRotates
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Members**
 | **Member name** | **Description** |

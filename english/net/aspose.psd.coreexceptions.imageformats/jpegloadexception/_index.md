@@ -3,7 +3,7 @@ title: Class JpegLoadException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.ImageFormats.JpegLoadException class. Represents the JPEG image loading exception
 type: docs
-weight: 550
+weight: 570
 url: /net/aspose.psd.coreexceptions.imageformats/jpegloadexception/
 ---
 {{< psd/tize >}}

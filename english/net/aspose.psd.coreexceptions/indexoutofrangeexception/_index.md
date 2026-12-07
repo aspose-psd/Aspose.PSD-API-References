@@ -3,7 +3,7 @@ title: Class IndexOutOFRangeException
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CoreExceptions.IndexOutOFRangeException class. The compressor exception
 type: docs
-weight: 640
+weight: 660
 url: /net/aspose.psd.coreexceptions/indexoutofrangeexception/
 ---
 {{< psd/tize >}}

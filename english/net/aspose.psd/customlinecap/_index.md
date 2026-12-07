@@ -3,7 +3,7 @@ title: Class CustomLineCap
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.CustomLineCap class. Encapsulates a custom userdefined line cap
 type: docs
-weight: 710
+weight: 730
 url: /net/aspose.psd/customlinecap/
 ---
 {{< psd/tize >}}

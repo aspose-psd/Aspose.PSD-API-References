@@ -1,7 +1,7 @@
 ---
 title: ImageLoadersRegistry Class
 type: docs
-weight: 2260
+weight: 2250
 url: /python-net/aspose.psd/imageloadersregistry/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/imageloadersregistry/
 
 **Full Name:** aspose.psd.ImageLoadersRegistry
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

@@ -3,7 +3,7 @@ title: Enum ColorQuantizationMethod
 second_title: Aspose.PSD for .NET API Reference
 description: Aspose.PSD.ColorQuantizationMethod enum. Colors quantization methods
 type: docs
-weight: 390
+weight: 400
 url: /net/aspose.psd/colorquantizationmethod/
 ---
 {{< psd/tize >}}

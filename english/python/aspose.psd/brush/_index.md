@@ -1,7 +1,7 @@
 ---
 title: Brush Class
 type: docs
-weight: 480
+weight: 470
 url: /python-net/aspose.psd/brush/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/brush/
 
 **Inheritance:** DisposableObject
 
-**Aspose.PSD Version:** 24.12.0
+**Aspose.PSD Version:** 26.11
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

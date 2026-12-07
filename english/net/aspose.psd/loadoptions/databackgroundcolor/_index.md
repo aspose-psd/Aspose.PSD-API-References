@@ -3,7 +3,7 @@ title: LoadOptions.DataBackgroundColor
 second_title: Aspose.PSD for .NET API Reference
 description: LoadOptions property. Gets or sets the Image background Color
 type: docs
-weight: 30
+weight: 40
 url: /net/aspose.psd/loadoptions/databackgroundcolor/
 ---
 {{< psd/tize >}}
