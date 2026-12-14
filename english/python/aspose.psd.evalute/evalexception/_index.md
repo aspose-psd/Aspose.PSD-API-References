@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.evalute/evalexception/
 
 **Full Name:** aspose.psd.evalute.EvalException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 
 

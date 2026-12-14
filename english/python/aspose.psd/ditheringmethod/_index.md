@@ -1,7 +1,7 @@
 ---
 title: DitheringMethod Enumeration
 type: docs
-weight: 5390
+weight: 5530
 url: /python-net/aspose.psd/ditheringmethod/
 ---
 
@@ -11,7 +11,7 @@ Dithering method.
 
 **Full Name:** aspose.psd.DitheringMethod
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Members**
 | **Member name** | **Description** |

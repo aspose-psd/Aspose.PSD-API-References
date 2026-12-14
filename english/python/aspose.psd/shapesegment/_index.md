@@ -1,7 +1,7 @@
 ---
 title: ShapeSegment Class
 type: docs
-weight: 4030
+weight: 4150
 url: /python-net/aspose.psd/shapesegment/
 ---
 
@@ -11,12 +11,12 @@ url: /python-net/aspose.psd/shapesegment/
 
 **Full Name:** aspose.psd.ShapeSegment
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| end_point | [PointF](/psd/python-net/aspose.psd/pointf) | r | Gets the ending point. |
-| start_point | [PointF](/psd/python-net/aspose.psd/pointf) | r | Gets the starting point. |
+| end_point | [PointF](/psd/python-net/aspose.psd/pointf/) | r | Gets the ending point. |
+| start_point | [PointF](/psd/python-net/aspose.psd/pointf/) | r | Gets the starting point. |
 
 

@@ -1,7 +1,7 @@
 ---
 title: GraphicsPath Class
 type: docs
-weight: 1560
+weight: 1650
 url: /python-net/aspose.psd/graphicspath/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/graphicspath/
 
 **Inheritance:** ObjectWithBounds
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -25,9 +25,9 @@ url: /python-net/aspose.psd/graphicspath/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| bounds | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | r | Gets or sets the object's bounds. |
-| figures | [Figure[]](/psd/python-net/aspose.psd/figure) | r | Gets the path figures. |
-| fill_mode | [FillMode](/psd/python-net/aspose.psd/fillmode) | r/w | Gets or sets a [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines how the interiors of shapes in this [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) are filled. |
+| bounds | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | r | Gets or sets the object's bounds. |
+| figures | [Figure[]](/psd/python-net/aspose.psd/figure/) | r | Gets the path figures. |
+| fill_mode | [FillMode](/psd/python-net/aspose.psd/fillmode/) | r/w | Gets or sets a [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines how the interiors of shapes in this [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) are filled. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -93,7 +93,7 @@ Initializes a new instance of the [GraphicsPath](/psd/python-net/aspose.psd/grap
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| figures | [Figure[]](/psd/python-net/aspose.psd/figure) | The figures to initialize from. |
+| figures | [Figure[]](/psd/python-net/aspose.psd/figure/) | The figures to initialize from. |
 
 ### Constructor: GraphicsPath(figures, fill_mode) {#GraphicsPath_figures_fill_mode_3}
 
@@ -108,8 +108,8 @@ Initializes a new instance of the [GraphicsPath](/psd/python-net/aspose.psd/grap
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| figures | [Figure[]](/psd/python-net/aspose.psd/figure) | The figures to initialize from. |
-| fill_mode | [FillMode](/psd/python-net/aspose.psd/fillmode) | The fill mode. |
+| figures | [Figure[]](/psd/python-net/aspose.psd/figure/) | The figures to initialize from. |
+| fill_mode | [FillMode](/psd/python-net/aspose.psd/fillmode/) | The fill mode. |
 
 ### Constructor: GraphicsPath(fill_mode) {#GraphicsPath_fill_mode_4}
 
@@ -124,7 +124,7 @@ Initializes a new instance of the [GraphicsPath](/psd/python-net/aspose.psd/grap
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| fill_mode | [FillMode](/psd/python-net/aspose.psd/fillmode) | The fill mode. |
+| fill_mode | [FillMode](/psd/python-net/aspose.psd/fillmode/) | The fill mode. |
 
 ### Method: add_figure(figure) {#add_figure_figure_1}
 
@@ -139,7 +139,7 @@ Adds a new figure.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| figure | [Figure](/psd/python-net/aspose.psd/figure) | The figure to add. |
+| figure | [Figure](/psd/python-net/aspose.psd/figure/) | The figure to add. |
 
 ### Method: add_figures(figures) {#add_figures_figures_2}
 
@@ -154,7 +154,7 @@ Adds new figures.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| figures | [Figure[]](/psd/python-net/aspose.psd/figure) | The figures to add. |
+| figures | [Figure[]](/psd/python-net/aspose.psd/figure/) | The figures to add. |
 
 ### Method: add_path(adding_path) {#add_path_adding_path_3}
 
@@ -169,7 +169,7 @@ Appends the specified [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) t
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| adding_path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to add. |
+| adding_path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to add. |
 
 ### Method: add_path(adding_path, connect) {#add_path_adding_path_connect_4}
 
@@ -184,7 +184,7 @@ Appends the specified [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) t
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| adding_path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to add. |
+| adding_path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to add. |
 | connect | bool | A Boolean value that specifies whether the first figure in the added path is part of the last figure in this path. A value of true specifies that the first figure in the added path is part of the last figure in this path. A value of false specifies that the first figure in the added path is separate from the last figure in this path. |
 
 ### Method: deep_clone() {#deep_clone__5}
@@ -200,7 +200,7 @@ Performs a deep clone of this graphics path.
 
 | Type | Description |
 | :- | :- |
-| [GraphicsPath](/psd/python-net/aspose.psd/graphicspath) | A deep clone of the graphics path. |
+| [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | A deep clone of the graphics path. |
 
 
 ### Method: flatten(matrix) {#flatten_matrix_6}
@@ -216,7 +216,7 @@ Applies the specified transform and then converts each curve in this [GraphicsPa
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | A [Matrix](/psd/python-net/aspose.psd/matrix/) by which to transform this [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) before flattening. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | A [Matrix](/psd/python-net/aspose.psd/matrix/) by which to transform this [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) before flattening. |
 
 ### Method: flatten(matrix, flatness) {#flatten_matrix_flatness_7}
 
@@ -231,7 +231,7 @@ Converts each curve in this [GraphicsPath](/psd/python-net/aspose.psd/graphicspa
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | A [Matrix](/psd/python-net/aspose.psd/matrix/) by which to transform this [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) before flattening. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | A [Matrix](/psd/python-net/aspose.psd/matrix/) by which to transform this [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) before flattening. |
 | flatness | float | Specifies the maximum permitted error between the curve and its flattened approximation. A value of 0.25 is the default. Reducing the flatness value will increase the number of line segments in the approximation. |
 
 ### Method: get_bounds(matrix) {#get_bounds_matrix_8}
@@ -247,13 +247,13 @@ Gets the object's bounds.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | The matrix to apply before bounds will be calculated. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | The matrix to apply before bounds will be calculated. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The estimated object's bounds. |
+| [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The estimated object's bounds. |
 
 
 ### Method: get_bounds(matrix, pen) {#get_bounds_matrix_pen_9}
@@ -269,14 +269,14 @@ Gets the object's bounds.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | The matrix to apply before bounds will be calculated. |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | The pen to use for object. This can influence the object's bounds size. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | The matrix to apply before bounds will be calculated. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | The pen to use for object. This can influence the object's bounds size. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The estimated object's bounds. |
+| [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The estimated object's bounds. |
 
 
 ### Method: is_outline_visible(point, pen) {#is_outline_visible_point_pen_10}
@@ -292,8 +292,8 @@ Indicates whether the specified point is contained within (under) the outline of
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | A [PointF](/psd/python-net/aspose.psd/pointf/) that specifies the location to test. |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | A [PointF](/psd/python-net/aspose.psd/pointf/) that specifies the location to test. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
 
 **Returns**
 
@@ -315,8 +315,8 @@ Indicates whether the specified point is contained within (under) the outline of
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [Point](/psd/python-net/aspose.psd/point) | A [PointF](/psd/python-net/aspose.psd/pointf/) that specifies the location to test. |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
+| point | [Point](/psd/python-net/aspose.psd/point/) | A [PointF](/psd/python-net/aspose.psd/pointf/) that specifies the location to test. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
 
 **Returns**
 
@@ -338,9 +338,9 @@ Indicates whether the specified point is contained within (under) the outline of
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pt | [PointF](/psd/python-net/aspose.psd/pointf) | A [PointF](/psd/python-net/aspose.psd/pointf/) that specifies the location to test. |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
-| graphics | [Graphics](/psd/python-net/aspose.psd/graphics) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
+| pt | [PointF](/psd/python-net/aspose.psd/pointf/) | A [PointF](/psd/python-net/aspose.psd/pointf/) that specifies the location to test. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
+| graphics | [Graphics](/psd/python-net/aspose.psd/graphics/) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
 
 **Returns**
 
@@ -362,9 +362,9 @@ Indicates whether the specified point is contained within (under) the outline of
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pt | [Point](/psd/python-net/aspose.psd/point) | A [PointF](/psd/python-net/aspose.psd/pointf/) that specifies the location to test. |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
-| graphics | [Graphics](/psd/python-net/aspose.psd/graphics) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
+| pt | [Point](/psd/python-net/aspose.psd/point/) | A [PointF](/psd/python-net/aspose.psd/pointf/) that specifies the location to test. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
+| graphics | [Graphics](/psd/python-net/aspose.psd/graphics/) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
 
 **Returns**
 
@@ -388,7 +388,7 @@ Indicates whether the specified point is contained within (under) the outline of
 | :- | :- | :- |
 | x | float | The x-coordinate of the point to test. |
 | y | float | The y-coordinate of the point to test. |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
 
 **Returns**
 
@@ -412,7 +412,7 @@ Indicates whether the specified point is contained within (under) the outline of
 | :- | :- | :- |
 | x | int | The x-coordinate of the point to test. |
 | y | int | The y-coordinate of the point to test. |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
 
 **Returns**
 
@@ -436,8 +436,8 @@ Indicates whether the specified point is contained within (under) the outline of
 | :- | :- | :- |
 | x | float | The x-coordinate of the point to test. |
 | y | float | The y-coordinate of the point to test. |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
-| graphics | [Graphics](/psd/python-net/aspose.psd/graphics) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
+| graphics | [Graphics](/psd/python-net/aspose.psd/graphics/) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
 
 **Returns**
 
@@ -461,8 +461,8 @@ Indicates whether the specified point is contained within (under) the outline of
 | :- | :- | :- |
 | x | int | The x-coordinate of the point to test. |
 | y | int | The y-coordinate of the point to test. |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
-| graphics | [Graphics](/psd/python-net/aspose.psd/graphics) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | The [Pen](/psd/python-net/aspose.psd/pen/) to test. |
+| graphics | [Graphics](/psd/python-net/aspose.psd/graphics/) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
 
 **Returns**
 
@@ -484,7 +484,7 @@ Indicates whether the specified point is contained within this [GraphicsPath](/p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | A [PointF](/psd/python-net/aspose.psd/pointf/) that represents the point to test. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | A [PointF](/psd/python-net/aspose.psd/pointf/) that represents the point to test. |
 
 **Returns**
 
@@ -506,7 +506,7 @@ Indicates whether the specified point is contained within this [GraphicsPath](/p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [Point](/psd/python-net/aspose.psd/point) | A [PointF](/psd/python-net/aspose.psd/pointf/) that represents the point to test. |
+| point | [Point](/psd/python-net/aspose.psd/point/) | A [PointF](/psd/python-net/aspose.psd/pointf/) that represents the point to test. |
 
 **Returns**
 
@@ -528,8 +528,8 @@ Indicates whether the specified point is contained within this [GraphicsPath](/p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pt | [PointF](/psd/python-net/aspose.psd/pointf) | A [PointF](/psd/python-net/aspose.psd/pointf/) that represents the point to test. |
-| graphics | [Graphics](/psd/python-net/aspose.psd/graphics) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
+| pt | [PointF](/psd/python-net/aspose.psd/pointf/) | A [PointF](/psd/python-net/aspose.psd/pointf/) that represents the point to test. |
+| graphics | [Graphics](/psd/python-net/aspose.psd/graphics/) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
 
 **Returns**
 
@@ -551,8 +551,8 @@ Indicates whether the specified point is contained within this [GraphicsPath](/p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pt | [Point](/psd/python-net/aspose.psd/point) | A [PointF](/psd/python-net/aspose.psd/pointf/) that represents the point to test. |
-| graphics | [Graphics](/psd/python-net/aspose.psd/graphics) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
+| pt | [Point](/psd/python-net/aspose.psd/point/) | A [PointF](/psd/python-net/aspose.psd/pointf/) that represents the point to test. |
+| graphics | [Graphics](/psd/python-net/aspose.psd/graphics/) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
 
 **Returns**
 
@@ -622,7 +622,7 @@ Indicates whether the specified point is contained within this [GraphicsPath](/p
 | :- | :- | :- |
 | x | float | The x-coordinate of the point to test. |
 | y | float | The y-coordinate of the point to test. |
-| graphics | [Graphics](/psd/python-net/aspose.psd/graphics) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
+| graphics | [Graphics](/psd/python-net/aspose.psd/graphics/) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
 
 **Returns**
 
@@ -646,7 +646,7 @@ Indicates whether the specified point is contained within this [GraphicsPath](/p
 | :- | :- | :- |
 | x | int | The x-coordinate of the point to test. |
 | y | int | The y-coordinate of the point to test. |
-| graphics | [Graphics](/psd/python-net/aspose.psd/graphics) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
+| graphics | [Graphics](/psd/python-net/aspose.psd/graphics/) | The [Graphics](/psd/python-net/aspose.psd/graphics/) for which to test visibility. |
 
 **Returns**
 
@@ -668,7 +668,7 @@ Removes a figure.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| figure | [Figure](/psd/python-net/aspose.psd/figure) | The figure to remove. |
+| figure | [Figure](/psd/python-net/aspose.psd/figure/) | The figure to remove. |
 
 ### Method: remove_figures(figures) {#remove_figures_figures_27}
 
@@ -683,7 +683,7 @@ Removes figures.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| figures | [Figure[]](/psd/python-net/aspose.psd/figure) | The figures to remove. |
+| figures | [Figure[]](/psd/python-net/aspose.psd/figure/) | The figures to remove. |
 
 ### Method: transform(transform) {#transform_transform_28}
 
@@ -698,7 +698,7 @@ Applies the specified transformation to the shape.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| transform | [Matrix](/psd/python-net/aspose.psd/matrix) | The transformation to apply. |
+| transform | [Matrix](/psd/python-net/aspose.psd/matrix/) | The transformation to apply. |
 
 ### Method: warp(dest_points, src_rect) {#warp_dest_points_src_rect_29}
 
@@ -713,8 +713,8 @@ Applies a warp transform, defined by a rectangle and a parallelogram, to this [G
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf) | An array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define a parallelogram to which the rectangle defined by <paramref name="srcRect" /> is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
-| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) that represents the rectangle that is transformed to the parallelogram defined by <paramref name="destPoints" />. |
+| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | An array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define a parallelogram to which the rectangle defined by <paramref name="srcRect" /> is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
+| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) that represents the rectangle that is transformed to the parallelogram defined by <paramref name="destPoints" />. |
 
 ### Method: warp(dest_points, src_rect, matrix) {#warp_dest_points_src_rect_matrix_30}
 
@@ -729,9 +729,9 @@ Applies a warp transform, defined by a rectangle and a parallelogram, to this [G
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf) | An array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define a parallelogram to which the rectangle defined by <paramref name="srcRect" /> is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
-| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) that represents the rectangle that is transformed to the parallelogram defined by <paramref name="destPoints" />. |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | A [Matrix](/psd/python-net/aspose.psd/matrix/) that specifies a geometric transform to apply to the path. |
+| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | An array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define a parallelogram to which the rectangle defined by <paramref name="srcRect" /> is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
+| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) that represents the rectangle that is transformed to the parallelogram defined by <paramref name="destPoints" />. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | A [Matrix](/psd/python-net/aspose.psd/matrix/) that specifies a geometric transform to apply to the path. |
 
 ### Method: warp(dest_points, src_rect, matrix, warp_mode) {#warp_dest_points_src_rect_matrix_warp_mode_31}
 
@@ -746,10 +746,10 @@ Applies a warp transform, defined by a rectangle and a parallelogram, to this [G
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf) | An array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that defines a parallelogram to which the rectangle defined by <paramref name="srcRect" /> is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
-| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) that represents the rectangle that is transformed to the parallelogram defined by <paramref name="destPoints" />. |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | A [Matrix](/psd/python-net/aspose.psd/matrix/) that specifies a geometric transform to apply to the path. |
-| warp_mode | [WarpMode](/psd/python-net/aspose.psd/warpmode) | A [WarpMode](/psd/python-net/aspose.psd/warpmode/) enumeration that specifies whether this warp operation uses perspective or bilinear mode. |
+| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | An array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that defines a parallelogram to which the rectangle defined by <paramref name="srcRect" /> is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
+| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) that represents the rectangle that is transformed to the parallelogram defined by <paramref name="destPoints" />. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | A [Matrix](/psd/python-net/aspose.psd/matrix/) that specifies a geometric transform to apply to the path. |
+| warp_mode | [WarpMode](/psd/python-net/aspose.psd/warpmode/) | A [WarpMode](/psd/python-net/aspose.psd/warpmode/) enumeration that specifies whether this warp operation uses perspective or bilinear mode. |
 
 ### Method: warp(dest_points, src_rect, matrix, warp_mode, flatness) {#warp_dest_points_src_rect_matrix_warp_mode_flatness_32}
 
@@ -764,10 +764,10 @@ Applies a warp transform, defined by a rectangle and a parallelogram, to this [G
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf) | An array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define a parallelogram to which the rectangle defined by <paramref name="srcRect" /> is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
-| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) that represents the rectangle that is transformed to the parallelogram defined by <paramref name="destPoints" />. |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | A [Matrix](/psd/python-net/aspose.psd/matrix/) that specifies a geometric transform to apply to the path. |
-| warp_mode | [WarpMode](/psd/python-net/aspose.psd/warpmode) | A [WarpMode](/psd/python-net/aspose.psd/warpmode/) enumeration that specifies whether this warp operation uses perspective or bilinear mode. |
+| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | An array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define a parallelogram to which the rectangle defined by <paramref name="srcRect" /> is transformed. The array can contain either three or four elements. If the array contains three elements, the lower-right corner of the parallelogram is implied by the first three points. |
+| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) that represents the rectangle that is transformed to the parallelogram defined by <paramref name="destPoints" />. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | A [Matrix](/psd/python-net/aspose.psd/matrix/) that specifies a geometric transform to apply to the path. |
+| warp_mode | [WarpMode](/psd/python-net/aspose.psd/warpmode/) | A [WarpMode](/psd/python-net/aspose.psd/warpmode/) enumeration that specifies whether this warp operation uses perspective or bilinear mode. |
 | flatness | float | A value from 0 through 1 that specifies how flat the resulting path is. For more information, see the [GraphicsPath.flatten()](/psd/python-net/aspose.psd/graphicspath/) methods. |
 
 ### Method: widen(pen) {#widen_pen_33}
@@ -783,7 +783,7 @@ Adds an additional outline to the path.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | A [Pen](/psd/python-net/aspose.psd/pen/) that specifies the width between the original outline of the path and the new outline this method creates. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | A [Pen](/psd/python-net/aspose.psd/pen/) that specifies the width between the original outline of the path and the new outline this method creates. |
 
 ### Method: widen(pen, matrix) {#widen_pen_matrix_34}
 
@@ -798,8 +798,8 @@ Adds an additional outline to the [GraphicsPath](/psd/python-net/aspose.psd/grap
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | A [Pen](/psd/python-net/aspose.psd/pen/) that specifies the width between the original outline of the path and the new outline this method creates. |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | A [Matrix](/psd/python-net/aspose.psd/matrix/) that specifies a transform to apply to the path before widening. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | A [Pen](/psd/python-net/aspose.psd/pen/) that specifies the width between the original outline of the path and the new outline this method creates. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | A [Matrix](/psd/python-net/aspose.psd/matrix/) that specifies a transform to apply to the path before widening. |
 
 ### Method: widen(pen, matrix, flatness) {#widen_pen_matrix_flatness_35}
 
@@ -814,7 +814,7 @@ Replaces this [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) with curv
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | A [Pen](/psd/python-net/aspose.psd/pen/) that specifies the width between the original outline of the path and the new outline this method creates. |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | A [Matrix](/psd/python-net/aspose.psd/matrix/) that specifies a transform to apply to the path before widening. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | A [Pen](/psd/python-net/aspose.psd/pen/) that specifies the width between the original outline of the path and the new outline this method creates. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | A [Matrix](/psd/python-net/aspose.psd/matrix/) that specifies a transform to apply to the path before widening. |
 | flatness | float | A value that specifies the flatness for curves. |
 

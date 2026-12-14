@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.psd.core.rawcolor/rawcolorhelper/
 
 **Full Name:** aspose.psd.fileformats.psd.core.rawcolor.RawColorHelper
 
-**Aspose.PSD Version:** 26.11.0
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

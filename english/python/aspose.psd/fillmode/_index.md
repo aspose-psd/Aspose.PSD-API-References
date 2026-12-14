@@ -1,7 +1,7 @@
 ---
 title: FillMode Enumeration
 type: docs
-weight: 5640
+weight: 5780
 url: /python-net/aspose.psd/fillmode/
 ---
 
@@ -11,7 +11,7 @@ Specifies how the interior of a closed path is filled.
 
 **Full Name:** aspose.psd.FillMode
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Members**
 | **Member name** | **Description** |

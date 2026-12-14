@@ -11,6 +11,7 @@ url: /python-net/aspose.psd.coreexceptions/
 ## **Classes**
 | **Class** | **Description** |
 | :- | :- |
+| [CancelRequestedException](/psd/python-net/aspose.psd.coreexceptions/cancelrequestedexception/) | Occurs when a cancellation requested using CancelToken |
 | [CompressorException](/psd/python-net/aspose.psd.coreexceptions/compressorexception/) | The compressor exception. |
 | [DataMissmatchError](/psd/python-net/aspose.psd.coreexceptions/datamissmatcherror/) | Data mismatch exception class |
 | [FrameworkException](/psd/python-net/aspose.psd.coreexceptions/frameworkexception/) | The PSD framework exception. This class is a core class for all Aspose.PSD exceptions.<br/>            Introduced to discriminate between the exceptions thrown by the Aspose.PSD engine and all other exception types. |

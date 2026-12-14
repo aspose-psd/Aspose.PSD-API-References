@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.coreexceptions.compressors/deflatecompressorexceptio
 
 **Inheritance:** CompressorException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.ai/ailayersection/
 
 **Inheritance:** AiDataSection
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
@@ -32,7 +32,7 @@ url: /python-net/aspose.psd.fileformats.ai/ailayersection/
 | is_shown | bool | r/w | Gets or sets a value indicating whether this layer is shown.<br/>            Displays all artwork contained in the layer on the artboard if true. |
 | is_template | bool | r/w | Gets or sets a value indicating whether this layer is a template layer. |
 | name | string | r/w | Gets or sets the layer name.<br/>            Specifies the name of the item as it appears in the Layers panel. |
-| raster_images | [AiRasterImageSection[]](/psd/python-net/aspose.psd.fileformats.ai/airasterimagesection) | r | Gets the raster images. |
+| raster_images | [AiRasterImageSection[]](/psd/python-net/aspose.psd.fileformats.ai/airasterimagesection/) | r | Gets the raster images. |
 | red | int | r/w | Gets or sets the red color component. |
 ## **Methods**
 | **Name** | **Description** |
@@ -54,7 +54,7 @@ Adds the raster image.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| raster_image | [AiRasterImageSection](/psd/python-net/aspose.psd.fileformats.ai/airasterimagesection) | The raster image. |
+| raster_image | [AiRasterImageSection](/psd/python-net/aspose.psd.fileformats.ai/airasterimagesection/) | The raster image. |
 
 ### Method: get_data() {#get_data__2}
 

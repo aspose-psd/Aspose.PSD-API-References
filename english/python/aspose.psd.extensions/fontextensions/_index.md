@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/fontextensions/
 
 **Full Name:** aspose.psd.extensions.FontExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -33,7 +33,7 @@ url: /python-net/aspose.psd.extensions/fontextensions/
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| font | [Font](/psd/python-net/aspose.psd.xmp.types.complex.font/font) |  |
+| font | [Font](/psd/python-net/aspose.psd/font/) |  |
 
 **Returns**
 
@@ -55,7 +55,7 @@ url: /python-net/aspose.psd.extensions/fontextensions/
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| font | [Font](/psd/python-net/aspose.psd.xmp.types.complex.font/font) |  |
+| font | [Font](/psd/python-net/aspose.psd/font/) |  |
 | font_unit | System.Drawing.GraphicsUnit |  |
 
 **Returns**

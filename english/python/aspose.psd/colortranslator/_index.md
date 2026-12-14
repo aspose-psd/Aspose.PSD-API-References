@@ -1,7 +1,7 @@
 ---
 title: ColorTranslator Class
 type: docs
-weight: 830
+weight: 890
 url: /python-net/aspose.psd/colortranslator/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/colortranslator/
 
 **Full Name:** aspose.psd.ColorTranslator
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -43,7 +43,7 @@ Takes color from the HTML color.
 
 | Type | Description |
 | :- | :- |
-| [Color](/psd/python-net/aspose.psd/color) | The color. |
+| [Color](/psd/python-net/aspose.psd/color/) | The color. |
 
 
 ### Method: from_ole(ole_color)  [static] {#from_ole_ole_color_2}
@@ -65,7 +65,7 @@ Takes color from the OLE color.
 
 | Type | Description |
 | :- | :- |
-| [Color](/psd/python-net/aspose.psd/color) | The color. |
+| [Color](/psd/python-net/aspose.psd/color/) | The color. |
 
 
 ### Method: from_win32(win_32_color)  [static] {#from_win32_win_32_color_3}
@@ -87,7 +87,7 @@ Takes color from the HTML color.
 
 | Type | Description |
 | :- | :- |
-| [Color](/psd/python-net/aspose.psd/color) | The color. |
+| [Color](/psd/python-net/aspose.psd/color/) | The color. |
 
 
 ### Method: to_html(c)  [static] {#to_html_c_4}
@@ -103,7 +103,7 @@ Creates HTML color  from the color.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| c | [Color](/psd/python-net/aspose.psd/color) | The color class. |
+| c | [Color](/psd/python-net/aspose.psd/color/) | The color class. |
 
 **Returns**
 
@@ -125,7 +125,7 @@ Translates OLE color to color.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| c | [Color](/psd/python-net/aspose.psd/color) | The color. |
+| c | [Color](/psd/python-net/aspose.psd/color/) | The color. |
 
 **Returns**
 
@@ -147,7 +147,7 @@ Translates the color to win32 color.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| c | [Color](/psd/python-net/aspose.psd/color) | The color. |
+| c | [Color](/psd/python-net/aspose.psd/color/) | The color. |
 
 **Returns**
 

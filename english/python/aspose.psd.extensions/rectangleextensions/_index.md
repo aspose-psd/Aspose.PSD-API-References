@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/rectangleextensions/
 
 **Full Name:** aspose.psd.extensions.RectangleExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -34,7 +34,7 @@ Converts the [Rectangle](/psd/python-net/aspose.psd/rectangle/) to the .
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to convert. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to convert. |
 
 **Returns**
 
@@ -56,7 +56,7 @@ Converts the [Rectangle](/psd/python-net/aspose.psd/rectangle/) to the .
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The rectangle to convert. |
+| rectangle | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The rectangle to convert. |
 
 **Returns**
 
@@ -78,13 +78,13 @@ Unions two rectangle.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The first rectangle. |
-| other_rectangle | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The second rectangle. |
+| rectangle | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The first rectangle. |
+| other_rectangle | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The second rectangle. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [RectangleF](/psd/python-net/aspose.psd/rectanglef) | New rectangle as union operation result |
+| [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | New rectangle as union operation result |
 
 

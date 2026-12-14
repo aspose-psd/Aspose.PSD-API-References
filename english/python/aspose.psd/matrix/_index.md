@@ -1,7 +1,7 @@
 ---
 title: Matrix Class
 type: docs
-weight: 2990
+weight: 3090
 url: /python-net/aspose.psd/matrix/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/matrix/
 
 **Full Name:** aspose.psd.Matrix
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -34,7 +34,7 @@ url: /python-net/aspose.psd/matrix/
 | TYPE_QUADRANT_ROTATION [static] | int | r | This flag bit indicates that the transform defined by this object<br/>            performs a quadrant rotation by some multiple of 90 degrees in<br/>            addition to the conversions indicated by other flag bits.<br/>            A rotation changes the angles of vectors by the same amount<br/>            regardless of the original direction of the vector and without<br/>            changing the length of the vector.<br/>            This flag bit is mutually exclusive with the TypeGeneralRotation flag. |
 | TYPE_TRANSLATION [static] | int | r | A translation moves the coordinates by a constant amount in x<br/>            and y without changing the length or angle of vectors. |
 | TYPE_UNIFORM_SCALE [static] | int | r | A uniform scale multiplies the length of vectors by the same amount<br/>            in both the x and y directions without changing the angle between<br/>            vectors.<br/>            This flag bit is mutually exclusive with the TypeGeneralScale flag. |
-| elements | float | r | Gets an array of floating-point values that represents the elements of this [Matrix](/psd/python-net/aspose.psd/matrix/). |
+| elements | float[] | r | Gets an array of floating-point values that represents the elements of this [Matrix](/psd/python-net/aspose.psd/matrix/). |
 | m11 | float | r | Gets the matrix element at first row first column. Represents scale along X axis. |
 | m12 | float | r | Gets the matrix element at first row second column. Represents shear along Y axis. |
 | m21 | float | r | Gets the matrix element at second row first column. Represents shear along X axis. |
@@ -101,7 +101,7 @@ Makes a copy of the [Matrix](/psd/python-net/aspose.psd/matrix/) class.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| origin | [Matrix](/psd/python-net/aspose.psd/matrix) | A base matrix for coping |
+| origin | [Matrix](/psd/python-net/aspose.psd/matrix/) | A base matrix for coping |
 
 ### Constructor: Matrix(rect, plgpts) {#Matrix_rect_plgpts_4}
 
@@ -116,8 +116,8 @@ Initializes a new instance of the [Matrix](/psd/python-net/aspose.psd/matrix/) c
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the rectangle to be transformed. |
-| plgpts | [PointF[]](/psd/python-net/aspose.psd/pointf) | An array of three [PointF](/psd/python-net/aspose.psd/pointf/) structures that represents the points of a parallelogram to which the upper-left, upper-right, and lower-left corners of the rectangle is to be transformed. The lower-right corner of the parallelogram is implied by the first three corners. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the rectangle to be transformed. |
+| plgpts | [PointF[]](/psd/python-net/aspose.psd/pointf/) | An array of three [PointF](/psd/python-net/aspose.psd/pointf/) structures that represents the points of a parallelogram to which the upper-left, upper-right, and lower-left corners of the rectangle is to be transformed. The lower-right corner of the parallelogram is implied by the first three corners. |
 
 ### Constructor: Matrix(rect, plgpts) {#Matrix_rect_plgpts_5}
 
@@ -132,8 +132,8 @@ Initializes a new instance of the [Matrix](/psd/python-net/aspose.psd/matrix/) c
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the rectangle to be transformed. |
-| plgpts | [Point[]](/psd/python-net/aspose.psd/point) | An array of three [PointF](/psd/python-net/aspose.psd/pointf/) structures that represents the points of a parallelogram to which the upper-left, upper-right, and lower-left corners of the rectangle is to be transformed. The lower-right corner of the parallelogram is implied by the first three corners. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the rectangle to be transformed. |
+| plgpts | [Point[]](/psd/python-net/aspose.psd/point/) | An array of three [PointF](/psd/python-net/aspose.psd/pointf/) structures that represents the points of a parallelogram to which the upper-left, upper-right, and lower-left corners of the rectangle is to be transformed. The lower-right corner of the parallelogram is implied by the first three corners. |
 
 ### Method: get_elements() {#get_elements__1}
 
@@ -148,7 +148,7 @@ Gets the copy of matrix elements.
 
 | Type | Description |
 | :- | :- |
-| float | A matrix elements copy. |
+| float[] | A matrix elements copy. |
 
 
 ### Method: multiply(tx) {#multiply_tx_2}
@@ -164,7 +164,7 @@ Multiplies this Matrix by the matrix specified in the matrix parameter using (de
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| tx | [Matrix](/psd/python-net/aspose.psd/matrix) | The matrix to multiply with. |
+| tx | [Matrix](/psd/python-net/aspose.psd/matrix/) | The matrix to multiply with. |
 
 ### Method: multiply(tx, order) {#multiply_tx_order_3}
 
@@ -179,8 +179,8 @@ Multiplies this Matrix by the matrix specified in the matrix parameter, and in t
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| tx | [Matrix](/psd/python-net/aspose.psd/matrix) | The tx. The tx. The tx. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | The order. The order. The order. |
+| tx | [Matrix](/psd/python-net/aspose.psd/matrix/) | The tx. The tx. The tx. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | The order. The order. The order. |
 
 ### Method: rotate(angle) {#rotate_angle_4}
 
@@ -211,7 +211,7 @@ Applies a clockwise rotation of an amount specified in the angle parameter, arou
 | Parameter | Type | Description |
 | :- | :- | :- |
 | angle | float | The rotate angle. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | The matrix order. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | The matrix order. |
 
 ### Method: rotate_at(angle, point) {#rotate_at_angle_point_6}
 
@@ -227,7 +227,7 @@ Applies a clockwise rotation about the specified point to this Matrix in the def
 | Parameter | Type | Description |
 | :- | :- | :- |
 | angle | float | The angle. |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | The point. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | The point. |
 
 ### Method: rotate_at(angle, point, order) {#rotate_at_angle_point_order_7}
 
@@ -243,8 +243,8 @@ Applies a clockwise rotation about the specified point to this Matrix in the spe
 | Parameter | Type | Description |
 | :- | :- | :- |
 | angle | float | The angle. |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | The point. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | The order. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | The point. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | The order. |
 
 ### Method: scale(scale_x, scale_y, order) {#scale_scale_x_scale_y_order_8}
 
@@ -261,7 +261,7 @@ Applies the specified scale vector (scaleX and scaleY) to this [Matrix](/psd/pyt
 | :- | :- | :- |
 | scale_x | float | The scale X. |
 | scale_y | float | The scale Y. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | The order. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | The order. |
 
 ### Method: scale(sx, sy) {#scale_sx_sy_9}
 
@@ -292,7 +292,7 @@ Applies the geometric transform represented by this [Matrix](/psd/python-net/asp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | The points. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | The points. |
 
 ### Method: translate(offset_x, offset_y, order) {#translate_offset_x_offset_y_order_11}
 
@@ -309,7 +309,7 @@ Applies the specified translation vector to this Matrix in the specified order.
 | :- | :- | :- |
 | offset_x | float | The offset X. |
 | offset_y | float | The offset Y. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | The order. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | The order. |
 
 ### Method: translate(tx, ty) {#translate_tx_ty_12}
 

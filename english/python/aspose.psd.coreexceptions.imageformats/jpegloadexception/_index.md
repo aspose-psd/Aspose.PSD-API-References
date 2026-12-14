@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.coreexceptions.imageformats/jpegloadexception/
 
 **Inheritance:** JpegException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -23,7 +23,7 @@ url: /python-net/aspose.psd.coreexceptions.imageformats/jpegloadexception/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| reason | JpegLoadException.ErrorReason | r/w | Gets or sets the reason of error. |
+| reason | [JpegLoadException+ErrorReason](/psd/python-net/aspose.psd.coreexceptions.imageformats/jpegloadexception+errorreason/) | r/w | Gets or sets the reason of error. |
 
 
 ### Constructor: JpegLoadException(message) {#JpegLoadException_message_1}
@@ -55,5 +55,5 @@ Initializes a new instance of the [JpegLoadException](/psd/python-net/aspose.psd
 | Parameter | Type | Description |
 | :- | :- | :- |
 | message | string | The exception message. |
-| reason | JpegLoadException.ErrorReason | The reason of error. |
+| reason | [JpegLoadException+ErrorReason](/psd/python-net/aspose.psd.coreexceptions.imageformats/jpegloadexception+errorreason/) | The reason of error. |
 

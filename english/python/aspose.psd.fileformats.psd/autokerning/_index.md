@@ -1,7 +1,7 @@
 ---
 title: AutoKerning Enumeration
 type: docs
-weight: 2370
+weight: 2500
 url: /python-net/aspose.psd.fileformats.psd/autokerning/
 ---
 
@@ -11,7 +11,7 @@ The Photoshop auto kerning mode (distance between symbols).
 
 **Full Name:** aspose.psd.fileformats.psd.AutoKerning
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Members**
 | **Member name** | **Description** |

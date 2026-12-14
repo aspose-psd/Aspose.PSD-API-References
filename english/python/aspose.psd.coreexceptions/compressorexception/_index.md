@@ -1,7 +1,7 @@
 ---
 title: CompressorException Class
 type: docs
-weight: 20
+weight: 30
 url: /python-net/aspose.psd.coreexceptions/compressorexception/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.coreexceptions/compressorexception/
 
 **Inheritance:** FrameworkException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

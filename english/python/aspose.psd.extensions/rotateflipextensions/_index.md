@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/rotateflipextensions/
 
 **Full Name:** aspose.psd.extensions.RotateFlipExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,7 +32,7 @@ url: /python-net/aspose.psd.extensions/rotateflipextensions/
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rotate_flip_type | [RotateFlipType](/psd/python-net/aspose.psd/rotatefliptype) |  |
+| rotate_flip_type | [RotateFlipType](/psd/python-net/aspose.psd/rotatefliptype/) |  |
 
 **Returns**
 

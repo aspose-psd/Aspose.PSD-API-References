@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.brushes/lineargradientbrush/
 
 **Inheritance:** LinearGradientBrushBase
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -29,19 +29,19 @@ url: /python-net/aspose.psd.brushes/lineargradientbrush/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | angle | float | r/w | Gets or sets the gradient angle. |
-| blend | [Blend](/psd/python-net/aspose.psd/blend) | r/w | Gets or sets a [Blend](/psd/python-net/aspose.psd/blend/) that specifies positions and factors that define a custom falloff for the gradient. |
+| blend | [Blend](/psd/python-net/aspose.psd/blend/) | r/w | Gets or sets a [Blend](/psd/python-net/aspose.psd/blend/) that specifies positions and factors that define a custom falloff for the gradient. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
-| end_color | [Color](/psd/python-net/aspose.psd/color) | r/w | Gets or sets the ending gradient color. |
+| end_color | [Color](/psd/python-net/aspose.psd/color/) | r/w | Gets or sets the ending gradient color. |
 | gamma_correction | bool | r/w | Gets or sets a value indicating whether gamma correction is enabled for this [LinearGradientBrushBase](/psd/python-net/aspose.psd.brushes/lineargradientbrushbase/). |
-| interpolation_colors | [ColorBlend](/psd/python-net/aspose.psd/colorblend) | r/w | Gets or sets a [ColorBlend](/psd/python-net/aspose.psd/colorblend/) that defines a multicolor linear gradient. |
+| interpolation_colors | [ColorBlend](/psd/python-net/aspose.psd/colorblend/) | r/w | Gets or sets a [ColorBlend](/psd/python-net/aspose.psd/colorblend/) that defines a multicolor linear gradient. |
 | is_angle_scalable | bool | r/w | Gets or sets a value indicating whether [LinearGradientBrushBase.angle](/psd/python-net/aspose.psd.brushes/lineargradientbrushbase/) is changed during trasnformations with this [LinearGradientBrushBase](/psd/python-net/aspose.psd.brushes/lineargradientbrushbase/). |
 | is_transform_changed | bool | r | Gets a value indicating whether transformations were changed in some way. For example setting the transformation matrix or<br/>            calling any of the methods altering the transformation matrix. The property is introduced for backward compatibility with GDI+. |
-| linear_colors | [Color[]](/psd/python-net/aspose.psd/color) | r/w | Gets or sets the starting and ending colors of the gradient. |
+| linear_colors | [Color[]](/psd/python-net/aspose.psd/color/) | r/w | Gets or sets the starting and ending colors of the gradient. |
 | opacity | float | r/w | Gets or sets the brush opacity. The value should be between 0 and 1. Value of 0 means that brush is fully visible, value of 1 means the brush is fully opaque. |
-| rectangle | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | r/w | Gets or sets a rectangular region that defines the starting and ending points of the gradient. |
-| start_color | [Color](/psd/python-net/aspose.psd/color) | r/w | Gets or sets the starting gradient color. |
-| transform | [Matrix](/psd/python-net/aspose.psd/matrix) | r/w | Gets or sets a copy [Matrix](/psd/python-net/aspose.psd/matrix/) that defines a local geometric transform for this [TransformBrush](/psd/python-net/aspose.psd.brushes/transformbrush/). |
-| wrap_mode | [WrapMode](/psd/python-net/aspose.psd/wrapmode) | r/w | Gets or sets a [WrapMode](/psd/python-net/aspose.psd/wrapmode/) enumeration that indicates the wrap mode for this [TransformBrush](/psd/python-net/aspose.psd.brushes/transformbrush/). |
+| rectangle | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | r/w | Gets or sets a rectangular region that defines the starting and ending points of the gradient. |
+| start_color | [Color](/psd/python-net/aspose.psd/color/) | r/w | Gets or sets the starting gradient color. |
+| transform | [Matrix](/psd/python-net/aspose.psd/matrix/) | r/w | Gets or sets a copy [Matrix](/psd/python-net/aspose.psd/matrix/) that defines a local geometric transform for this [TransformBrush](/psd/python-net/aspose.psd.brushes/transformbrush/). |
+| wrap_mode | [WrapMode](/psd/python-net/aspose.psd/wrapmode/) | r/w | Gets or sets a [WrapMode](/psd/python-net/aspose.psd/wrapmode/) enumeration that indicates the wrap mode for this [TransformBrush](/psd/python-net/aspose.psd.brushes/transformbrush/). |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -83,10 +83,10 @@ Initializes a new instance of the [LinearGradientBrush](/psd/python-net/aspose.p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point1 | [Point](/psd/python-net/aspose.psd/point) | A [Point](/psd/python-net/aspose.psd/point/) structure that represents the starting point of the linear gradient. |
-| point2 | [Point](/psd/python-net/aspose.psd/point) | A [Point](/psd/python-net/aspose.psd/point/) structure that represents the endpoint of the linear gradient. |
-| color1 | [Color](/psd/python-net/aspose.psd/color) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the starting color of the linear gradient. |
-| color2 | [Color](/psd/python-net/aspose.psd/color) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the ending color of the linear gradient. |
+| point1 | [Point](/psd/python-net/aspose.psd/point/) | A [Point](/psd/python-net/aspose.psd/point/) structure that represents the starting point of the linear gradient. |
+| point2 | [Point](/psd/python-net/aspose.psd/point/) | A [Point](/psd/python-net/aspose.psd/point/) structure that represents the endpoint of the linear gradient. |
+| color1 | [Color](/psd/python-net/aspose.psd/color/) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the starting color of the linear gradient. |
+| color2 | [Color](/psd/python-net/aspose.psd/color/) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the ending color of the linear gradient. |
 
 ### Constructor: LinearGradientBrush(point1, point2, color1, color2) {#LinearGradientBrush_point1_point2_color1_color2_3}
 
@@ -101,10 +101,10 @@ Initializes a new instance of the [LinearGradientBrush](/psd/python-net/aspose.p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point1 | [PointF](/psd/python-net/aspose.psd/pointf) | A [Point](/psd/python-net/aspose.psd/point/) structure that represents the starting point of the linear gradient. |
-| point2 | [PointF](/psd/python-net/aspose.psd/pointf) | A [Point](/psd/python-net/aspose.psd/point/) structure that represents the endpoint of the linear gradient. |
-| color1 | [Color](/psd/python-net/aspose.psd/color) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the starting color of the linear gradient. |
-| color2 | [Color](/psd/python-net/aspose.psd/color) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the ending color of the linear gradient. |
+| point1 | [PointF](/psd/python-net/aspose.psd/pointf/) | A [Point](/psd/python-net/aspose.psd/point/) structure that represents the starting point of the linear gradient. |
+| point2 | [PointF](/psd/python-net/aspose.psd/pointf/) | A [Point](/psd/python-net/aspose.psd/point/) structure that represents the endpoint of the linear gradient. |
+| color1 | [Color](/psd/python-net/aspose.psd/color/) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the starting color of the linear gradient. |
+| color2 | [Color](/psd/python-net/aspose.psd/color/) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the ending color of the linear gradient. |
 
 ### Constructor: LinearGradientBrush(rect, color1, color2, angle) {#LinearGradientBrush_rect_color1_color2_angle_4}
 
@@ -119,9 +119,9 @@ Initializes a new instance of the [LinearGradientBrush](/psd/python-net/aspose.p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the bounds of the linear gradient. |
-| color1 | [Color](/psd/python-net/aspose.psd/color) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the starting color for the gradient. |
-| color2 | [Color](/psd/python-net/aspose.psd/color) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the ending color for the gradient. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the bounds of the linear gradient. |
+| color1 | [Color](/psd/python-net/aspose.psd/color/) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the starting color for the gradient. |
+| color2 | [Color](/psd/python-net/aspose.psd/color/) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the ending color for the gradient. |
 | angle | float | The angle, measured in degrees clockwise from the x-axis, of the gradient's orientation line. |
 
 ### Constructor: LinearGradientBrush(rect, color1, color2, angle) {#LinearGradientBrush_rect_color1_color2_angle_5}
@@ -137,9 +137,9 @@ Initializes a new instance of the [LinearGradientBrush](/psd/python-net/aspose.p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the bounds of the linear gradient. |
-| color1 | [Color](/psd/python-net/aspose.psd/color) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the starting color for the gradient. |
-| color2 | [Color](/psd/python-net/aspose.psd/color) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the ending color for the gradient. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the bounds of the linear gradient. |
+| color1 | [Color](/psd/python-net/aspose.psd/color/) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the starting color for the gradient. |
+| color2 | [Color](/psd/python-net/aspose.psd/color/) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the ending color for the gradient. |
 | angle | float | The angle, measured in degrees clockwise from the x-axis, of the gradient's orientation line. |
 
 ### Constructor: LinearGradientBrush(rect, color1, color2, angle, is_angle_scalable) {#LinearGradientBrush_rect_color1_color2_angle_is_angle_scalable_6}
@@ -155,9 +155,9 @@ Initializes a new instance of the [LinearGradientBrush](/psd/python-net/aspose.p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the bounds of the linear gradient. |
-| color1 | [Color](/psd/python-net/aspose.psd/color) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the starting color for the gradient. |
-| color2 | [Color](/psd/python-net/aspose.psd/color) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the ending color for the gradient. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the bounds of the linear gradient. |
+| color1 | [Color](/psd/python-net/aspose.psd/color/) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the starting color for the gradient. |
+| color2 | [Color](/psd/python-net/aspose.psd/color/) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the ending color for the gradient. |
 | angle | float | The angle, measured in degrees clockwise from the x-axis, of the gradient's orientation line. |
 | is_angle_scalable | bool | if set to <c>true</c> the angle is changed during transformations with this [LinearGradientBrush](/psd/python-net/aspose.psd.brushes/lineargradientbrush/). |
 
@@ -174,9 +174,9 @@ Initializes a new instance of the [LinearGradientBrush](/psd/python-net/aspose.p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the bounds of the linear gradient. |
-| color1 | [Color](/psd/python-net/aspose.psd/color) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the starting color for the gradient. |
-| color2 | [Color](/psd/python-net/aspose.psd/color) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the ending color for the gradient. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the bounds of the linear gradient. |
+| color1 | [Color](/psd/python-net/aspose.psd/color/) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the starting color for the gradient. |
+| color2 | [Color](/psd/python-net/aspose.psd/color/) | A [Color](/psd/python-net/aspose.psd/color/) structure that represents the ending color for the gradient. |
 | angle | float | The angle, measured in degrees clockwise from the x-axis, of the gradient's orientation line. |
 | is_angle_scalable | bool | if set to <c>true</c> the angle is changed during transformations with this [LinearGradientBrush](/psd/python-net/aspose.psd.brushes/lineargradientbrush/). |
 
@@ -193,7 +193,7 @@ Creates a new deep clone of the current [Brush](/psd/python-net/aspose.psd/brush
 
 | Type | Description |
 | :- | :- |
-| [Brush](/psd/python-net/aspose.psd/brush) | A new [Brush](/psd/python-net/aspose.psd/brush/) which is the deep clone of this [Brush](/psd/python-net/aspose.psd/brush/) instance. |
+| [Brush](/psd/python-net/aspose.psd/brush/) | A new [Brush](/psd/python-net/aspose.psd/brush/) which is the deep clone of this [Brush](/psd/python-net/aspose.psd/brush/) instance. |
 
 
 ### Method: multiply_transform(matrix) {#multiply_transform_matrix_2}
@@ -209,7 +209,7 @@ Multiplies the [Matrix](/psd/python-net/aspose.psd/matrix/) that represents the 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to multiply the geometric transform. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to multiply the geometric transform. |
 
 ### Method: multiply_transform(matrix, order) {#multiply_transform_matrix_order_3}
 
@@ -224,8 +224,8 @@ Multiplies the [Matrix](/psd/python-net/aspose.psd/matrix/) that represents the 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to multiply the geometric transform. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies in which order to multiply the two matrices. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to multiply the geometric transform. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies in which order to multiply the two matrices. |
 
 ### Method: rotate_transform(angle) {#rotate_transform_angle_4}
 
@@ -256,7 +256,7 @@ Rotates the local geometric transform by the specified amount in the specified o
 | Parameter | Type | Description |
 | :- | :- | :- |
 | angle | float | The angle of rotation. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies whether to append or prepend the rotation matrix. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies whether to append or prepend the rotation matrix. |
 
 ### Method: scale_transform(sx, sy) {#scale_transform_sx_sy_6}
 
@@ -289,7 +289,7 @@ Scales the local geometric transform by the specified amounts in the specified o
 | :- | :- | :- |
 | sx | float | The amount by which to scale the transform in the x-axis direction. |
 | sy | float | The amount by which to scale the transform in the y-axis direction. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies whether to append or prepend the scaling matrix. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies whether to append or prepend the scaling matrix. |
 
 ### Method: set_blend_triangular_shape(focus) {#set_blend_triangular_shape_focus_8}
 
@@ -384,5 +384,5 @@ Translates the local geometric transform by the specified dimensions in the spec
 | :- | :- | :- |
 | dx | float | The value of the translation in x. |
 | dy | float | The value of the translation in y. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | The order (prepend or append) in which to apply the translation. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | The order (prepend or append) in which to apply the translation. |
 

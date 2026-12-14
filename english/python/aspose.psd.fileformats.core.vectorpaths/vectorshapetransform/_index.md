@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/vectorshapetransform/
 
 **Full Name:** aspose.psd.fileformats.core.vectorpaths.VectorShapeTransform
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -20,12 +20,12 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/vectorshapetransform/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| tx | double | r/w | Gets or sets the TX value. |
-| ty | double | r/w | Gets or sets the TY value. |
-| xx | double | r/w | Gets or sets the XX value. |
-| xy | double | r/w | Gets or sets the XY value. |
-| yx | double | r/w | Gets or sets the YX value. |
-| yy | double | r/w | Gets or sets the YY value. |
+| tx | float | r/w | Gets or sets the TX value. |
+| ty | float | r/w | Gets or sets the TY value. |
+| xx | float | r/w | Gets or sets the XX value. |
+| xy | float | r/w | Gets or sets the XY value. |
+| yx | float | r/w | Gets or sets the YX value. |
+| yy | float | r/w | Gets or sets the YY value. |
 
 
 ### Constructor: VectorShapeTransform() {#VectorShapeTransform__1}

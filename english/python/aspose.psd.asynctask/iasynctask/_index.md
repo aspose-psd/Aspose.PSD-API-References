@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.asynctask/iasynctask/
 
 **Full Name:** aspose.psd.asynctask.IAsyncTask
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
@@ -19,8 +19,8 @@ url: /python-net/aspose.psd.asynctask/iasynctask/
 | is_busy | bool | r | Gets a value indicating whether this task is currently running. |
 | is_canceled | bool | r | Gets a value indicating whether this task was canceled. |
 | is_faulted | bool | r | Gets a value indicating whether this task was faulted. |
-| progress | [AsyncTaskProgress](/psd/python-net/aspose.psd.asynctask/asynctaskprogress) | r | Gets the progress of the asynchronous task. |
-| result | object | r | Gets the result of this task. |
+| progress | [AsyncTaskProgress](/psd/python-net/aspose.psd.asynctask/asynctaskprogress/) | r | Gets the progress of the asynchronous task. |
+| result | System.Object | r | Gets the result of this task. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |

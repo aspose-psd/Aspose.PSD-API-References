@@ -1,7 +1,7 @@
 ---
 title: Graphics Class
 type: docs
-weight: 1540
+weight: 1630
 url: /python-net/aspose.psd/graphics/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/graphics/
 
 **Full Name:** aspose.psd.Graphics
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -20,19 +20,19 @@ url: /python-net/aspose.psd/graphics/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| clip | [Region](/psd/python-net/aspose.psd/region) | r/w | Gets or sets the clip region. |
-| compositing_quality | [CompositingQuality](/psd/python-net/aspose.psd/compositingquality) | r/w | Gets or sets the compositing quality. |
+| clip | [Region](/psd/python-net/aspose.psd/region/) | r/w | Gets or sets the clip region. |
+| compositing_quality | [CompositingQuality](/psd/python-net/aspose.psd/compositingquality/) | r/w | Gets or sets the compositing quality. |
 | dpi_x | float | r | Gets the horizontal resolution of this Aspose.PSD.Graphics. |
 | dpi_y | float | r | Gets the vertical resolution of this Aspose.PSD.Graphics. |
-| image | [Image](/psd/python-net/aspose.psd/image) | r | Gets the image. |
-| interpolation_mode | [InterpolationMode](/psd/python-net/aspose.psd/interpolationmode) | r/w | Gets or sets the interpolation mode. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | r | Gets the image. |
+| interpolation_mode | [InterpolationMode](/psd/python-net/aspose.psd/interpolationmode/) | r/w | Gets or sets the interpolation mode. |
 | is_in_begin_update_call | bool | r | Gets a value indicating whether graphics is in BeginUpdate call state. |
 | page_scale | float | r/w | Gets or sets the scaling between world units and page units for this Aspose.PSD.Graphics. |
-| page_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | r/w | Gets or sets the unit of measure used for page coordinates in this Aspose.PSD.Graphics. |
-| paintable_image_options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | r/w | Gets or sets image options, used to create paintable vactor images to draw. |
-| smoothing_mode | [SmoothingMode](/psd/python-net/aspose.psd/smoothingmode) | r/w | Gets or sets the smoothing mode. |
-| text_rendering_hint | [TextRenderingHint](/psd/python-net/aspose.psd/textrenderinghint) | r/w | Gets or sets the text rendering hint. |
-| transform | [Matrix](/psd/python-net/aspose.psd/matrix) | r/w | Gets or sets a copy of the geometric world transformation for this [Graphics](/psd/python-net/aspose.psd/graphics/). |
+| page_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | r/w | Gets or sets the unit of measure used for page coordinates in this Aspose.PSD.Graphics. |
+| paintable_image_options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | r/w | Gets or sets image options, used to create paintable vactor images to draw. |
+| smoothing_mode | [SmoothingMode](/psd/python-net/aspose.psd/smoothingmode/) | r/w | Gets or sets the smoothing mode. |
+| text_rendering_hint | [TextRenderingHint](/psd/python-net/aspose.psd/textrenderinghint/) | r/w | Gets or sets the text rendering hint. |
+| transform | [Matrix](/psd/python-net/aspose.psd/matrix/) | r/w | Gets or sets a copy of the geometric world transformation for this [Graphics](/psd/python-net/aspose.psd/graphics/). |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -167,7 +167,7 @@ Initializes a new instance of the [Graphics](/psd/python-net/aspose.psd/graphics
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The source image. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The source image. |
 
 ### Method: clear(color) {#clear_color_1}
 
@@ -182,7 +182,7 @@ Clears the graphics surface using the specified color.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color | [Color](/psd/python-net/aspose.psd/color) | The color to clear the graphics surface by. |
+| color | [Color](/psd/python-net/aspose.psd/color/) | The color to clear the graphics surface by. |
 
 ### Method: draw_arc(pen, rect, start_angle, sweep_angle) {#draw_arc_pen_rect_start_angle_sweep_angle_2}
 
@@ -197,8 +197,8 @@ Draws an arc representing a portion of an ellipse specified by a [RectangleF](/p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the arc. |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that defines the boundaries of the ellipse. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the arc. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that defines the boundaries of the ellipse. |
 | start_angle | float | Angle in degrees measured clockwise from the x-axis to the starting point of the arc. |
 | sweep_angle | float | Angle in degrees measured clockwise from the <paramref name="startAngle" /> parameter to ending point of the arc. |
 
@@ -215,8 +215,8 @@ Draws an arc representing a portion of an ellipse specified by a [RectangleF](/p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the arc. |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that defines the boundaries of the ellipse. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the arc. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that defines the boundaries of the ellipse. |
 | start_angle | float | Angle in degrees measured clockwise from the x-axis to the starting point of the arc. |
 | sweep_angle | float | Angle in degrees measured clockwise from the <paramref name="startAngle" /> parameter to ending point of the arc. |
 
@@ -233,7 +233,7 @@ Draws an arc representing a portion of an ellipse specified by a pair of coordin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the arc. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the arc. |
 | x | float | The x-coordinate of the upper-left corner of the rectangle that defines the ellipse. |
 | y | float | The y-coordinate of the upper-left corner of the rectangle that defines the ellipse. |
 | width | float | Width of the rectangle that defines the ellipse. |
@@ -254,7 +254,7 @@ Draws an arc representing a portion of an ellipse specified by a pair of coordin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the arc. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the arc. |
 | x | int | The x-coordinate of the upper-left corner of the rectangle that defines the ellipse. |
 | y | int | The y-coordinate of the upper-left corner of the rectangle that defines the ellipse. |
 | width | int | Width of the rectangle that defines the ellipse. |
@@ -275,11 +275,11 @@ Draws a Bézier spline defined by four [PointF](/psd/python-net/aspose.psd/point
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the curve. |
-| pt1 | [PointF](/psd/python-net/aspose.psd/pointf) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the starting point of the curve. |
-| pt2 | [PointF](/psd/python-net/aspose.psd/pointf) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the first control point for the curve. |
-| pt3 | [PointF](/psd/python-net/aspose.psd/pointf) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the second control point for the curve. |
-| pt4 | [PointF](/psd/python-net/aspose.psd/pointf) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the ending point of the curve. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the curve. |
+| pt1 | [PointF](/psd/python-net/aspose.psd/pointf/) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the starting point of the curve. |
+| pt2 | [PointF](/psd/python-net/aspose.psd/pointf/) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the first control point for the curve. |
+| pt3 | [PointF](/psd/python-net/aspose.psd/pointf/) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the second control point for the curve. |
+| pt4 | [PointF](/psd/python-net/aspose.psd/pointf/) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the ending point of the curve. |
 
 ### Method: draw_bezier(pen, pt1, pt2, pt3, pt4) {#draw_bezier_pen_pt1_pt2_pt3_pt4_7}
 
@@ -294,11 +294,11 @@ Draws a Bézier spline defined by four [PointF](/psd/python-net/aspose.psd/point
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the curve. |
-| pt1 | [Point](/psd/python-net/aspose.psd/point) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the starting point of the curve. |
-| pt2 | [Point](/psd/python-net/aspose.psd/point) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the first control point for the curve. |
-| pt3 | [Point](/psd/python-net/aspose.psd/point) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the second control point for the curve. |
-| pt4 | [Point](/psd/python-net/aspose.psd/point) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the ending point of the curve. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the curve. |
+| pt1 | [Point](/psd/python-net/aspose.psd/point/) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the starting point of the curve. |
+| pt2 | [Point](/psd/python-net/aspose.psd/point/) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the first control point for the curve. |
+| pt3 | [Point](/psd/python-net/aspose.psd/point/) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the second control point for the curve. |
+| pt4 | [Point](/psd/python-net/aspose.psd/point/) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the ending point of the curve. |
 
 ### Method: draw_bezier(pen, x1, y1, x2, y2, x3, y3, x4, y4) {#draw_bezier_pen_x1_y1_x2_y2_x3_y3_x4_y4_8}
 
@@ -313,7 +313,7 @@ Draws a Bézier spline defined by four ordered pairs of coordinates that represe
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the curve. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the curve. |
 | x1 | float | The x-coordinate of the starting point of the curve. |
 | y1 | float | The y-coordinate of the starting point of the curve. |
 | x2 | float | The x-coordinate of the first control point of the curve. |
@@ -336,8 +336,8 @@ Draws a series of Bézier splines from an array of [Point](/psd/python-net/aspos
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the curve. |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | Array of [Point](/psd/python-net/aspose.psd/point/) structures that represent the points that determine the curve. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the curve. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of [Point](/psd/python-net/aspose.psd/point/) structures that represent the points that determine the curve. |
 
 ### Method: draw_beziers(pen, points) {#draw_beziers_pen_points_10}
 
@@ -352,8 +352,8 @@ Draws a series of Bézier splines from an array of [Point](/psd/python-net/aspos
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the curve. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [Point](/psd/python-net/aspose.psd/point/) structures that represent the points that determine the curve. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the curve. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [Point](/psd/python-net/aspose.psd/point/) structures that represent the points that determine the curve. |
 
 ### Method: draw_closed_curve(pen, points) {#draw_closed_curve_pen_points_11}
 
@@ -368,8 +368,8 @@ Draws a closed cardinal spline defined by an array of [PointF](/psd/python-net/a
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
 
 ### Method: draw_closed_curve(pen, points) {#draw_closed_curve_pen_points_12}
 
@@ -384,8 +384,8 @@ Draws a closed cardinal spline defined by an array of [PointF](/psd/python-net/a
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
 
 ### Method: draw_closed_curve(pen, points, tension) {#draw_closed_curve_pen_points_tension_13}
 
@@ -400,8 +400,8 @@ Draws a closed cardinal spline defined by an array of [PointF](/psd/python-net/a
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: draw_closed_curve(pen, points, tension) {#draw_closed_curve_pen_points_tension_14}
@@ -417,8 +417,8 @@ Draws a closed cardinal spline defined by an array of [PointF](/psd/python-net/a
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: draw_curve(pen, points) {#draw_curve_pen_points_15}
@@ -434,8 +434,8 @@ Draws a cardinal spline through a specified array of [PointF](/psd/python-net/as
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
 
 ### Method: draw_curve(pen, points) {#draw_curve_pen_points_16}
 
@@ -450,8 +450,8 @@ Draws a cardinal spline through a specified array of [PointF](/psd/python-net/as
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
 
 ### Method: draw_curve(pen, points, offset, number_of_segments) {#draw_curve_pen_points_offset_number_of_segments_17}
 
@@ -466,8 +466,8 @@ Draws a cardinal spline through a specified array of [PointF](/psd/python-net/as
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
 | offset | int | Offset from the first element in the array of the <paramref name="points" /> parameter to the starting point in the curve. |
 | number_of_segments | int | Number of segments after the starting point to include in the curve. |
 
@@ -484,8 +484,8 @@ Draws a cardinal spline through a specified array of [PointF](/psd/python-net/as
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
 | offset | int | Offset from the first element in the array of the <paramref name="points" /> parameter to the starting point in the curve. |
 | number_of_segments | int | Number of segments after the starting point to include in the curve. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
@@ -503,8 +503,8 @@ Draws a cardinal spline through a specified array of [PointF](/psd/python-net/as
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
 | offset | int | Offset from the first element in the array of the <paramref name="points" /> parameter to the starting point in the curve. |
 | number_of_segments | int | Number of segments after the starting point to include in the curve. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
@@ -522,8 +522,8 @@ Draws a cardinal spline through a specified array of [PointF](/psd/python-net/as
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the points that define the curve. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the points that define the curve. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: draw_curve(pen, points, tension) {#draw_curve_pen_points_tension_21}
@@ -539,8 +539,8 @@ Draws a cardinal spline through a specified array of [PointF](/psd/python-net/as
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the points that define the curve. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and height of the curve. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the points that define the curve. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: draw_ellipse(pen, rect) {#draw_ellipse_pen_rect_22}
@@ -556,8 +556,8 @@ Draws an ellipse defined by a bounding [RectangleF](/psd/python-net/aspose.psd/r
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the ellipse. |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that defines the boundaries of the ellipse. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the ellipse. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that defines the boundaries of the ellipse. |
 
 ### Method: draw_ellipse(pen, rect) {#draw_ellipse_pen_rect_23}
 
@@ -572,8 +572,8 @@ Draws an ellipse defined by a bounding [RectangleF](/psd/python-net/aspose.psd/r
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the ellipse. |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that defines the boundaries of the ellipse. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the ellipse. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that defines the boundaries of the ellipse. |
 
 ### Method: draw_ellipse(pen, x, y, width, height) {#draw_ellipse_pen_x_y_width_height_24}
 
@@ -588,7 +588,7 @@ Draws an ellipse defined by a bounding rectangle specified by a pair of coordina
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the ellipse. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the ellipse. |
 | x | float | The x-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse. |
 | y | float | The y-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse. |
 | width | float | Width of the bounding rectangle that defines the ellipse. |
@@ -607,7 +607,7 @@ Draws an ellipse defined by a bounding rectangle specified by a pair of coordina
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the ellipse. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the ellipse. |
 | x | int | The x-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse. |
 | y | int | The y-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse. |
 | width | int | Width of the bounding rectangle that defines the ellipse. |
@@ -626,8 +626,8 @@ Draws the specified portion of the specified <paramref name="image" /> at the sp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) | The image to draw. |
-| dest_points | [Point[]](/psd/python-net/aspose.psd/point) | Array of three PointF structures that define a parallelogram. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw. |
+| dest_points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of three PointF structures that define a parallelogram. |
 
 ### Method: draw_image(image, dest_points) {#draw_image_image_dest_points_27}
 
@@ -642,8 +642,8 @@ Draws the specified portion of the specified <paramref name="image" /> at the sp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) | The image to draw. |
-| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of three PointF structures that define a parallelogram. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw. |
+| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of three PointF structures that define a parallelogram. |
 
 ### Method: draw_image(image, dest_points, src_rect) {#draw_image_image_dest_points_src_rect_28}
 
@@ -658,9 +658,9 @@ Draws the specified portion of the specified <paramref name="image" /> at the sp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) | The image to draw. |
-| dest_points | [Point[]](/psd/python-net/aspose.psd/point) | Array of three PointF structures that define a parallelogram. |
-| src_rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The source rectangle. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw. |
+| dest_points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of three PointF structures that define a parallelogram. |
+| src_rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The source rectangle. |
 
 ### Method: draw_image(image, dest_points, src_rect) {#draw_image_image_dest_points_src_rect_29}
 
@@ -675,9 +675,9 @@ Draws the specified portion of the specified <paramref name="image" /> at the sp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) | The image to draw. |
-| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of three PointF structures that define a parallelogram. |
-| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The source rectangle. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw. |
+| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of three PointF structures that define a parallelogram. |
+| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The source rectangle. |
 
 ### Method: draw_image(image, dest_points, src_rect, src_unit) {#draw_image_image_dest_points_src_rect_src_unit_30}
 
@@ -692,10 +692,10 @@ Draws the specified portion of the specified <paramref name="image" /> at the sp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) | The image to draw. |
-| dest_points | [Point[]](/psd/python-net/aspose.psd/point) | Array of three PointF structures that define a parallelogram. |
-| src_rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The source rectangle. |
-| src_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The units of measure. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw. |
+| dest_points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of three PointF structures that define a parallelogram. |
+| src_rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The source rectangle. |
+| src_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The units of measure. |
 
 ### Method: draw_image(image, dest_points, src_rect, src_unit) {#draw_image_image_dest_points_src_rect_src_unit_31}
 
@@ -710,10 +710,10 @@ Draws the specified portion of the specified <paramref name="image" /> at the sp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) | The image to draw. |
-| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of three PointF structures that define a parallelogram. |
-| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The source rectangle. |
-| src_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The units of measure. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw. |
+| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of three PointF structures that define a parallelogram. |
+| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The source rectangle. |
+| src_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The units of measure. |
 
 ### Method: draw_image(image, dest_points, src_rect, src_unit, image_attributes) {#draw_image_image_dest_points_src_rect_src_unit_image_attributes_32}
 
@@ -728,11 +728,11 @@ Draws the specified portion of the specified <paramref name="image" /> at the sp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) | The image to draw. |
-| dest_points | [Point[]](/psd/python-net/aspose.psd/point) | Array of three PointF structures that define a parallelogram. |
-| src_rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The source rectangle. |
-| src_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The units of measure. |
-| image_attributes | [ImageAttributes](/psd/python-net/aspose.psd/imageattributes) | The image attributes. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw. |
+| dest_points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of three PointF structures that define a parallelogram. |
+| src_rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The source rectangle. |
+| src_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The units of measure. |
+| image_attributes | [ImageAttributes](/psd/python-net/aspose.psd/imageattributes/) | The image attributes. |
 
 ### Method: draw_image(image, dest_points, src_rect, src_unit, image_attributes) {#draw_image_image_dest_points_src_rect_src_unit_image_attributes_33}
 
@@ -747,11 +747,11 @@ Draws the specified portion of the specified <paramref name="image" /> at the sp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) | The image to draw. |
-| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of three PointF structures that define a parallelogram. |
-| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The source rectangle. |
-| src_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The units of measure. |
-| image_attributes | [ImageAttributes](/psd/python-net/aspose.psd/imageattributes) | The image attributes. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw. |
+| dest_points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of three PointF structures that define a parallelogram. |
+| src_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The source rectangle. |
+| src_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The units of measure. |
+| image_attributes | [ImageAttributes](/psd/python-net/aspose.psd/imageattributes/) | The image attributes. |
 
 ### Method: draw_image(source_image, point) {#draw_image_source_image_point_34}
 
@@ -766,8 +766,8 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/), usin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the upper-left corner of the drawn image. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the upper-left corner of the drawn image. |
 
 ### Method: draw_image(source_image, point) {#draw_image_source_image_point_35}
 
@@ -782,8 +782,8 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/), usin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| point | [Point](/psd/python-net/aspose.psd/point) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the upper-left corner of the drawn image. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| point | [Point](/psd/python-net/aspose.psd/point/) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that represents the upper-left corner of the drawn image. |
 
 ### Method: draw_image(source_image, rect) {#draw_image_source_image_rect_36}
 
@@ -798,8 +798,8 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/) at th
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the location and size of the drawn image. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the location and size of the drawn image. |
 
 ### Method: draw_image(source_image, rect) {#draw_image_source_image_rect_37}
 
@@ -814,8 +814,8 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/) at th
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the location and size of the drawn image. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the location and size of the drawn image. |
 
 ### Method: draw_image(source_image, rect_destination, graphics_unit) {#draw_image_source_image_rect_destination_graphics_unit_38}
 
@@ -830,9 +830,9 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/) at th
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| rect_destination | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The destination rectangle. |
-| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The graphics unit. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| rect_destination | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The destination rectangle. |
+| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The graphics unit. |
 
 ### Method: draw_image(source_image, rect_destination, graphics_unit) {#draw_image_source_image_rect_destination_graphics_unit_39}
 
@@ -847,9 +847,9 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/) at th
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| rect_destination | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The destination rectangle. |
-| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The graphics unit. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| rect_destination | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The destination rectangle. |
+| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The graphics unit. |
 
 ### Method: draw_image(source_image, rect_destination, graphics_unit, image_attributes) {#draw_image_source_image_rect_destination_graphics_unit_image_attributes_40}
 
@@ -864,10 +864,10 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/) at th
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| rect_destination | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The destination rectangle. |
-| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The graphics unit. |
-| image_attributes | [ImageAttributes](/psd/python-net/aspose.psd/imageattributes) | The image attributes. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| rect_destination | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The destination rectangle. |
+| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The graphics unit. |
+| image_attributes | [ImageAttributes](/psd/python-net/aspose.psd/imageattributes/) | The image attributes. |
 
 ### Method: draw_image(source_image, rect_destination, graphics_unit, image_attributes) {#draw_image_source_image_rect_destination_graphics_unit_image_attributes_41}
 
@@ -882,10 +882,10 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/) at th
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| rect_destination | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The destination rectangle. |
-| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The graphics unit. |
-| image_attributes | [ImageAttributes](/psd/python-net/aspose.psd/imageattributes) | The image attributes. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| rect_destination | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The destination rectangle. |
+| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The graphics unit. |
+| image_attributes | [ImageAttributes](/psd/python-net/aspose.psd/imageattributes/) | The image attributes. |
 
 ### Method: draw_image(source_image, rect_source, rect_destination, graphics_unit) {#draw_image_source_image_rect_source_rect_destination_graphics_unit_42}
 
@@ -900,10 +900,10 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/) at th
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| rect_source | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rect source. |
-| rect_destination | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rect destination. |
-| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The graphics unit. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| rect_source | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rect source. |
+| rect_destination | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rect destination. |
+| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The graphics unit. |
 
 ### Method: draw_image(source_image, rect_source, rect_destination, graphics_unit) {#draw_image_source_image_rect_source_rect_destination_graphics_unit_43}
 
@@ -918,10 +918,10 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/) at th
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| rect_source | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The rect source. |
-| rect_destination | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The rect destination. |
-| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The graphics unit. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| rect_source | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The rect source. |
+| rect_destination | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The rect destination. |
+| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The graphics unit. |
 
 ### Method: draw_image(source_image, rect_source, rect_destination, graphics_unit, image_attributes) {#draw_image_source_image_rect_source_rect_destination_graphics_unit_image_attributes_44}
 
@@ -936,11 +936,11 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/) at th
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| rect_source | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rect source. |
-| rect_destination | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rect destination. |
-| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The graphics unit. |
-| image_attributes | [ImageAttributes](/psd/python-net/aspose.psd/imageattributes) | The image attributes. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| rect_source | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rect source. |
+| rect_destination | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rect destination. |
+| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The graphics unit. |
+| image_attributes | [ImageAttributes](/psd/python-net/aspose.psd/imageattributes/) | The image attributes. |
 
 ### Method: draw_image(source_image, rect_source, rect_destination, graphics_unit, image_attributes) {#draw_image_source_image_rect_source_rect_destination_graphics_unit_image_attributes_45}
 
@@ -955,11 +955,11 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/) at th
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| rect_source | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The rect source. |
-| rect_destination | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The rect destination. |
-| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The graphics unit. |
-| image_attributes | [ImageAttributes](/psd/python-net/aspose.psd/imageattributes) | The image attributes. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| rect_source | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The rect source. |
+| rect_destination | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The rect destination. |
+| graphics_unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The graphics unit. |
+| image_attributes | [ImageAttributes](/psd/python-net/aspose.psd/imageattributes/) | The image attributes. |
 
 ### Method: draw_image(source_image, x, y) {#draw_image_source_image_x_y_46}
 
@@ -974,7 +974,7 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/), usin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
 | x | float | The x-coordinate of the upper-left corner of the drawn image. |
 | y | float | The y-coordinate of the upper-left corner of the drawn image. |
 
@@ -991,7 +991,7 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/), usin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
 | x | int | The x-coordinate of the upper-left corner of the drawn image. |
 | y | int | The y-coordinate of the upper-left corner of the drawn image. |
 
@@ -1008,7 +1008,7 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/) at th
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
 | x | float | The x-coordinate of the upper-left corner of the drawn image. |
 | y | float | The y-coordinate of the upper-left corner of the drawn image. |
 | width | float | Width of the drawn image. |
@@ -1027,7 +1027,7 @@ Draws the specified [Graphics.image](/psd/python-net/aspose.psd/graphics/) at th
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
 | x | int | The x-coordinate of the upper-left corner of the drawn image. |
 | y | int | The y-coordinate of the upper-left corner of the drawn image. |
 | width | int | Width of the drawn image. |
@@ -1046,8 +1046,8 @@ Draws a specified image using its original physical size at a specified location
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| point | [Point](/psd/python-net/aspose.psd/point) | [Point](/psd/python-net/aspose.psd/point/) structure that specifies the upper-left corner of the drawn image. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| point | [Point](/psd/python-net/aspose.psd/point/) | [Point](/psd/python-net/aspose.psd/point/) structure that specifies the upper-left corner of the drawn image. |
 
 ### Method: draw_image_unscaled(source_image, rect) {#draw_image_unscaled_source_image_rect_51}
 
@@ -1062,8 +1062,8 @@ Draws a specified image using its original physical size at a specified location
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | [Rectangle](/psd/python-net/aspose.psd/rectangle/) that specifies the upper-left corner of the drawn image. The X and Y properties of the rectangle specify the upper-left corner. The Width and Height properties are ignored. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | [Rectangle](/psd/python-net/aspose.psd/rectangle/) that specifies the upper-left corner of the drawn image. The X and Y properties of the rectangle specify the upper-left corner. The Width and Height properties are ignored. |
 
 ### Method: draw_image_unscaled(source_image, x, y) {#draw_image_unscaled_source_image_x_y_52}
 
@@ -1078,7 +1078,7 @@ Draws the specified image using its original physical size at the location speci
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
 | x | int | The x-coordinate of the upper-left corner of the drawn image. |
 | y | int | The y-coordinate of the upper-left corner of the drawn image. |
 
@@ -1095,7 +1095,7 @@ Draws a specified image using its original physical size at a specified location
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
 | x | int | The x-coordinate of the upper-left corner of the drawn image. |
 | y | int | The y-coordinate of the upper-left corner of the drawn image. |
 | width | int | The parameter is not used. |
@@ -1114,8 +1114,8 @@ Draws the specified image without scaling and clips it, if necessary, to fit in 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| source_image | [Image](/psd/python-net/aspose.psd/image) | The image to draw with. |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The [Rectangle](/psd/python-net/aspose.psd/rectangle/) in which to draw the image. |
+| source_image | [Image](/psd/python-net/aspose.psd/image/) | The image to draw with. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The [Rectangle](/psd/python-net/aspose.psd/rectangle/) in which to draw the image. |
 
 ### Method: draw_line(pen, point1, point2) {#draw_line_pen_point1_point2_55}
 
@@ -1130,9 +1130,9 @@ Draws a line connecting two [Point](/psd/python-net/aspose.psd/point/) structure
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the line. |
-| point1 | [Point](/psd/python-net/aspose.psd/point) | [Point](/psd/python-net/aspose.psd/point/) structure that represents the first point to connect. |
-| point2 | [Point](/psd/python-net/aspose.psd/point) | [Point](/psd/python-net/aspose.psd/point/) structure that represents the second point to connect. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the line. |
+| point1 | [Point](/psd/python-net/aspose.psd/point/) | [Point](/psd/python-net/aspose.psd/point/) structure that represents the first point to connect. |
+| point2 | [Point](/psd/python-net/aspose.psd/point/) | [Point](/psd/python-net/aspose.psd/point/) structure that represents the second point to connect. |
 
 ### Method: draw_line(pen, point1, point2) {#draw_line_pen_point1_point2_56}
 
@@ -1147,9 +1147,9 @@ Draws a line connecting two [Point](/psd/python-net/aspose.psd/point/) structure
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the line. |
-| point1 | [PointF](/psd/python-net/aspose.psd/pointf) | [Point](/psd/python-net/aspose.psd/point/) structure that represents the first point to connect. |
-| point2 | [PointF](/psd/python-net/aspose.psd/pointf) | [Point](/psd/python-net/aspose.psd/point/) structure that represents the second point to connect. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the line. |
+| point1 | [PointF](/psd/python-net/aspose.psd/pointf/) | [Point](/psd/python-net/aspose.psd/point/) structure that represents the first point to connect. |
+| point2 | [PointF](/psd/python-net/aspose.psd/pointf/) | [Point](/psd/python-net/aspose.psd/point/) structure that represents the second point to connect. |
 
 ### Method: draw_line(pen, x1, y1, x2, y2) {#draw_line_pen_x1_y1_x2_y2_57}
 
@@ -1164,7 +1164,7 @@ Draws a line connecting the two points specified by the coordinate pairs.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the line. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the line. |
 | x1 | int | The x-coordinate of the first point. |
 | y1 | int | The y-coordinate of the first point. |
 | x2 | int | The x-coordinate of the second point. |
@@ -1183,7 +1183,7 @@ Draws a line connecting the two points specified by the coordinate pairs.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the line. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the line. |
 | x1 | float | The x-coordinate of the first point. |
 | y1 | float | The y-coordinate of the first point. |
 | x2 | float | The x-coordinate of the second point. |
@@ -1202,8 +1202,8 @@ Draws a series of line segments that connect an array of [Point](/psd/python-net
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the line segments. |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | Array of [Point](/psd/python-net/aspose.psd/point/) structures that represent the points to connect. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the line segments. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of [Point](/psd/python-net/aspose.psd/point/) structures that represent the points to connect. |
 
 ### Method: draw_lines(pen, points) {#draw_lines_pen_points_60}
 
@@ -1218,8 +1218,8 @@ Draws a series of line segments that connect an array of [Point](/psd/python-net
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the line segments. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [Point](/psd/python-net/aspose.psd/point/) structures that represent the points to connect. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the line segments. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [Point](/psd/python-net/aspose.psd/point/) structures that represent the points to connect. |
 
 ### Method: draw_path(pen, path) {#draw_path_pen_path_61}
 
@@ -1234,8 +1234,8 @@ Draws a [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/).
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the path. |
-| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath) | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to draw. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the path. |
+| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to draw. |
 
 ### Method: draw_pie(pen, rect, start_angle, sweep_angle) {#draw_pie_pen_rect_start_angle_sweep_angle_62}
 
@@ -1250,8 +1250,8 @@ Draws a pie shape defined by an ellipse specified by a [RectangleF](/psd/python-
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the pie shape. |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the bounding rectangle that defines the ellipse from which the pie shape comes. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the pie shape. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the bounding rectangle that defines the ellipse from which the pie shape comes. |
 | start_angle | float | Angle measured in degrees clockwise from the x-axis to the first side of the pie shape. |
 | sweep_angle | float | Angle measured in degrees clockwise from the <paramref name="startAngle" /> parameter to the second side of the pie shape. |
 
@@ -1268,8 +1268,8 @@ Draws a pie shape defined by an ellipse specified by a [RectangleF](/psd/python-
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the pie shape. |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the bounding rectangle that defines the ellipse from which the pie shape comes. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the pie shape. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the bounding rectangle that defines the ellipse from which the pie shape comes. |
 | start_angle | float | Angle measured in degrees clockwise from the x-axis to the first side of the pie shape. |
 | sweep_angle | float | Angle measured in degrees clockwise from the <paramref name="startAngle" /> parameter to the second side of the pie shape. |
 
@@ -1286,7 +1286,7 @@ Draws a pie shape defined by an ellipse specified by a coordinate pair, a width,
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the pie shape. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the pie shape. |
 | x | float | The x-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse from which the pie shape comes. |
 | y | float | The y-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse from which the pie shape comes. |
 | width | float | Width of the bounding rectangle that defines the ellipse from which the pie shape comes. |
@@ -1307,7 +1307,7 @@ Draws a pie shape defined by an ellipse specified by a coordinate pair, a width,
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the pie shape. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the pie shape. |
 | x | int | The x-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse from which the pie shape comes. |
 | y | int | The y-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse from which the pie shape comes. |
 | width | int | Width of the bounding rectangle that defines the ellipse from which the pie shape comes. |
@@ -1328,8 +1328,8 @@ Draws a polygon defined by an array of [PointF](/psd/python-net/aspose.psd/point
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the polygon. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the vertices of the polygon. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the polygon. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the vertices of the polygon. |
 
 ### Method: draw_polygon(pen, points) {#draw_polygon_pen_points_67}
 
@@ -1344,8 +1344,8 @@ Draws a polygon defined by an array of [PointF](/psd/python-net/aspose.psd/point
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the polygon. |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the vertices of the polygon. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the polygon. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the vertices of the polygon. |
 
 ### Method: draw_rectangle(pen, rect) {#draw_rectangle_pen_rect_68}
 
@@ -1360,8 +1360,8 @@ Draws a rectangle specified by a [RectangleF](/psd/python-net/aspose.psd/rectang
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | A [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the rectangle. |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the rectangle to draw. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | A [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the rectangle. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the rectangle to draw. |
 
 ### Method: draw_rectangle(pen, rect) {#draw_rectangle_pen_rect_69}
 
@@ -1376,8 +1376,8 @@ Draws a rectangle specified by a [RectangleF](/psd/python-net/aspose.psd/rectang
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | A [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the rectangle. |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the rectangle to draw. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | A [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the rectangle. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the rectangle to draw. |
 
 ### Method: draw_rectangle(pen, x, y, width, height) {#draw_rectangle_pen_x_y_width_height_70}
 
@@ -1392,7 +1392,7 @@ Draws a rectangle specified by a coordinate pair, a width, and a height.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | A [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the rectangle. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | A [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the rectangle. |
 | x | float | The x-coordinate of the upper-left corner of the rectangle to draw. |
 | y | float | The y-coordinate of the upper-left corner of the rectangle to draw. |
 | width | float | The width of the rectangle to draw. |
@@ -1411,7 +1411,7 @@ Draws a rectangle specified by a coordinate pair, a width, and a height.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | A [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the rectangle. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | A [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the rectangle. |
 | x | int | The x-coordinate of the upper-left corner of the rectangle to draw. |
 | y | int | The y-coordinate of the upper-left corner of the rectangle to draw. |
 | width | int | The width of the rectangle to draw. |
@@ -1430,8 +1430,8 @@ Draws a series of rectangles specified by [RectangleF](/psd/python-net/aspose.ps
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the outlines of the rectangles. |
-| rects | [RectangleF[]](/psd/python-net/aspose.psd/rectanglef) | Array of [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structures that represent the rectangles to draw. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the outlines of the rectangles. |
+| rects | [RectangleF[]](/psd/python-net/aspose.psd/rectanglef/) | Array of [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structures that represent the rectangles to draw. |
 
 ### Method: draw_rectangles(pen, rects) {#draw_rectangles_pen_rects_73}
 
@@ -1446,8 +1446,8 @@ Draws a series of rectangles specified by [RectangleF](/psd/python-net/aspose.ps
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the outlines of the rectangles. |
-| rects | [Rectangle[]](/psd/python-net/aspose.psd/rectangle) | Array of [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structures that represent the rectangles to draw. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | [Pen](/psd/python-net/aspose.psd/pen/) that determines the color, width, and style of the outlines of the rectangles. |
+| rects | [Rectangle[]](/psd/python-net/aspose.psd/rectangle/) | Array of [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structures that represent the rectangles to draw. |
 
 ### Method: draw_string(s, font, brush, layout_rectangle) {#draw_string_s_font_brush_layout_rectangle_74}
 
@@ -1463,9 +1463,9 @@ Draws the specified text string in the specified rectangle with the specified [B
 | Parameter | Type | Description |
 | :- | :- | :- |
 | s | string | String to draw. |
-| font | [Font](/psd/python-net/aspose.psd.xmp.types.complex.font/font) | [Font](/psd/python-net/aspose.psd/font/) that defines the text format of the string. |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the color and texture of the drawn text. |
-| layout_rectangle | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the location of the drawn text. |
+| font | [Font](/psd/python-net/aspose.psd/font/) | [Font](/psd/python-net/aspose.psd/font/) that defines the text format of the string. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the color and texture of the drawn text. |
+| layout_rectangle | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the location of the drawn text. |
 
 ### Method: draw_string(s, font, brush, layout_rectangle, format) {#draw_string_s_font_brush_layout_rectangle_format_75}
 
@@ -1481,10 +1481,10 @@ Draws the specified text string in the specified rectangle with the specified [B
 | Parameter | Type | Description |
 | :- | :- | :- |
 | s | string | String to draw. |
-| font | [Font](/psd/python-net/aspose.psd.xmp.types.complex.font/font) | [Font](/psd/python-net/aspose.psd/font/) that defines the text format of the string. |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the color and texture of the drawn text. |
-| layout_rectangle | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the location of the drawn text. |
-| format | [StringFormat](/psd/python-net/aspose.psd/stringformat) | [StringFormat](/psd/python-net/aspose.psd/stringformat/) that specifies formatting attributes, such as line spacing and alignment, that are applied to the drawn text. |
+| font | [Font](/psd/python-net/aspose.psd/font/) | [Font](/psd/python-net/aspose.psd/font/) that defines the text format of the string. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the color and texture of the drawn text. |
+| layout_rectangle | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that specifies the location of the drawn text. |
+| format | [StringFormat](/psd/python-net/aspose.psd/stringformat/) | [StringFormat](/psd/python-net/aspose.psd/stringformat/) that specifies formatting attributes, such as line spacing and alignment, that are applied to the drawn text. |
 
 ### Method: draw_string(s, font, brush, point) {#draw_string_s_font_brush_point_76}
 
@@ -1500,9 +1500,9 @@ Draws the specified text string at the specified location with the specified [Br
 | Parameter | Type | Description |
 | :- | :- | :- |
 | s | string | String to draw. |
-| font | [Font](/psd/python-net/aspose.psd.xmp.types.complex.font/font) | [Font](/psd/python-net/aspose.psd/font/) that defines the text format of the string. |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the color and texture of the drawn text. |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that specifies the upper-left corner of the drawn text. |
+| font | [Font](/psd/python-net/aspose.psd/font/) | [Font](/psd/python-net/aspose.psd/font/) that defines the text format of the string. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the color and texture of the drawn text. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that specifies the upper-left corner of the drawn text. |
 
 ### Method: draw_string(s, font, brush, point, format) {#draw_string_s_font_brush_point_format_77}
 
@@ -1518,10 +1518,10 @@ Draws the specified text string at the specified location with the specified [Br
 | Parameter | Type | Description |
 | :- | :- | :- |
 | s | string | String to draw. |
-| font | [Font](/psd/python-net/aspose.psd.xmp.types.complex.font/font) | [Font](/psd/python-net/aspose.psd/font/) that defines the text format of the string. |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the color and texture of the drawn text. |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that specifies the upper-left corner of the drawn text. |
-| format | [StringFormat](/psd/python-net/aspose.psd/stringformat) | [StringFormat](/psd/python-net/aspose.psd/stringformat/) that specifies formatting attributes, such as line spacing and alignment, that are applied to the drawn text. |
+| font | [Font](/psd/python-net/aspose.psd/font/) | [Font](/psd/python-net/aspose.psd/font/) that defines the text format of the string. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the color and texture of the drawn text. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | [PointF](/psd/python-net/aspose.psd/pointf/) structure that specifies the upper-left corner of the drawn text. |
+| format | [StringFormat](/psd/python-net/aspose.psd/stringformat/) | [StringFormat](/psd/python-net/aspose.psd/stringformat/) that specifies formatting attributes, such as line spacing and alignment, that are applied to the drawn text. |
 
 ### Method: draw_string(s, font, brush, x, y) {#draw_string_s_font_brush_x_y_78}
 
@@ -1537,8 +1537,8 @@ Draws the specified text string at the specified location with the specified [Br
 | Parameter | Type | Description |
 | :- | :- | :- |
 | s | string | String to draw. |
-| font | [Font](/psd/python-net/aspose.psd.xmp.types.complex.font/font) | [Font](/psd/python-net/aspose.psd/font/) that defines the text format of the string. |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the color and texture of the drawn text. |
+| font | [Font](/psd/python-net/aspose.psd/font/) | [Font](/psd/python-net/aspose.psd/font/) that defines the text format of the string. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the color and texture of the drawn text. |
 | x | float | The x-coordinate of the upper-left corner of the drawn text. |
 | y | float | The y-coordinate of the upper-left corner of the drawn text. |
 
@@ -1556,11 +1556,11 @@ Draws the specified text string at the specified location with the specified [Br
 | Parameter | Type | Description |
 | :- | :- | :- |
 | s | string | String to draw. |
-| font | [Font](/psd/python-net/aspose.psd.xmp.types.complex.font/font) | [Font](/psd/python-net/aspose.psd/font/) that defines the text format of the string. |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the color and texture of the drawn text. |
+| font | [Font](/psd/python-net/aspose.psd/font/) | [Font](/psd/python-net/aspose.psd/font/) that defines the text format of the string. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the color and texture of the drawn text. |
 | x | float | The x-coordinate of the upper-left corner of the drawn text. |
 | y | float | The y-coordinate of the upper-left corner of the drawn text. |
-| format | [StringFormat](/psd/python-net/aspose.psd/stringformat) | [StringFormat](/psd/python-net/aspose.psd/stringformat/) that specifies formatting attributes, such as line spacing and alignment, that are applied to the drawn text. |
+| format | [StringFormat](/psd/python-net/aspose.psd/stringformat/) | [StringFormat](/psd/python-net/aspose.psd/stringformat/) that specifies formatting attributes, such as line spacing and alignment, that are applied to the drawn text. |
 
 ### Method: fill_closed_curve(brush, points) {#fill_closed_curve_brush_points_80}
 
@@ -1575,8 +1575,8 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
 
 ### Method: fill_closed_curve(brush, points) {#fill_closed_curve_brush_points_81}
 
@@ -1591,8 +1591,8 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
 
 ### Method: fill_closed_curve(brush, points, fillmode) {#fill_closed_curve_brush_points_fillmode_82}
 
@@ -1607,9 +1607,9 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
-| fillmode | [FillMode](/psd/python-net/aspose.psd/fillmode) | Member of the [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines how the curve is filled. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| fillmode | [FillMode](/psd/python-net/aspose.psd/fillmode/) | Member of the [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines how the curve is filled. |
 
 ### Method: fill_closed_curve(brush, points, fillmode) {#fill_closed_curve_brush_points_fillmode_83}
 
@@ -1624,9 +1624,9 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
-| fillmode | [FillMode](/psd/python-net/aspose.psd/fillmode) | Member of the [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines how the curve is filled. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| fillmode | [FillMode](/psd/python-net/aspose.psd/fillmode/) | Member of the [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines how the curve is filled. |
 
 ### Method: fill_closed_curve(brush, points, fillmode, tension) {#fill_closed_curve_brush_points_fillmode_tension_84}
 
@@ -1641,9 +1641,9 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | A [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
-| fillmode | [FillMode](/psd/python-net/aspose.psd/fillmode) | Member of the [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines how the curve is filled. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | A [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| fillmode | [FillMode](/psd/python-net/aspose.psd/fillmode/) | Member of the [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines how the curve is filled. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: fill_closed_curve(brush, points, fillmode, tension) {#fill_closed_curve_brush_points_fillmode_tension_85}
@@ -1659,9 +1659,9 @@ Fills the interior of a closed cardinal spline curve defined by an array of [Poi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | A [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
-| fillmode | [FillMode](/psd/python-net/aspose.psd/fillmode) | Member of the [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines how the curve is filled. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | A [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that define the spline. |
+| fillmode | [FillMode](/psd/python-net/aspose.psd/fillmode/) | Member of the [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines how the curve is filled. |
 | tension | float | Value greater than or equal to 0.0F that specifies the tension of the curve. |
 
 ### Method: fill_ellipse(brush, rect) {#fill_ellipse_brush_rect_86}
@@ -1677,8 +1677,8 @@ Fills the interior of an ellipse defined by a bounding rectangle specified by a 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the bounding rectangle that defines the ellipse. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the bounding rectangle that defines the ellipse. |
 
 ### Method: fill_ellipse(brush, rect) {#fill_ellipse_brush_rect_87}
 
@@ -1693,8 +1693,8 @@ Fills the interior of an ellipse defined by a bounding rectangle specified by a 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the bounding rectangle that defines the ellipse. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that represents the bounding rectangle that defines the ellipse. |
 
 ### Method: fill_ellipse(brush, x, y, width, height) {#fill_ellipse_brush_x_y_width_height_88}
 
@@ -1709,7 +1709,7 @@ Fills the interior of an ellipse defined by a bounding rectangle specified by a 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
 | x | float | The x-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse. |
 | y | float | The y-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse. |
 | width | float | Width of the bounding rectangle that defines the ellipse. |
@@ -1728,7 +1728,7 @@ Fills the interior of an ellipse defined by a bounding rectangle specified by a 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
 | x | int | The x-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse. |
 | y | int | The y-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse. |
 | width | int | Width of the bounding rectangle that defines the ellipse. |
@@ -1747,8 +1747,8 @@ Fills the interior of a [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/)
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath) | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) that represents the path to fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) that represents the path to fill. |
 
 ### Method: fill_pie(brush, rect, start_angle, sweep_angle) {#fill_pie_brush_rect_start_angle_sweep_angle_91}
 
@@ -1763,8 +1763,8 @@ Fills the interior of a pie section defined by an ellipse specified by a [Rectan
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | [Rectangle](/psd/python-net/aspose.psd/rectangle/) structure that represents the bounding rectangle that defines the ellipse from which the pie section comes. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | [Rectangle](/psd/python-net/aspose.psd/rectangle/) structure that represents the bounding rectangle that defines the ellipse from which the pie section comes. |
 | start_angle | float | Angle in degrees measured clockwise from the x-axis to the first side of the pie section. |
 | sweep_angle | float | Angle in degrees measured clockwise from the <paramref name="startAngle" /> parameter to the second side of the pie section. |
 
@@ -1781,8 +1781,8 @@ Fills the interior of a pie section defined by an ellipse specified by a [Rectan
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | [Rectangle](/psd/python-net/aspose.psd/rectangle/) structure that represents the bounding rectangle that defines the ellipse from which the pie section comes. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | [Rectangle](/psd/python-net/aspose.psd/rectangle/) structure that represents the bounding rectangle that defines the ellipse from which the pie section comes. |
 | start_angle | float | Angle in degrees measured clockwise from the x-axis to the first side of the pie section. |
 | sweep_angle | float | Angle in degrees measured clockwise from the <paramref name="startAngle" /> parameter to the second side of the pie section. |
 
@@ -1799,7 +1799,7 @@ Fills the interior of a pie section defined by an ellipse specified by a pair of
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
 | x | float | The x-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse from which the pie section comes. |
 | y | float | The y-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse from which the pie section comes. |
 | width | float | Width of the bounding rectangle that defines the ellipse from which the pie section comes. |
@@ -1820,7 +1820,7 @@ Fills the interior of a pie section defined by an ellipse specified by a pair of
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
 | x | int | The x-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse from which the pie section comes. |
 | y | int | The y-coordinate of the upper-left corner of the bounding rectangle that defines the ellipse from which the pie section comes. |
 | width | int | Width of the bounding rectangle that defines the ellipse from which the pie section comes. |
@@ -1841,8 +1841,8 @@ Fills the interior of a polygon defined by an array of points specified by [Poin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the vertices of the polygon to fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the vertices of the polygon to fill. |
 
 ### Method: fill_polygon(brush, points) {#fill_polygon_brush_points_96}
 
@@ -1857,8 +1857,8 @@ Fills the interior of a polygon defined by an array of points specified by [Poin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the vertices of the polygon to fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the vertices of the polygon to fill. |
 
 ### Method: fill_polygon(brush, points, fill_mode) {#fill_polygon_brush_points_fill_mode_97}
 
@@ -1873,9 +1873,9 @@ Fills the interior of a polygon defined by an array of points specified by [Poin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the vertices of the polygon to fill. |
-| fill_mode | [FillMode](/psd/python-net/aspose.psd/fillmode) | Member of the [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines the style of the fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the vertices of the polygon to fill. |
+| fill_mode | [FillMode](/psd/python-net/aspose.psd/fillmode/) | Member of the [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines the style of the fill. |
 
 ### Method: fill_polygon(brush, points, fill_mode) {#fill_polygon_brush_points_fill_mode_98}
 
@@ -1890,9 +1890,9 @@ Fills the interior of a polygon defined by an array of points specified by [Poin
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the vertices of the polygon to fill. |
-| fill_mode | [FillMode](/psd/python-net/aspose.psd/fillmode) | Member of the [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines the style of the fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | Array of [PointF](/psd/python-net/aspose.psd/pointf/) structures that represent the vertices of the polygon to fill. |
+| fill_mode | [FillMode](/psd/python-net/aspose.psd/fillmode/) | Member of the [FillMode](/psd/python-net/aspose.psd/fillmode/) enumeration that determines the style of the fill. |
 
 ### Method: fill_rectangle(brush, rect) {#fill_rectangle_brush_rect_99}
 
@@ -1907,8 +1907,8 @@ Fills the interior of a rectangle specified by a [Rectangle](/psd/python-net/asp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | [Rectangle](/psd/python-net/aspose.psd/rectangle/) structure that represents the rectangle to fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | [Rectangle](/psd/python-net/aspose.psd/rectangle/) structure that represents the rectangle to fill. |
 
 ### Method: fill_rectangle(brush, rect) {#fill_rectangle_brush_rect_100}
 
@@ -1923,8 +1923,8 @@ Fills the interior of a rectangle specified by a [Rectangle](/psd/python-net/asp
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | [Rectangle](/psd/python-net/aspose.psd/rectangle/) structure that represents the rectangle to fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | [Rectangle](/psd/python-net/aspose.psd/rectangle/) structure that represents the rectangle to fill. |
 
 ### Method: fill_rectangle(brush, x, y, width, height) {#fill_rectangle_brush_x_y_width_height_101}
 
@@ -1939,7 +1939,7 @@ Fills the interior of a rectangle specified by a pair of coordinates, a width an
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
 | x | float | The x-coordinate of the upper-left corner of the rectangle to fill. |
 | y | float | The y-coordinate of the upper-left corner of the rectangle to fill. |
 | width | float | Width of the rectangle to fill. |
@@ -1958,7 +1958,7 @@ Fills the interior of a rectangle specified by a pair of coordinates, a width an
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
 | x | int | The x-coordinate of the upper-left corner of the rectangle to fill. |
 | y | int | The y-coordinate of the upper-left corner of the rectangle to fill. |
 | width | int | Width of the rectangle to fill. |
@@ -1977,8 +1977,8 @@ Fills the interiors of a series of rectangles specified by [Rectangle](/psd/pyth
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| rects | [Rectangle[]](/psd/python-net/aspose.psd/rectangle) | Array of [Rectangle](/psd/python-net/aspose.psd/rectangle/) structures that represent the rectangles to fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| rects | [Rectangle[]](/psd/python-net/aspose.psd/rectangle/) | Array of [Rectangle](/psd/python-net/aspose.psd/rectangle/) structures that represent the rectangles to fill. |
 
 ### Method: fill_rectangles(brush, rects) {#fill_rectangles_brush_rects_104}
 
@@ -1993,8 +1993,8 @@ Fills the interiors of a series of rectangles specified by [Rectangle](/psd/pyth
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| rects | [RectangleF[]](/psd/python-net/aspose.psd/rectanglef) | Array of [Rectangle](/psd/python-net/aspose.psd/rectangle/) structures that represent the rectangles to fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| rects | [RectangleF[]](/psd/python-net/aspose.psd/rectanglef/) | Array of [Rectangle](/psd/python-net/aspose.psd/rectangle/) structures that represent the rectangles to fill. |
 
 ### Method: fill_region(brush, region) {#fill_region_brush_region_105}
 
@@ -2009,8 +2009,8 @@ Fills the interior of a [Region](/psd/python-net/aspose.psd/region/).
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
-| region | [Region](/psd/python-net/aspose.psd/region) | [Region](/psd/python-net/aspose.psd/region/) that represents the area to fill. |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) | [Brush](/psd/python-net/aspose.psd/brush/) that determines the characteristics of the fill. |
+| region | [Region](/psd/python-net/aspose.psd/region/) | [Region](/psd/python-net/aspose.psd/region/) that represents the area to fill. |
 
 ### Method: multiply_transform(matrix) {#multiply_transform_matrix_106}
 
@@ -2025,7 +2025,7 @@ Multiplies the [Matrix](/psd/python-net/aspose.psd/matrix/) that represents the 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to multiply the geometric transform. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to multiply the geometric transform. |
 
 ### Method: multiply_transform(matrix, order) {#multiply_transform_matrix_order_107}
 
@@ -2040,8 +2040,8 @@ Multiplies the [Matrix](/psd/python-net/aspose.psd/matrix/) that represents the 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to multiply the geometric transform. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies in which order to multiply the two matrices. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to multiply the geometric transform. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies in which order to multiply the two matrices. |
 
 ### Method: rotate_transform(angle) {#rotate_transform_angle_108}
 
@@ -2072,7 +2072,7 @@ Rotates the local geometric transform by the specified amount in the specified o
 | Parameter | Type | Description |
 | :- | :- | :- |
 | angle | float | The angle of rotation. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies whether to append or prepend the rotation matrix. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies whether to append or prepend the rotation matrix. |
 
 ### Method: scale_transform(sx, sy) {#scale_transform_sx_sy_110}
 
@@ -2105,7 +2105,7 @@ Scales the local geometric transform by the specified amounts in the specified o
 | :- | :- | :- |
 | sx | float | The amount by which to scale the transform in the x-axis direction. |
 | sy | float | The amount by which to scale the transform in the y-axis direction. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies whether to append or prepend the scaling matrix. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies whether to append or prepend the scaling matrix. |
 
 ### Method: translate_transform(dx, dy) {#translate_transform_dx_dy_112}
 
@@ -2138,5 +2138,5 @@ Translates the local geometric transform by the specified dimensions in the spec
 | :- | :- | :- |
 | dx | float | The value of the translation in x. |
 | dy | float | The value of the translation in y. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | The order (prepend or append) in which to apply the translation. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | The order (prepend or append) in which to apply the translation. |
 

@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.coreexceptions/cancelrequestedexception/
 
 **Inheritance:** FrameworkException
 
-**Aspose.PSD Version:** 26.11.0
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

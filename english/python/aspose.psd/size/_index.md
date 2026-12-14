@@ -1,7 +1,7 @@
 ---
 title: Size Class
 type: docs
-weight: 4070
+weight: 4190
 url: /python-net/aspose.psd/size/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/size/
 
 **Full Name:** aspose.psd.Size
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -22,7 +22,7 @@ url: /python-net/aspose.psd/size/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| empty [static] | [Size](/psd/python-net/aspose.psd/size) | r | Gets a new instance of the [Size](/psd/python-net/aspose.psd/size/) structure that has [Size.width](/psd/python-net/aspose.psd/size/) and [Size.height](/psd/python-net/aspose.psd/size/) values set to zero. |
+| empty [static] | [Size](/psd/python-net/aspose.psd/size/) | r | Gets a new instance of the [Size](/psd/python-net/aspose.psd/size/) structure that has [Size.width](/psd/python-net/aspose.psd/size/) and [Size.height](/psd/python-net/aspose.psd/size/) values set to zero. |
 | height | int | r/w | Gets or sets the vertical component of this [Size](/psd/python-net/aspose.psd/size/). |
 | is_empty | bool | r | Gets a value indicating whether this [Size](/psd/python-net/aspose.psd/size/) has width and height of 0. |
 | width | int | r/w | Gets or sets the horizontal component of this [Size](/psd/python-net/aspose.psd/size/). |
@@ -58,7 +58,7 @@ Initializes a new instance of the [Size](/psd/python-net/aspose.psd/size/) struc
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [Point](/psd/python-net/aspose.psd/point) | The [Point](/psd/python-net/aspose.psd/point/) from which to initialize this [Size](/psd/python-net/aspose.psd/size/). |
+| point | [Point](/psd/python-net/aspose.psd/point/) | The [Point](/psd/python-net/aspose.psd/point/) from which to initialize this [Size](/psd/python-net/aspose.psd/size/). |
 
 ### Constructor: Size(width, height) {#Size_width_height_3}
 
@@ -89,14 +89,14 @@ Adds the width and height of one [Size](/psd/python-net/aspose.psd/size/) struct
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| size1 | [Size](/psd/python-net/aspose.psd/size) | The first [Size](/psd/python-net/aspose.psd/size/) to add. |
-| size2 | [Size](/psd/python-net/aspose.psd/size) | The second [Size](/psd/python-net/aspose.psd/size/) to add. |
+| size1 | [Size](/psd/python-net/aspose.psd/size/) | The first [Size](/psd/python-net/aspose.psd/size/) to add. |
+| size2 | [Size](/psd/python-net/aspose.psd/size/) | The second [Size](/psd/python-net/aspose.psd/size/) to add. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Size](/psd/python-net/aspose.psd/size) | A [Size](/psd/python-net/aspose.psd/size/) structure that is the result of the addition operation. |
+| [Size](/psd/python-net/aspose.psd/size/) | A [Size](/psd/python-net/aspose.psd/size/) structure that is the result of the addition operation. |
 
 
 ### Method: ceiling(size)  [static] {#ceiling_size_2}
@@ -112,13 +112,13 @@ Converts the specified [SizeF](/psd/python-net/aspose.psd/sizef/) structure to a
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| size | [SizeF](/psd/python-net/aspose.psd/sizef) | The [SizeF](/psd/python-net/aspose.psd/sizef/) structure to convert. |
+| size | [SizeF](/psd/python-net/aspose.psd/sizef/) | The [SizeF](/psd/python-net/aspose.psd/sizef/) structure to convert. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Size](/psd/python-net/aspose.psd/size) | The [Size](/psd/python-net/aspose.psd/size/) structure this method converts to. |
+| [Size](/psd/python-net/aspose.psd/size/) | The [Size](/psd/python-net/aspose.psd/size/) structure this method converts to. |
 
 
 ### Method: round(size)  [static] {#round_size_3}
@@ -134,13 +134,13 @@ Converts the specified [SizeF](/psd/python-net/aspose.psd/sizef/) structure to a
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| size | [SizeF](/psd/python-net/aspose.psd/sizef) | The [SizeF](/psd/python-net/aspose.psd/sizef/) structure to convert. |
+| size | [SizeF](/psd/python-net/aspose.psd/sizef/) | The [SizeF](/psd/python-net/aspose.psd/sizef/) structure to convert. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Size](/psd/python-net/aspose.psd/size) | The [Size](/psd/python-net/aspose.psd/size/) structure this method converts to. |
+| [Size](/psd/python-net/aspose.psd/size/) | The [Size](/psd/python-net/aspose.psd/size/) structure this method converts to. |
 
 
 ### Method: subtract(size1, size2)  [static] {#subtract_size1_size2_4}
@@ -156,14 +156,14 @@ Subtracts the width and height of one [Size](/psd/python-net/aspose.psd/size/) s
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| size1 | [Size](/psd/python-net/aspose.psd/size) | The [Size](/psd/python-net/aspose.psd/size/) structure on the left side of the subtraction operator. |
-| size2 | [Size](/psd/python-net/aspose.psd/size) | The [Size](/psd/python-net/aspose.psd/size/) structure on the right side of the subtraction operator. |
+| size1 | [Size](/psd/python-net/aspose.psd/size/) | The [Size](/psd/python-net/aspose.psd/size/) structure on the left side of the subtraction operator. |
+| size2 | [Size](/psd/python-net/aspose.psd/size/) | The [Size](/psd/python-net/aspose.psd/size/) structure on the right side of the subtraction operator. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Size](/psd/python-net/aspose.psd/size) | The [Size](/psd/python-net/aspose.psd/size/) that is a result of the subtraction operation. |
+| [Size](/psd/python-net/aspose.psd/size/) | The [Size](/psd/python-net/aspose.psd/size/) that is a result of the subtraction operation. |
 
 
 ### Method: truncate(size)  [static] {#truncate_size_5}
@@ -179,12 +179,12 @@ Converts the specified [SizeF](/psd/python-net/aspose.psd/sizef/) structure to a
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| size | [SizeF](/psd/python-net/aspose.psd/sizef) | The [SizeF](/psd/python-net/aspose.psd/sizef/) structure to convert. |
+| size | [SizeF](/psd/python-net/aspose.psd/sizef/) | The [SizeF](/psd/python-net/aspose.psd/sizef/) structure to convert. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Size](/psd/python-net/aspose.psd/size) | The [Size](/psd/python-net/aspose.psd/size/) structure this method converts to. |
+| [Size](/psd/python-net/aspose.psd/size/) | The [Size](/psd/python-net/aspose.psd/size/) structure this method converts to. |
 
 

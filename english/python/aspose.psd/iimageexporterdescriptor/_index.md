@@ -1,7 +1,7 @@
 ---
 title: IImageExporterDescriptor Class
 type: docs
-weight: 1790
+weight: 1860
 url: /python-net/aspose.psd/iimageexporterdescriptor/
 ---
 
@@ -11,14 +11,8 @@ url: /python-net/aspose.psd/iimageexporterdescriptor/
 
 **Full Name:** aspose.psd.IImageExporterDescriptor
 
-**Inheritance:** IImageDescriptor
+**Aspose.PSD Version:** 26.12.0
 
-**Aspose.PSD Version:** 26.11
-
-## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
-| :- | :- | :- | :- |
-| supported_format | [FileFormat](/psd/python-net/aspose.psd/fileformat) | r | Gets the supported format. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -39,8 +33,8 @@ Determines whether image exporter can export the specified image to the specifie
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) | The image to export. |
-| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The options base. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | The image to export. |
+| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The options base. |
 
 **Returns**
 
@@ -62,6 +56,6 @@ Creates a new exporter instance.
 
 | Type | Description |
 | :- | :- |
-| [IImageExporter](/psd/python-net/aspose.psd/iimageexporter) | A new exporter instance. |
+| [IImageExporter](/psd/python-net/aspose.psd/iimageexporter/) | A new exporter instance. |
 
 

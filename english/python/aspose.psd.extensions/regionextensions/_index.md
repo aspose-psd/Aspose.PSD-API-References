@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/regionextensions/
 
 **Full Name:** aspose.psd.extensions.RegionExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,7 +32,7 @@ url: /python-net/aspose.psd.extensions/regionextensions/
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| region | [Region](/psd/python-net/aspose.psd/region) |  |
+| region | [Region](/psd/python-net/aspose.psd/region/) |  |
 
 **Returns**
 

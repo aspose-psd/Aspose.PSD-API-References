@@ -1,7 +1,7 @@
 ---
 title: RdOptimizationError Class
 type: docs
-weight: 220
+weight: 230
 url: /python-net/aspose.psd.coreexceptions/rdoptimizationerror/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.coreexceptions/rdoptimizationerror/
 
 **Full Name:** aspose.psd.coreexceptions.RdOptimizationError
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

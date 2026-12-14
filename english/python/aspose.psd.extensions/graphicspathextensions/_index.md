@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/graphicspathextensions/
 
 **Full Name:** aspose.psd.extensions.GraphicsPathExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,7 +32,7 @@ url: /python-net/aspose.psd.extensions/graphicspathextensions/
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| graphics_path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath) |  |
+| graphics_path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) |  |
 
 **Returns**
 

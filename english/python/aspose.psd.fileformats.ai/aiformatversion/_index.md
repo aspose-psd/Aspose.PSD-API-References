@@ -11,7 +11,7 @@ The Adobe Illustrator Version
 
 **Full Name:** aspose.psd.fileformats.ai.AiFormatVersion
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Members**
 | **Member name** | **Description** |
@@ -22,3 +22,4 @@ The Adobe Illustrator Version
 | PDF17 | The PDF-1.7 Header |
 | PS_ADOBE20 | The PS-Adobe-2.0 Header |
 | PS_ADOBE30 | The PS-Adobe-3.0 Header |
+| PS_ADOBE_EPSF | The PS-Adobe EPSF Header |

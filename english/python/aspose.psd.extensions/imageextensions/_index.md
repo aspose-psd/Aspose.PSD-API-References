@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/imageextensions/
 
 **Full Name:** aspose.psd.extensions.ImageExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,7 +32,7 @@ url: /python-net/aspose.psd.extensions/imageextensions/
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) |  |
+| image | [Image](/psd/python-net/aspose.psd/image/) |  |
 
 **Returns**
 

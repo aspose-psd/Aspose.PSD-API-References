@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.dithering/ditheringmode/
 
 **Full Name:** aspose.psd.dithering.DitheringMode
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -21,8 +21,8 @@ url: /python-net/aspose.psd.dithering/ditheringmode/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bits | int | r/w | The sampling factor of dithered image. |
-| custom_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | r/w | The custom palette for dithering. |
-| method | [DitheringMethod](/psd/python-net/aspose.psd/ditheringmethod) | r/w | Dithering algorithm selection. |
+| custom_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | r/w | The custom palette for dithering. |
+| method | [DitheringMethod](/psd/python-net/aspose.psd/ditheringmethod/) | r/w | Dithering algorithm selection. |
 
 
 ### Constructor: DitheringMode() {#DitheringMode__1}

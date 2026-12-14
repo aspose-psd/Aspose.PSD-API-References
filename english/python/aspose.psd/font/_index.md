@@ -1,7 +1,7 @@
 ---
 title: Font Class
 type: docs
-weight: 1330
+weight: 1410
 url: /python-net/aspose.psd/font/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/font/
 
 **Full Name:** aspose.psd.Font
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -26,14 +26,14 @@ url: /python-net/aspose.psd/font/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bold | bool | r | Gets a value indicating whether this [Font](/psd/python-net/aspose.psd/font/) is bold. |
-| character_set | [CharacterSet](/psd/python-net/aspose.psd/characterset) | r | Gets a byte value that specifies the character set that this [Font](/psd/python-net/aspose.psd/font/) uses. |
+| character_set | [CharacterSet](/psd/python-net/aspose.psd/characterset/) | r | Gets a byte value that specifies the character set that this [Font](/psd/python-net/aspose.psd/font/) uses. |
 | italic | bool | r | Gets a value indicating whether this [Font](/psd/python-net/aspose.psd/font/) is italic. |
 | name | string | r | Gets the face name of this [Font](/psd/python-net/aspose.psd/font/). |
 | size | float | r | Gets the em-size of this [Font](/psd/python-net/aspose.psd/font/) measured in the units specified by the [Font.unit](/psd/python-net/aspose.psd/font/) property. |
 | strikeout | bool | r | Gets a value indicating whether this [Font](/psd/python-net/aspose.psd/font/) specifies a horizontal line through the font. |
-| style | [FontStyle](/psd/python-net/aspose.psd/fontstyle) | r | Gets style information for this [Font](/psd/python-net/aspose.psd/font/). |
+| style | [FontStyle](/psd/python-net/aspose.psd/fontstyle/) | r | Gets style information for this [Font](/psd/python-net/aspose.psd/font/). |
 | underline | bool | r | Gets a value indicating whether this [Font](/psd/python-net/aspose.psd/font/) is underlined. |
-| unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | r | Gets the unit of measure for this [Font](/psd/python-net/aspose.psd/font/). |
+| unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | r | Gets the unit of measure for this [Font](/psd/python-net/aspose.psd/font/). |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -71,7 +71,7 @@ Initializes a new [Font](/psd/python-net/aspose.psd/font/) using a specified siz
 | :- | :- | :- |
 | font_name | string | A string representation of the [Font](/psd/python-net/aspose.psd/font/) name. |
 | em_size | float | The em-size, in points, of the new font. |
-| style | [FontStyle](/psd/python-net/aspose.psd/fontstyle) | The [FontStyle](/psd/python-net/aspose.psd/fontstyle/) of the new font. |
+| style | [FontStyle](/psd/python-net/aspose.psd/fontstyle/) | The [FontStyle](/psd/python-net/aspose.psd/fontstyle/) of the new font. |
 
 ### Constructor: Font(font_name, em_size, style, unit) {#Font_font_name_em_size_style_unit_3}
 
@@ -88,8 +88,8 @@ Initializes a new [Font](/psd/python-net/aspose.psd/font/) using a specified siz
 | :- | :- | :- |
 | font_name | string | A string representation of the [Font](/psd/python-net/aspose.psd/font/) name. |
 | em_size | float | The em-size of the new font in the units specified by the <paramref name="unit" /> parameter. |
-| style | [FontStyle](/psd/python-net/aspose.psd/fontstyle) | The [FontStyle](/psd/python-net/aspose.psd/fontstyle/) of the new font. |
-| unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) of the new font. |
+| style | [FontStyle](/psd/python-net/aspose.psd/fontstyle/) | The [FontStyle](/psd/python-net/aspose.psd/fontstyle/) of the new font. |
+| unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) of the new font. |
 
 ### Constructor: Font(font_name, em_size, style, unit, character_set) {#Font_font_name_em_size_style_unit_character_set_4}
 
@@ -106,9 +106,9 @@ Initializes a new [Font](/psd/python-net/aspose.psd/font/) using a specified siz
 | :- | :- | :- |
 | font_name | string | A string representation of the [Font](/psd/python-net/aspose.psd/font/) name. |
 | em_size | float | The em-size of the new font in the units specified by the <paramref name="unit" /> parameter. |
-| style | [FontStyle](/psd/python-net/aspose.psd/fontstyle) | The [FontStyle](/psd/python-net/aspose.psd/fontstyle/) of the new font. |
-| unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) of the new font. |
-| character_set | [CharacterSet](/psd/python-net/aspose.psd/characterset) | A character set to use for this font. |
+| style | [FontStyle](/psd/python-net/aspose.psd/fontstyle/) | The [FontStyle](/psd/python-net/aspose.psd/fontstyle/) of the new font. |
+| unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) of the new font. |
+| character_set | [CharacterSet](/psd/python-net/aspose.psd/characterset/) | A character set to use for this font. |
 
 ### Constructor: Font(font_name, em_size, unit) {#Font_font_name_em_size_unit_5}
 
@@ -125,7 +125,7 @@ Initializes a new [Font](/psd/python-net/aspose.psd/font/) using a specified siz
 | :- | :- | :- |
 | font_name | string | A string representation of the [Font](/psd/python-net/aspose.psd/font/) name. |
 | em_size | float | The em-size of the new font in the units specified by the <paramref name="unit" /> parameter. |
-| unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit) | The [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) of the new font. |
+| unit | [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) | The [GraphicsUnit](/psd/python-net/aspose.psd/graphicsunit/) of the new font. |
 
 ### Constructor: Font(prototype, new_style) {#Font_prototype_new_style_6}
 
@@ -140,8 +140,8 @@ Initializes a new [Font](/psd/python-net/aspose.psd/font/) that uses the specifi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| prototype | [Font](/psd/python-net/aspose.psd.xmp.types.complex.font/font) | The existing [Font](/psd/python-net/aspose.psd/font/) from which to create the new [Font](/psd/python-net/aspose.psd/font/). |
-| new_style | [FontStyle](/psd/python-net/aspose.psd/fontstyle) | The [FontStyle](/psd/python-net/aspose.psd/fontstyle/) to apply to the new [Font](/psd/python-net/aspose.psd/font/). Multiple values of the [FontStyle](/psd/python-net/aspose.psd/fontstyle/) enumeration can be combined with the OR operator. |
+| prototype | [Font](/psd/python-net/aspose.psd/font/) | The existing [Font](/psd/python-net/aspose.psd/font/) from which to create the new [Font](/psd/python-net/aspose.psd/font/). |
+| new_style | [FontStyle](/psd/python-net/aspose.psd/fontstyle/) | The [FontStyle](/psd/python-net/aspose.psd/fontstyle/) to apply to the new [Font](/psd/python-net/aspose.psd/font/). Multiple values of the [FontStyle](/psd/python-net/aspose.psd/fontstyle/) enumeration can be combined with the OR operator. |
 
 ### Method: deep_clone() {#deep_clone__1}
 
@@ -156,6 +156,6 @@ Creates an exact deep copy of this [Font](/psd/python-net/aspose.psd/font/).
 
 | Type | Description |
 | :- | :- |
-| [Font](/psd/python-net/aspose.psd.xmp.types.complex.font/font) | The [Font](/psd/python-net/aspose.psd/font/) this method creates. |
+| [Font](/psd/python-net/aspose.psd/font/) | The [Font](/psd/python-net/aspose.psd/font/) this method creates. |
 
 

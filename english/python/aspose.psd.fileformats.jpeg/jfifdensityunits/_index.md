@@ -11,7 +11,7 @@ The jfif density units.
 
 **Full Name:** aspose.psd.fileformats.jpeg.JfifDensityUnits
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Members**
 | **Member name** | **Description** |

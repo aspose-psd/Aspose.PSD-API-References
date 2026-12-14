@@ -1,7 +1,7 @@
 ---
 title: PsdColorPalette Class
 type: docs
-weight: 1740
+weight: 1850
 url: /python-net/aspose.psd.fileformats.psd/psdcolorpalette/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.psd/psdcolorpalette/
 
 **Inheritance:** IPsdColorPalette, IColorPalette
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -32,15 +32,15 @@ url: /python-net/aspose.psd.fileformats.psd/psdcolorpalette/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| argb_32_entries | int | r | Gets an array of 32-bit ARGB colors. |
-| entries | [Color[]](/psd/python-net/aspose.psd/color) | r | Gets an array of [Color](/psd/python-net/aspose.psd/color/) structures. |
+| argb_32_entries | int[] | r | Gets an array of 32-bit ARGB colors. |
+| entries | [Color[]](/psd/python-net/aspose.psd/color/) | r | Gets an array of [Color](/psd/python-net/aspose.psd/color/) structures. |
 | entries_count | int | r | Gets the entries count. |
 | has_transparent_color | bool | r | Gets a value indicating whether transparent color exists. |
 | is_compact_palette | bool | r | Gets a value indicating whether compact it palette. |
-| raw_entries | byte | r | Gets the raw color palette entries data. |
+| raw_entries | System.Byte | r | Gets the raw color palette entries data. |
 | raw_entries_count | int | r | Gets the raw color palette entries count. |
-| transparent_color | [Color](/psd/python-net/aspose.psd/color) | r | Gets the transparent color. |
-| transparent_index | short | r | Gets the index of the transparent color. |
+| transparent_color | [Color](/psd/python-net/aspose.psd/color/) | r | Gets the transparent color. |
+| transparent_index | int | r | Gets the index of the transparent color. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -65,7 +65,7 @@ Initializes a new instance of the [PsdColorPalette](/psd/python-net/aspose.psd.f
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The color palette. |
+| color_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The color palette. |
 
 ### Constructor: PsdColorPalette(color_palette, transparent_index) {#PsdColorPalette_color_palette_transparent_index_2}
 
@@ -80,8 +80,8 @@ Initializes a new instance of the [PsdColorPalette](/psd/python-net/aspose.psd.f
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The color palette. |
-| transparent_index | short | The transparent color index. |
+| color_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The color palette. |
+| transparent_index | int | The transparent color index. |
 
 ### Constructor: PsdColorPalette(color_palette_argb_32_entries, is_compact_palette) {#PsdColorPalette_color_palette_argb_32_entries_is_compact_palette_3}
 
@@ -96,7 +96,7 @@ Initializes a new instance of the [PsdColorPalette](/psd/python-net/aspose.psd.f
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_palette_argb_32_entries | int | The color palette 32-bit ARGB entries. |
+| color_palette_argb_32_entries | int[] | The color palette 32-bit ARGB entries. |
 | is_compact_palette | bool | Indicating whether compact it palette. |
 
 ### Constructor: PsdColorPalette(color_palette_entries) {#PsdColorPalette_color_palette_entries_4}
@@ -112,7 +112,7 @@ Initializes a new instance of the [PsdColorPalette](/psd/python-net/aspose.psd.f
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_palette_entries | [Color[]](/psd/python-net/aspose.psd/color) | The color palette entries. |
+| color_palette_entries | [Color[]](/psd/python-net/aspose.psd/color/) | The color palette entries. |
 
 ### Constructor: PsdColorPalette(color_palette_entries, is_compact_palette) {#PsdColorPalette_color_palette_entries_is_compact_palette_5}
 
@@ -127,7 +127,7 @@ Initializes a new instance of the [PsdColorPalette](/psd/python-net/aspose.psd.f
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_palette_entries | [Color[]](/psd/python-net/aspose.psd/color) | The color palette entries. |
+| color_palette_entries | [Color[]](/psd/python-net/aspose.psd/color/) | The color palette entries. |
 | is_compact_palette | bool | Indicating whether compact it palette. |
 
 ### Constructor: PsdColorPalette(color_palette_entries, transparent_index) {#PsdColorPalette_color_palette_entries_transparent_index_6}
@@ -143,8 +143,8 @@ Initializes a new instance of the [PsdColorPalette](/psd/python-net/aspose.psd.f
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_palette_entries | [Color[]](/psd/python-net/aspose.psd/color) | The color palette entries. |
-| transparent_index | short | The transparent color index. |
+| color_palette_entries | [Color[]](/psd/python-net/aspose.psd/color/) | The color palette entries. |
+| transparent_index | int | The transparent color index. |
 
 ### Constructor: PsdColorPalette(color_palette_entries, transparent_index, use_compact_palette) {#PsdColorPalette_color_palette_entries_transparent_index_use_compact_palette_7}
 
@@ -159,8 +159,8 @@ Initializes a new instance of the [PsdColorPalette](/psd/python-net/aspose.psd.f
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_palette_entries | [Color[]](/psd/python-net/aspose.psd/color) | The color palette entries. |
-| transparent_index | short | The transparent color index. |
+| color_palette_entries | [Color[]](/psd/python-net/aspose.psd/color/) | The color palette entries. |
+| transparent_index | int | The transparent color index. |
 | use_compact_palette | bool | Indicating whether compact it palette. |
 
 ### Constructor: PsdColorPalette(raw_entries_data) {#PsdColorPalette_raw_entries_data_8}
@@ -176,7 +176,7 @@ Initializes a new instance of the [PsdColorPalette](/psd/python-net/aspose.psd.f
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| raw_entries_data | byte | The raw entries data. |
+| raw_entries_data | System.Byte | The raw entries data. |
 
 ### Constructor: PsdColorPalette(raw_entries_data, is_compact_palette) {#PsdColorPalette_raw_entries_data_is_compact_palette_9}
 
@@ -191,7 +191,7 @@ Initializes a new instance of the [PsdColorPalette](/psd/python-net/aspose.psd.f
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| raw_entries_data | byte | The raw entries data. |
+| raw_entries_data | System.Byte | The raw entries data. |
 | is_compact_palette | bool | Indicating whether compact it palette. |
 
 ### Constructor: PsdColorPalette(raw_entries_data, transparent_index) {#PsdColorPalette_raw_entries_data_transparent_index_10}
@@ -207,8 +207,8 @@ Initializes a new instance of the [PsdColorPalette](/psd/python-net/aspose.psd.f
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| raw_entries_data | byte | The raw entries data. |
-| transparent_index | short | The transparent color index. Note the index is not the raw entries index instead it is for the converted color array. |
+| raw_entries_data | System.Byte | The raw entries data. |
+| transparent_index | int | The transparent color index. Note the index is not the raw entries index instead it is for the converted color array. |
 
 ### Constructor: PsdColorPalette(raw_entries_data, transparent_index, use_compact_palette) {#PsdColorPalette_raw_entries_data_transparent_index_use_compact_palette_11}
 
@@ -223,8 +223,8 @@ Initializes a new instance of the [PsdColorPalette](/psd/python-net/aspose.psd.f
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| raw_entries_data | byte | The raw entries data. |
-| transparent_index | short | The transparent color index. Note the index is not the raw entries index instead it is for the converted color array. |
+| raw_entries_data | System.Byte | The raw entries data. |
+| transparent_index | int | The transparent color index. Note the index is not the raw entries index instead it is for the converted color array. |
 | use_compact_palette | bool | Indicating whether compact it palette. |
 
 ### Method: copy_palette(color_palette)  [static] {#copy_palette_color_palette_1}
@@ -240,13 +240,13 @@ Copies the palette.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The color palette. |
+| color_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The color palette. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [PsdColorPalette](/psd/python-net/aspose.psd.fileformats.psd/psdcolorpalette) | The newly created and copied palette or null if null palette passed. |
+| [PsdColorPalette](/psd/python-net/aspose.psd.fileformats.psd/psdcolorpalette/) | The newly created and copied palette or null if null palette passed. |
 
 
 ### Method: copy_palette(color_palette, use_compact_palette)  [static] {#copy_palette_color_palette_use_compact_palette_2}
@@ -262,14 +262,14 @@ Copies the palette.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The color palette. |
+| color_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The color palette. |
 | use_compact_palette | bool | Indicating whether compact palette. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [PsdColorPalette](/psd/python-net/aspose.psd.fileformats.psd/psdcolorpalette) | The newly created and copied palette or null if null palette passed. |
+| [PsdColorPalette](/psd/python-net/aspose.psd.fileformats.psd/psdcolorpalette/) | The newly created and copied palette or null if null palette passed. |
 
 
 ### Method: get_argb_32_color(index) {#get_argb_32_color_index_3}
@@ -313,7 +313,7 @@ Gets the palette color by index.
 
 | Type | Description |
 | :- | :- |
-| [Color](/psd/python-net/aspose.psd/color) | The color palette entry specified by the <paramref name="index" />. |
+| [Color](/psd/python-net/aspose.psd/color/) | The color palette entry specified by the <paramref name="index" />. |
 
 
 ### Method: get_nearest_color_index(argb_32_color) {#get_nearest_color_index_argb_32_color_5}
@@ -351,7 +351,7 @@ Gets the index of the nearest color.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color | [Color](/psd/python-net/aspose.psd/color) |  |
+| color | [Color](/psd/python-net/aspose.psd/color/) |  |
 
 **Returns**
 

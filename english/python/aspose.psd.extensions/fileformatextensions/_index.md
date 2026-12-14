@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/fileformatextensions/
 
 **Full Name:** aspose.psd.extensions.FileFormatExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,7 +32,7 @@ Determines whether single file format is defined.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| file_format | [FileFormat](/psd/python-net/aspose.psd/fileformat) | The file format to check. |
+| file_format | [FileFormat](/psd/python-net/aspose.psd/fileformat/) | The file format to check. |
 
 **Returns**
 

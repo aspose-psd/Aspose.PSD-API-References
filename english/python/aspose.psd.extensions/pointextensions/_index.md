@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/pointextensions/
 
 **Full Name:** aspose.psd.extensions.PointExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -34,7 +34,7 @@ Converts the [PointF](/psd/python-net/aspose.psd/pointf/) array to the aspose.py
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) |  |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) |  |
 
 **Returns**
 
@@ -56,7 +56,7 @@ Converts the [PointF](/psd/python-net/aspose.psd/pointf/) array to the aspose.py
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| points | [PointF[]](/psd/python-net/aspose.psd/pointf) | The [PointF](/psd/python-net/aspose.psd/pointf/) array to convert. |
+| points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | The [PointF](/psd/python-net/aspose.psd/pointf/) array to convert. |
 
 **Returns**
 
@@ -78,12 +78,12 @@ Converts the [Point](/psd/python-net/aspose.psd/point/) array to the [PointF](/p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| points | [Point[]](/psd/python-net/aspose.psd/point) | The [Point](/psd/python-net/aspose.psd/point/) array to convert. |
+| points | [Point[]](/psd/python-net/aspose.psd/point/) | The [Point](/psd/python-net/aspose.psd/point/) array to convert. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [PointF[]](/psd/python-net/aspose.psd/pointf) | The converted [PointF](/psd/python-net/aspose.psd/pointf/) array. |
+| [PointF[]](/psd/python-net/aspose.psd/pointf/) | The converted [PointF](/psd/python-net/aspose.psd/pointf/) array. |
 
 

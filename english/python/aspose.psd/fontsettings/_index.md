@@ -1,7 +1,7 @@
 ---
 title: FontSettings Class
 type: docs
-weight: 1360
+weight: 1440
 url: /python-net/aspose.psd/fontsettings/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/fontsettings/
 
 **Full Name:** aspose.psd.FontSettings
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
@@ -32,7 +32,7 @@ url: /python-net/aspose.psd/fontsettings/
 | reset() | Resets the fonts folder and default font name to the system default. |
 | [set_allowed_fonts(font_list)](#set_allowed_fonts_font_list_7) | Restricts font using by list of fonts. Please check real font names before restriction<br/>            Set Allowed font list to Null to remove restrictrions |
 | [set_font_replacements(font_to_replace, font_names)](#set_font_replacements_font_to_replace_font_names_8) | Sets the font replacement list. If font is not allowed then will be find replacement.<br/>            The first one font in list will be used first. If it retricted too, then will be selected next font from list.<br/>            If font has not replacements or all replacements are not allowed then will be used first allowed font from allowed font list.<br/>            If there are no allowed and available fonts then library will try use system default font even if it is not allowed. |
-| [set_fonts_folder(font_folder)](#set_fonts_folder_font_folder_9) | This is a shortcut to [FontSettings.set_fonts_folders(fonts_folders, recursive)](/psd/python-net/aspose.psd/fontsettings/) for setting only one font directory.<br/>            There are no checks performed on the fonts folder. |
+| [set_fonts_folder(font_folder)](#set_fonts_folder_font_folder_9) | This is a shortcut to Aspose.PSD.FontSettings.SetFontsFolders(string[],bool) for setting only one font directory.<br/>            There are no checks performed on the fonts folder. |
 | [set_fonts_folders(fonts_folders, recursive)](#set_fonts_folders_fonts_folders_recursive_10) | Sets the folders where TrueType fonts are loaded from and clears all loaded fonts.<br/>            There are no checks performed on the fonts folders. |
 | update_fonts() | Updates fonts cache for PSD files that contain text layers. This method guarantees that fonts from folder fontsFolder using<br/>            method FontSettings.SetFontsFolder(fontsFolder) or after reset fonts using FontSettings.Reset() will be taken into consideration when processing PSD files. Please use this method each time when  <br/>            FontSettings.SetFontsFolder(fontsFolder) or FontSettings.Reset() called for PSD images. Without calling this Method there is no guarantee that fonts will be updated. |
 
@@ -72,7 +72,7 @@ Gets the default fonts folders.
 
 | Type | Description |
 | :- | :- |
-| string | Returns system folder |
+| string[] | Returns system folder |
 
 
 ### Method: get_font_replacements(font_name)  [static] {#get_font_replacements_font_name_3}
@@ -94,7 +94,7 @@ Gets the font replacements array by the font name
 
 | Type | Description |
 | :- | :- |
-| string | Array of names of replacements for provided fonts |
+| string[] | Array of names of replacements for provided fonts |
 
 
 ### Method: get_fonts_folders()  [static] {#get_fonts_folders__4}
@@ -110,7 +110,7 @@ Gets a copy of the array that contains the list of folders where Aspose.Words lo
 
 | Type | Description |
 | :- | :- |
-| string | A copy of the current font locations. |
+| string[] | A copy of the current font locations. |
 
 
 ### Method: get_replacement_font(font_name)  [static] {#get_replacement_font_font_name_5}
@@ -170,7 +170,7 @@ Restricts font using by list of fonts. Please check real font names before restr
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| font_list | string | The font list. |
+| font_list | string[] | The font list. |
 
 ### Method: set_font_replacements(font_to_replace, font_names)  [static] {#set_font_replacements_font_to_replace_font_names_8}
 
@@ -186,7 +186,7 @@ Sets the font replacement list. If font is not allowed then will be find replace
 | Parameter | Type | Description |
 | :- | :- | :- |
 | font_to_replace | string | The font to replace. |
-| font_names | string | The replacement font names in order of similarity. |
+| font_names | string[] | The replacement font names in order of similarity. |
 
 ### Method: set_fonts_folder(font_folder)  [static] {#set_fonts_folder_font_folder_9}
 
@@ -195,7 +195,7 @@ Sets the font replacement list. If font is not allowed then will be find replace
  set_fonts_folder(font_folder) 
 ```
 
-This is a shortcut to [FontSettings.set_fonts_folders(fonts_folders, recursive)](/psd/python-net/aspose.psd/fontsettings/) for setting only one font directory.<br/>            There are no checks performed on the fonts folder.
+This is a shortcut to Aspose.PSD.FontSettings.SetFontsFolders(string[],bool) for setting only one font directory.<br/>            There are no checks performed on the fonts folder.
 
 **Parameters:**
 
@@ -216,6 +216,6 @@ Sets the folders where TrueType fonts are loaded from and clears all loaded font
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| fonts_folders | string | The fonts folders. |
+| fonts_folders | string[] | The fonts folders. |
 | recursive | bool | if set to <c>true</c> [recursive]. |
 

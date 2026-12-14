@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/ivectorpathdata/
 
 **Full Name:** aspose.psd.fileformats.core.vectorpaths.IVectorPathData
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
@@ -19,7 +19,7 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/ivectorpathdata/
 | is_disabled | bool | r/w | Gets or sets a value indicating whether this instance is disabled. |
 | is_inverted | bool | r/w | Gets or sets a value indicating whether this instance is inverted. |
 | is_not_linked | bool | r/w | Gets or sets a value indicating whether this instance is not linked. |
-| paths | [VectorPathRecord[]](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorpathrecord) | r/w | Gets or sets the path records. |
+| paths | [VectorPathRecord[]](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorpathrecord/) | r/w | Gets or sets the path records. |
 | version | int | r/w | Gets or sets the version. |
 
 

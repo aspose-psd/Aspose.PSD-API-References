@@ -1,7 +1,7 @@
 ---
 title: ResolutionSetting Class
 type: docs
-weight: 3910
+weight: 4030
 url: /python-net/aspose.psd/resolutionsetting/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/resolutionsetting/
 
 **Full Name:** aspose.psd.ResolutionSetting
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -21,8 +21,8 @@ url: /python-net/aspose.psd/resolutionsetting/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| horizontal_resolution | double | r/w | Gets or sets the horizontal resolution. |
-| vertical_resolution | double | r/w | Gets or sets the vertical resolution. |
+| horizontal_resolution | float | r/w | Gets or sets the horizontal resolution. |
+| vertical_resolution | float | r/w | Gets or sets the vertical resolution. |
 
 
 ### Constructor: ResolutionSetting() {#ResolutionSetting__1}
@@ -47,6 +47,6 @@ Initializes a new instance of the [ResolutionSetting](/psd/python-net/aspose.psd
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| horizontal_resolution | double | The horizontal resolution. |
-| vertical_resolution | double | The vertical resolution. |
+| horizontal_resolution | float | The horizontal resolution. |
+| vertical_resolution | float | The vertical resolution. |
 

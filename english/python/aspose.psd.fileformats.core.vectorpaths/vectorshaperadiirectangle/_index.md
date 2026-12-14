@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/vectorshaperadiirectang
 
 **Full Name:** aspose.psd.fileformats.core.vectorpaths.VectorShapeRadiiRectangle
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -20,11 +20,11 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/vectorshaperadiirectang
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| bottom_left | double | r/w | Gets or sets the bottom. |
-| bottom_right | double | r/w | Gets or sets the bottom right. |
+| bottom_left | float | r/w | Gets or sets the bottom. |
+| bottom_right | float | r/w | Gets or sets the bottom right. |
 | quad_version | int | r/w | Gets or sets the unit value quad version. |
-| top_left | double | r/w | Gets or sets the top left. |
-| top_right | double | r/w | Gets or sets the top right. |
+| top_left | float | r/w | Gets or sets the top left. |
+| top_right | float | r/w | Gets or sets the top right. |
 
 
 ### Constructor: VectorShapeRadiiRectangle() {#VectorShapeRadiiRectangle__1}

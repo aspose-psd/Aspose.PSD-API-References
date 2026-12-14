@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/penextensions/
 
 **Full Name:** aspose.psd.extensions.PenExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,7 +32,7 @@ url: /python-net/aspose.psd.extensions/penextensions/
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) |  |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) |  |
 
 **Returns**
 

@@ -1,7 +1,7 @@
 ---
 title: SizeF Class
 type: docs
-weight: 4080
+weight: 4200
 url: /python-net/aspose.psd/sizef/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/sizef/
 
 **Full Name:** aspose.psd.SizeF
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -23,7 +23,7 @@ url: /python-net/aspose.psd/sizef/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| empty [static] | [SizeF](/psd/python-net/aspose.psd/sizef) | r | Gets a new instance of the [SizeF](/psd/python-net/aspose.psd/sizef/) structure that has [SizeF.width](/psd/python-net/aspose.psd/sizef/) and [SizeF.height](/psd/python-net/aspose.psd/sizef/) values set to zero. |
+| empty [static] | [SizeF](/psd/python-net/aspose.psd/sizef/) | r | Gets a new instance of the [SizeF](/psd/python-net/aspose.psd/sizef/) structure that has [SizeF.width](/psd/python-net/aspose.psd/sizef/) and [SizeF.height](/psd/python-net/aspose.psd/sizef/) values set to zero. |
 | height | float | r/w | Gets or sets the vertical component of this [SizeF](/psd/python-net/aspose.psd/sizef/). |
 | is_empty | bool | r | Gets a value indicating whether this [SizeF](/psd/python-net/aspose.psd/sizef/) has zero width and height. |
 | width | float | r/w | Gets or sets the horizontal component of this [SizeF](/psd/python-net/aspose.psd/sizef/). |
@@ -58,7 +58,7 @@ Initializes a new instance of the [SizeF](/psd/python-net/aspose.psd/sizef/) str
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | The [PointF](/psd/python-net/aspose.psd/pointf/) from which to initialize this [SizeF](/psd/python-net/aspose.psd/sizef/). |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | The [PointF](/psd/python-net/aspose.psd/pointf/) from which to initialize this [SizeF](/psd/python-net/aspose.psd/sizef/). |
 
 ### Constructor: SizeF(size) {#SizeF_size_3}
 
@@ -73,7 +73,7 @@ Initializes a new instance of the [SizeF](/psd/python-net/aspose.psd/sizef/) str
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| size | [SizeF](/psd/python-net/aspose.psd/sizef) | The [SizeF](/psd/python-net/aspose.psd/sizef/) from which to create the new [SizeF](/psd/python-net/aspose.psd/sizef/). |
+| size | [SizeF](/psd/python-net/aspose.psd/sizef/) | The [SizeF](/psd/python-net/aspose.psd/sizef/) from which to create the new [SizeF](/psd/python-net/aspose.psd/sizef/). |
 
 ### Constructor: SizeF(width, height) {#SizeF_width_height_4}
 
@@ -104,14 +104,14 @@ Adds the width and height of one [SizeF](/psd/python-net/aspose.psd/sizef/) stru
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| size1 | [SizeF](/psd/python-net/aspose.psd/sizef) | The first [SizeF](/psd/python-net/aspose.psd/sizef/) to add. |
-| size2 | [SizeF](/psd/python-net/aspose.psd/sizef) | The second [SizeF](/psd/python-net/aspose.psd/sizef/) to add. |
+| size1 | [SizeF](/psd/python-net/aspose.psd/sizef/) | The first [SizeF](/psd/python-net/aspose.psd/sizef/) to add. |
+| size2 | [SizeF](/psd/python-net/aspose.psd/sizef/) | The second [SizeF](/psd/python-net/aspose.psd/sizef/) to add. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [SizeF](/psd/python-net/aspose.psd/sizef) | A [SizeF](/psd/python-net/aspose.psd/sizef/) structure that is the result of the addition operation. |
+| [SizeF](/psd/python-net/aspose.psd/sizef/) | A [SizeF](/psd/python-net/aspose.psd/sizef/) structure that is the result of the addition operation. |
 
 
 ### Method: subtract(size1, size2)  [static] {#subtract_size1_size2_2}
@@ -127,14 +127,14 @@ Subtracts the width and height of one [SizeF](/psd/python-net/aspose.psd/sizef/)
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| size1 | [SizeF](/psd/python-net/aspose.psd/sizef) | The [SizeF](/psd/python-net/aspose.psd/sizef/) structure on the left side of the subtraction operator. |
-| size2 | [SizeF](/psd/python-net/aspose.psd/sizef) | The [SizeF](/psd/python-net/aspose.psd/sizef/) structure on the right side of the subtraction operator. |
+| size1 | [SizeF](/psd/python-net/aspose.psd/sizef/) | The [SizeF](/psd/python-net/aspose.psd/sizef/) structure on the left side of the subtraction operator. |
+| size2 | [SizeF](/psd/python-net/aspose.psd/sizef/) | The [SizeF](/psd/python-net/aspose.psd/sizef/) structure on the right side of the subtraction operator. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [SizeF](/psd/python-net/aspose.psd/sizef) | The [SizeF](/psd/python-net/aspose.psd/sizef/) that is a result of the subtraction operation. |
+| [SizeF](/psd/python-net/aspose.psd/sizef/) | The [SizeF](/psd/python-net/aspose.psd/sizef/) that is a result of the subtraction operation. |
 
 
 ### Method: to_point_f() {#to_point_f__3}
@@ -150,7 +150,7 @@ Converts a [SizeF](/psd/python-net/aspose.psd/sizef/) to a [PointF](/psd/python-
 
 | Type | Description |
 | :- | :- |
-| [PointF](/psd/python-net/aspose.psd/pointf) | Returns a [PointF](/psd/python-net/aspose.psd/pointf/) structure. |
+| [PointF](/psd/python-net/aspose.psd/pointf/) | Returns a [PointF](/psd/python-net/aspose.psd/pointf/) structure. |
 
 
 ### Method: to_size() {#to_size__4}
@@ -166,6 +166,6 @@ Converts a [SizeF](/psd/python-net/aspose.psd/sizef/) to a [Size](/psd/python-ne
 
 | Type | Description |
 | :- | :- |
-| [Size](/psd/python-net/aspose.psd/size) | Returns a [Size](/psd/python-net/aspose.psd/size/) structure. |
+| [Size](/psd/python-net/aspose.psd/size/) | Returns a [Size](/psd/python-net/aspose.psd/size/) structure. |
 
 

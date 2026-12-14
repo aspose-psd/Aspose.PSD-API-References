@@ -1,7 +1,7 @@
 ---
 title: Image Class
 type: docs
-weight: 2160
+weight: 2240
 url: /python-net/aspose.psd/image/
 ---
 
@@ -13,26 +13,26 @@ url: /python-net/aspose.psd/image/
 
 **Inheritance:** IObjectWithBounds, DataStreamSupporter
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | auto_adjust_palette | bool | r/w | Gets or sets a value indicating whether automatic adjust palette. |
-| background_color | [Color](/psd/python-net/aspose.psd/color) | r/w | Gets or sets a value for the background color. |
+| background_color | [Color](/psd/python-net/aspose.psd/color/) | r/w | Gets or sets a value for the background color. |
 | bits_per_pixel | int | r | Gets the image bits per pixel count. |
-| bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle) | r | Gets the image bounds. |
+| bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | r | Gets the image bounds. |
 | buffer_size_hint | int | r/w | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
-| container | [Image](/psd/python-net/aspose.psd/image) | r | Gets the [Image](/psd/python-net/aspose.psd/image/) container. |
-| data_stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer) | r | Gets the object's data stream. |
+| container | [Image](/psd/python-net/aspose.psd/image/) | r | Gets the [Image](/psd/python-net/aspose.psd/image/) container. |
+| data_stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer/) | r | Gets the object's data stream. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
-| file_format | [FileFormat](/psd/python-net/aspose.psd/fileformat) | r | Gets a value of file format |
+| file_format | [FileFormat](/psd/python-net/aspose.psd/fileformat/) | r | Gets a value of file format |
 | has_background_color | bool | r/w | Gets or sets a value indicating whether image has background color. |
 | height | int | r | Gets the image height. |
 | interrupt_monitor | [InterruptMonitor](/psd/python-net/aspose.psd.multithreading/interruptmonitor/) | r/w | Gets or sets the interrupt monitor. |
 | is_cached | bool | r | Gets a value indicating whether object's data is cached currently and no data reading is required. |
-| palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | r/w | Gets or sets the color palette. The color palette is not used when pixels are represented directly. |
-| size | [Size](/psd/python-net/aspose.psd/size) | r | Gets the image size. |
+| palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | r/w | Gets or sets the color palette. The color palette is not used when pixels are represented directly. |
+| size | [Size](/psd/python-net/aspose.psd/size/) | r | Gets the image size. |
 | use_palette | bool | r | Gets a value indicating whether the image palette is used. |
 | width | int | r | Gets the image width. |
 ## **Methods**
@@ -50,7 +50,7 @@ url: /python-net/aspose.psd/image/
 | [get_file_format(stream)](#get_file_format_stream_9) | Gets the file format. |
 | [get_fitting_rectangle(rectangle, pixels, width, height)](#get_fitting_rectangle_rectangle_pixels_width_height_10) | Gets rectangle which fits the current image. |
 | [get_fitting_rectangle(rectangle, width, height)](#get_fitting_rectangle_rectangle_width_height_11) | Gets rectangle which fits the current image. |
-| [get_original_options()](#get_original_options__12) | Gets the options based on the original file settings.<br/>            This can be helpful to keep bit-depth and other parameters of the original image unchanged.<br/>            For example, if we load a black-white PNG image with 1 bit per pixel and then save it using the<br/>            [DataStreamSupporter.save(file_path)](/psd/python-net/aspose.psd/datastreamsupporter/) method, the output PNG image with 8-bit per pixel will be produced.<br/>            To avoid it and save PNG image with 1-bit per pixel, use this method to get corresponding saving options and pass them<br/>            to the [Image.save(file_path, options)](/psd/python-net/aspose.psd/image/) method as the second parameter. |
+| [get_original_options()](#get_original_options__12) | Gets the options based on the original file settings.<br/>            This can be helpful to keep bit-depth and other parameters of the original image unchanged.<br/>            For example, if we load a black-white PNG image with 1 bit per pixel and then save it using the<br/>            <DOM Element: class at 0x19fa22003a0>.DataStreamSupporter.save()(string) method, the output PNG image with 8-bit per pixel will be produced.<br/>            To avoid it and save PNG image with 1-bit per pixel, use this method to get corresponding saving options and pass them<br/>            to the <DOM Element: class at 0x19fa2334670>.Image.save()(string,Aspose.PSD.ImageOptionsBase) method as the second parameter. |
 | [get_proportional_height(width, height, new_width)](#get_proportional_height_width_height_new_width_13) | Gets a proportional height. |
 | [get_proportional_width(width, height, new_height)](#get_proportional_width_width_height_new_height_14) | Gets a proportional width. |
 | [load(file_path)](#load_file_path_15) | Loads a new image from the specified file. |
@@ -114,7 +114,7 @@ Determines whether image can be loaded from the specified file path and optional
 | Parameter | Type | Description |
 | :- | :- | :- |
 | file_path | string | The file path. |
-| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions) | The load options. |
+| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions/) | The load options. |
 
 **Returns**
 
@@ -159,7 +159,7 @@ Determines whether image can be loaded from the specified stream and optionally 
 | Parameter | Type | Description |
 | :- | :- | :- |
 | stream | _io.BufferedRandom | The stream to load from. |
-| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions) | The load options. |
+| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions/) | The load options. |
 
 **Returns**
 
@@ -181,7 +181,7 @@ Determines whether image can be saved to the specified file format represented b
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The save options to use. |
+| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The save options to use. |
 
 **Returns**
 
@@ -203,7 +203,7 @@ Creates a new image using the specified create options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image_options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The image options. |
+| image_options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The image options. |
 | width | int | The width. |
 | height | int | The height. |
 
@@ -211,7 +211,7 @@ Creates a new image using the specified create options.
 
 | Type | Description |
 | :- | :- |
-| [Image](/psd/python-net/aspose.psd/image) | The newly created image. |
+| [Image](/psd/python-net/aspose.psd/image/) | The newly created image. |
 
 
 ### Method: get_default_options(args) {#get_default_options_args_7}
@@ -227,13 +227,13 @@ Gets the default options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | object | The arguments. |
+| args | System.Object | The arguments. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | Default options |
+| [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | Default options |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_8}
@@ -255,7 +255,7 @@ Gets the file format.
 
 | Type | Description |
 | :- | :- |
-| [FileFormat](/psd/python-net/aspose.psd/fileformat) | The determined file format. |
+| [FileFormat](/psd/python-net/aspose.psd/fileformat/) | The determined file format. |
 
 
 ### Method: get_file_format(stream)  [static] {#get_file_format_stream_9}
@@ -277,7 +277,7 @@ Gets the file format.
 
 | Type | Description |
 | :- | :- |
-| [FileFormat](/psd/python-net/aspose.psd/fileformat) | The determined file format. |
+| [FileFormat](/psd/python-net/aspose.psd/fileformat/) | The determined file format. |
 
 
 ### Method: get_fitting_rectangle(rectangle, pixels, width, height)  [static] {#get_fitting_rectangle_rectangle_pixels_width_height_10}
@@ -293,8 +293,8 @@ Gets rectangle which fits the current image.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to get fitting rectangle for. |
-| pixels | int | The 32-bit ARGB pixels. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to get fitting rectangle for. |
+| pixels | int[] | The 32-bit ARGB pixels. |
 | width | int | The object width. |
 | height | int | The object height. |
 
@@ -302,7 +302,7 @@ Gets rectangle which fits the current image.
 
 | Type | Description |
 | :- | :- |
-| [Rectangle](/psd/python-net/aspose.psd/rectangle) | The fitting rectangle or exception if no fitting rectangle can be found. |
+| [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The fitting rectangle or exception if no fitting rectangle can be found. |
 
 
 ### Method: get_fitting_rectangle(rectangle, width, height)  [static] {#get_fitting_rectangle_rectangle_width_height_11}
@@ -318,7 +318,7 @@ Gets rectangle which fits the current image.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to get fitting rectangle for. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to get fitting rectangle for. |
 | width | int | The object width. |
 | height | int | The object height. |
 
@@ -326,7 +326,7 @@ Gets rectangle which fits the current image.
 
 | Type | Description |
 | :- | :- |
-| [Rectangle](/psd/python-net/aspose.psd/rectangle) | The fitting rectangle or exception if no fitting rectangle can be found. |
+| [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The fitting rectangle or exception if no fitting rectangle can be found. |
 
 
 ### Method: get_original_options() {#get_original_options__12}
@@ -336,13 +336,13 @@ Gets rectangle which fits the current image.
  get_original_options() 
 ```
 
-Gets the options based on the original file settings.<br/>            This can be helpful to keep bit-depth and other parameters of the original image unchanged.<br/>            For example, if we load a black-white PNG image with 1 bit per pixel and then save it using the<br/>            [DataStreamSupporter.save(file_path)](/psd/python-net/aspose.psd/datastreamsupporter/) method, the output PNG image with 8-bit per pixel will be produced.<br/>            To avoid it and save PNG image with 1-bit per pixel, use this method to get corresponding saving options and pass them<br/>            to the [Image.save(file_path, options)](/psd/python-net/aspose.psd/image/) method as the second parameter.
+Gets the options based on the original file settings.<br/>            This can be helpful to keep bit-depth and other parameters of the original image unchanged.<br/>            For example, if we load a black-white PNG image with 1 bit per pixel and then save it using the<br/>            <DOM Element: class at 0x19fa22003a0>.DataStreamSupporter.save()(string) method, the output PNG image with 8-bit per pixel will be produced.<br/>            To avoid it and save PNG image with 1-bit per pixel, use this method to get corresponding saving options and pass them<br/>            to the <DOM Element: class at 0x19fa2334670>.Image.save()(string,Aspose.PSD.ImageOptionsBase) method as the second parameter.
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The options based on the original file settings. |
+| [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The options based on the original file settings. |
 
 
 ### Method: get_proportional_height(width, height, new_width)  [static] {#get_proportional_height_width_height_new_width_13}
@@ -412,7 +412,7 @@ Loads a new image from the specified file.
 
 | Type | Description |
 | :- | :- |
-| [Image](/psd/python-net/aspose.psd/image) | The loaded image. |
+| [Image](/psd/python-net/aspose.psd/image/) | The loaded image. |
 
 
 ### Method: load(file_path, load_options)  [static] {#load_file_path_load_options_16}
@@ -429,13 +429,13 @@ Loads a new image from the specified file.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | file_path | string | The file path to load image from. |
-| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions) | The load options. |
+| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions/) | The load options. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Image](/psd/python-net/aspose.psd/image) | The loaded image. |
+| [Image](/psd/python-net/aspose.psd/image/) | The loaded image. |
 
 
 ### Method: load(stream)  [static] {#load_stream_17}
@@ -457,7 +457,7 @@ Loads a new image from the specified stream.
 
 | Type | Description |
 | :- | :- |
-| [Image](/psd/python-net/aspose.psd/image) | The loaded image. |
+| [Image](/psd/python-net/aspose.psd/image/) | The loaded image. |
 
 
 ### Method: load(stream, load_options)  [static] {#load_stream_load_options_18}
@@ -474,13 +474,13 @@ Loads a new image from the specified stream.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | stream | _io.BufferedRandom | The stream to load image from. |
-| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions) | The load options. |
+| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions/) | The load options. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Image](/psd/python-net/aspose.psd/image) | The loaded image. |
+| [Image](/psd/python-net/aspose.psd/image/) | The loaded image. |
 
 
 ### Method: resize(new_width, new_height) {#resize_new_width_new_height_19}
@@ -514,7 +514,7 @@ Resizes the image.
 | :- | :- | :- |
 | new_width | int | The new width. |
 | new_height | int | The new height. |
-| resize_type | [ResizeType](/psd/python-net/aspose.psd/resizetype) | The resize type. |
+| resize_type | [ResizeType](/psd/python-net/aspose.psd/resizetype/) | The resize type. |
 
 ### Method: resize(new_width, new_height, settings) {#resize_new_width_new_height_settings_21}
 
@@ -531,7 +531,7 @@ Resizes the image.
 | :- | :- | :- |
 | new_width | int | The new width. |
 | new_height | int | The new height. |
-| settings | [ImageResizeSettings](/psd/python-net/aspose.psd/imageresizesettings) | The resize settings. |
+| settings | [ImageResizeSettings](/psd/python-net/aspose.psd/imageresizesettings/) | The resize settings. |
 
 ### Method: resize_height_proportionally(new_height) {#resize_height_proportionally_new_height_22}
 
@@ -562,7 +562,7 @@ Resizes the height proportionally.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | new_height | int | The new height. |
-| resize_type | [ResizeType](/psd/python-net/aspose.psd/resizetype) | Type of the resize. |
+| resize_type | [ResizeType](/psd/python-net/aspose.psd/resizetype/) | Type of the resize. |
 
 ### Method: resize_height_proportionally(new_height, settings) {#resize_height_proportionally_new_height_settings_24}
 
@@ -578,7 +578,7 @@ Resizes the height proportionally.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | new_height | int | The new height. |
-| settings | [ImageResizeSettings](/psd/python-net/aspose.psd/imageresizesettings) | The image resize settings. |
+| settings | [ImageResizeSettings](/psd/python-net/aspose.psd/imageresizesettings/) | The image resize settings. |
 
 ### Method: resize_width_proportionally(new_width) {#resize_width_proportionally_new_width_25}
 
@@ -609,7 +609,7 @@ Resizes the width proportionally.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | new_width | int | The new width. |
-| resize_type | [ResizeType](/psd/python-net/aspose.psd/resizetype) | Type of the resize. |
+| resize_type | [ResizeType](/psd/python-net/aspose.psd/resizetype/) | Type of the resize. |
 
 ### Method: resize_width_proportionally(new_width, settings) {#resize_width_proportionally_new_width_settings_27}
 
@@ -625,7 +625,7 @@ Resizes the width proportionally.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | new_width | int | The new width. |
-| settings | [ImageResizeSettings](/psd/python-net/aspose.psd/imageresizesettings) | The image resize settings. |
+| settings | [ImageResizeSettings](/psd/python-net/aspose.psd/imageresizesettings/) | The image resize settings. |
 
 ### Method: rotate_flip(rotate_flip_type) {#rotate_flip_rotate_flip_type_28}
 
@@ -640,7 +640,7 @@ Rotates, flips, or rotates and flips the image.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rotate_flip_type | [RotateFlipType](/psd/python-net/aspose.psd/rotatefliptype) | Type of the rotate flip. |
+| rotate_flip_type | [RotateFlipType](/psd/python-net/aspose.psd/rotatefliptype/) | Type of the rotate flip. |
 
 ### Method: save(file_path) {#save_file_path_29}
 
@@ -671,7 +671,7 @@ Saves the object's data to the specified file location in the specified file for
 | Parameter | Type | Description |
 | :- | :- | :- |
 | file_path | string | The file path. |
-| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The options. |
+| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The options. |
 
 ### Method: save(file_path, options, bounds_rectangle) {#save_file_path_options_bounds_rectangle_31}
 
@@ -687,8 +687,8 @@ Saves the object's data to the specified file location in the specified file for
 | Parameter | Type | Description |
 | :- | :- | :- |
 | file_path | string | The file path. |
-| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The options. |
-| bounds_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The destination image bounds rectangle. Set the empty rectangle for use sourse bounds. |
+| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The options. |
+| bounds_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The destination image bounds rectangle. Set the empty rectangle for use sourse bounds. |
 
 ### Method: save(file_path, over_write) {#save_file_path_over_write_32}
 
@@ -735,7 +735,7 @@ Saves the image's data to the specified stream in the specified file format acco
 | Parameter | Type | Description |
 | :- | :- | :- |
 | stream | _io.BufferedRandom | The stream to save the image's data to. |
-| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The save options. |
+| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The save options. |
 
 ### Method: save(stream, options_base, bounds_rectangle) {#save_stream_options_base_bounds_rectangle_35}
 
@@ -751,8 +751,8 @@ Saves the image's data to the specified stream in the specified file format acco
 | Parameter | Type | Description |
 | :- | :- | :- |
 | stream | _io.BufferedRandom | The stream to save the image's data to. |
-| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The save options. |
-| bounds_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The destination image bounds rectangle. Set the empty rectangle for use source bounds. |
+| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The save options. |
+| bounds_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The destination image bounds rectangle. Set the empty rectangle for use source bounds. |
 
 ### Method: set_palette(palette, update_colors) {#set_palette_palette_update_colors_36}
 
@@ -767,6 +767,6 @@ Sets the image palette.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The palette to set. |
+| palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The palette to set. |
 | update_colors | bool | if set to <c>true</c> colors will be updated according to the new palette; otherwise color indexes remain unchanged. Note that unchanged indexes may crash the image on loading if some indexes have no corresponding palette entries. |
 

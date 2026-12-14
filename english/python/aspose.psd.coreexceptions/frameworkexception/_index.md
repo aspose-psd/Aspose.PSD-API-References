@@ -1,7 +1,7 @@
 ---
 title: FrameworkException Class
 type: docs
-weight: 50
+weight: 60
 url: /python-net/aspose.psd.coreexceptions/frameworkexception/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.coreexceptions/frameworkexception/
 
 **Full Name:** aspose.psd.coreexceptions.FrameworkException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

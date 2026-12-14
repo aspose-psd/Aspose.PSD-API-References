@@ -1,7 +1,7 @@
 ---
 title: CmykColorHelper Class
 type: docs
-weight: 630
+weight: 690
 url: /python-net/aspose.psd/cmykcolorhelper/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/cmykcolorhelper/
 
 **Full Name:** aspose.psd.CmykColorHelper
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -172,7 +172,7 @@ The conversion from CMYK colors to ARGB colors.
 
 | Type | Description |
 | :- | :- |
-| [Color](/psd/python-net/aspose.psd/color) | The ARGB colors. |
+| [Color](/psd/python-net/aspose.psd/color/) | The ARGB colors. |
 
 
 ### Method: to_argb(cmyk_pixels)  [static] {#to_argb_cmyk_pixels_7}
@@ -188,13 +188,13 @@ The conversion from CMYK colors to ARGB colors.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| cmyk_pixels | int | The CMYK colors presented as 32-bit integer values. |
+| cmyk_pixels | int[] | The CMYK colors presented as 32-bit integer values. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/psd/python-net/aspose.psd/color) | The ARGB colors. |
+| [Color[]](/psd/python-net/aspose.psd/color/) | The ARGB colors. |
 
 
 ### Method: to_argb32(cmyk_pixels)  [static] {#to_argb32_cmyk_pixels_8}
@@ -210,13 +210,13 @@ The conversion from CMYK colors to ARGB colors.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| cmyk_pixels | int | The CMYK colors presented as 32-bit integer values. |
+| cmyk_pixels | int[] | The CMYK colors presented as 32-bit integer values. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| int | The ARGB colors presented as 32-bit integer values. |
+| int[] | The ARGB colors presented as 32-bit integer values. |
 
 
 ### Method: to_argb_icc(cmyk_pixel)  [static] {#to_argb_icc_cmyk_pixel_9}
@@ -238,7 +238,7 @@ The conversion from CMYK colors to ARGB colors using Icc conversion with default
 
 | Type | Description |
 | :- | :- |
-| [Color](/psd/python-net/aspose.psd/color) | The ARGB colors. |
+| [Color](/psd/python-net/aspose.psd/color/) | The ARGB colors. |
 
 
 ### Method: to_argb_icc(cmyk_pixel, cmyk_icc_stream, rgb_icc_stream)  [static] {#to_argb_icc_cmyk_pixel_cmyk_icc_stream_rgb_icc_stream_10}
@@ -262,7 +262,7 @@ The conversion from CMYK colors to ARGB colors using Icc conversion with custom 
 
 | Type | Description |
 | :- | :- |
-| [Color](/psd/python-net/aspose.psd/color) | The ARGB colors. |
+| [Color](/psd/python-net/aspose.psd/color/) | The ARGB colors. |
 
 
 ### Method: to_argb_icc(cmyk_pixels)  [static] {#to_argb_icc_cmyk_pixels_11}
@@ -278,13 +278,13 @@ The conversion from CMYK colors to ARGB colors using Icc conversion with default
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| cmyk_pixels | int | The CMYK pixels presented as 32-bit integer values. |
+| cmyk_pixels | int[] | The CMYK pixels presented as 32-bit integer values. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/psd/python-net/aspose.psd/color) | The ARGB colors. |
+| [Color[]](/psd/python-net/aspose.psd/color/) | The ARGB colors. |
 
 
 ### Method: to_argb_icc(cmyk_pixels, cmyk_icc_stream, rgb_icc_stream)  [static] {#to_argb_icc_cmyk_pixels_cmyk_icc_stream_rgb_icc_stream_12}
@@ -300,7 +300,7 @@ The conversion from CMYK colors to ARGB colors using Icc conversion with custom 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| cmyk_pixels | int | The CMYK colors presented as 32-bit integer values. |
+| cmyk_pixels | int[] | The CMYK colors presented as 32-bit integer values. |
 | cmyk_icc_stream | _io.BufferedRandom | The stream containing CMYK Icc profile. |
 | rgb_icc_stream | _io.BufferedRandom | The stream containing RGB Icc profile. |
 
@@ -308,7 +308,7 @@ The conversion from CMYK colors to ARGB colors using Icc conversion with custom 
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/psd/python-net/aspose.psd/color) | The ARGB colors. |
+| [Color[]](/psd/python-net/aspose.psd/color/) | The ARGB colors. |
 
 
 ### Method: to_cmyk(argb_pixel)  [static] {#to_cmyk_argb_pixel_13}
@@ -346,13 +346,13 @@ The conversion from ARGB colors to CMYK colors.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| argb_pixels | int | The ARGB colors presented as 32-bit integer values. |
+| argb_pixels | int[] | The ARGB colors presented as 32-bit integer values. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| int | The CMYK colors presented as 32-bit integer values. |
+| int[] | The CMYK colors presented as 32-bit integer values. |
 
 
 ### Method: to_cmyk(pixel)  [static] {#to_cmyk_pixel_15}
@@ -368,7 +368,7 @@ The conversion from ARGB colors to CMYK colors.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixel | [Color](/psd/python-net/aspose.psd/color) |  |
+| pixel | [Color](/psd/python-net/aspose.psd/color/) |  |
 
 **Returns**
 
@@ -390,13 +390,13 @@ The conversion from ARGB colors to CMYK colors.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixels | [Color[]](/psd/python-net/aspose.psd/color) |  |
+| pixels | [Color[]](/psd/python-net/aspose.psd/color/) |  |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| int | The CMYK colors presented as 32-bit integer values. |
+| int[] | The CMYK colors presented as 32-bit integer values. |
 
 
 ### Method: to_cmyk_bytes(argb_pixels, start_index, length)  [static] {#to_cmyk_bytes_argb_pixels_start_index_length_17}
@@ -412,7 +412,7 @@ Converts RGB to CMYK.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| argb_pixels | int | The RGB colors presented as 32-bit integer values. |
+| argb_pixels | int[] | The RGB colors presented as 32-bit integer values. |
 | start_index | int | The start index of RGB color. |
 | length | int | The number of RGB pixels to convert. |
 
@@ -420,7 +420,7 @@ Converts RGB to CMYK.
 
 | Type | Description |
 | :- | :- |
-| byte | The CMYK colors presented as a byte array. |
+| System.Byte | The CMYK colors presented as a byte array. |
 
 
 ### Method: to_cmyk_icc(pixel)  [static] {#to_cmyk_icc_pixel_18}
@@ -436,7 +436,7 @@ The conversion from ARGB colors to CMYK colors using Icc conversion with default
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixel | [Color](/psd/python-net/aspose.psd/color) |  |
+| pixel | [Color](/psd/python-net/aspose.psd/color/) |  |
 
 **Returns**
 
@@ -458,7 +458,7 @@ The conversion from ARGB colors to CMYK colors using Icc conversion with custom 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixel | [Color](/psd/python-net/aspose.psd/color) |  |
+| pixel | [Color](/psd/python-net/aspose.psd/color/) |  |
 | rgb_icc_stream | _io.BufferedRandom | The stream containing RGB Icc profile. |
 | cmyk_icc_stream | _io.BufferedRandom | The stream containing CMYK Icc profile. |
 
@@ -482,13 +482,13 @@ The conversion from ARGB colors to CMYK colors using Icc conversion with default
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixels | [Color[]](/psd/python-net/aspose.psd/color) | The ARGB colors. |
+| pixels | [Color[]](/psd/python-net/aspose.psd/color/) | The ARGB colors. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| int | The CMYK colors presented as 32-bit integer values. |
+| int[] | The CMYK colors presented as 32-bit integer values. |
 
 
 ### Method: to_cmyk_icc(pixels, rgb_icc_stream, cmyk_icc_stream)  [static] {#to_cmyk_icc_pixels_rgb_icc_stream_cmyk_icc_stream_21}
@@ -504,7 +504,7 @@ The conversion from ARGB colors to CMYK colors using Icc conversion with custom 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixels | [Color[]](/psd/python-net/aspose.psd/color) | The ARGB colors. |
+| pixels | [Color[]](/psd/python-net/aspose.psd/color/) | The ARGB colors. |
 | rgb_icc_stream | _io.BufferedRandom | The stream containing RGB Icc profile. |
 | cmyk_icc_stream | _io.BufferedRandom | The stream containing CMYK Icc profile. |
 
@@ -512,7 +512,7 @@ The conversion from ARGB colors to CMYK colors using Icc conversion with custom 
 
 | Type | Description |
 | :- | :- |
-| int | The CMYK colors presented as 32-bit integer values. |
+| int[] | The CMYK colors presented as 32-bit integer values. |
 
 
 ### Method: to_cmyk_icc_bytes(pixels, start_index, length, rgb_icc_stream, cmyk_icc_stream)  [static] {#to_cmyk_icc_bytes_pixels_start_index_length_rgb_icc_stream_cmyk_icc_stream_22}
@@ -528,7 +528,7 @@ Converts RGB to CMYK using custom ICC profiles.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixels | int | The RGB colors presented as 32-bit integer values. |
+| pixels | int[] | The RGB colors presented as 32-bit integer values. |
 | start_index | int | The start index of RGB color. |
 | length | int | The number of RGB pixels to convert. |
 | rgb_icc_stream | _io.BufferedRandom | The RGB profile stream. |
@@ -538,6 +538,6 @@ Converts RGB to CMYK using custom ICC profiles.
 
 | Type | Description |
 | :- | :- |
-| byte | The CMYK colors presented as a byte array. |
+| System.Byte | The CMYK colors presented as a byte array. |
 
 

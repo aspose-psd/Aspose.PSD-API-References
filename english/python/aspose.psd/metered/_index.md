@@ -1,7 +1,7 @@
 ---
 title: Metered Class
 type: docs
-weight: 3020
+weight: 3120
 url: /python-net/aspose.psd/metered/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/metered/
 
 **Full Name:** aspose.psd.Metered
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -49,7 +49,7 @@ Gets consumption credit
 
 | Type | Description |
 | :- | :- |
-| decimal | consumption quantity |
+| System.Decimal | consumption quantity |
 
 
 ### Method: get_consumption_quantity()  [static] {#get_consumption_quantity__2}
@@ -65,7 +65,7 @@ Gets consumption file size
 
 | Type | Description |
 | :- | :- |
-| decimal | consumption quantity |
+| System.Decimal | consumption quantity |
 
 
 ### Method: get_product_name() {#get_product_name__3}

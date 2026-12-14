@@ -1,7 +1,7 @@
 ---
 title: LineJoin Enumeration
 type: docs
-weight: 5950
+weight: 6100
 url: /python-net/aspose.psd/linejoin/
 ---
 
@@ -11,7 +11,7 @@ Specifies how to join consecutive line or curve segments in a figure (subpath) c
 
 **Full Name:** aspose.psd.LineJoin
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Members**
 | **Member name** | **Description** |

@@ -1,7 +1,7 @@
 ---
 title: Point Class
 type: docs
-weight: 3520
+weight: 3630
 url: /python-net/aspose.psd/point/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/point/
 
 **Full Name:** aspose.psd.Point
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -23,7 +23,7 @@ url: /python-net/aspose.psd/point/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| empty [static] | [Point](/psd/python-net/aspose.psd/point) | r | Gets a new instance of the [Point](/psd/python-net/aspose.psd/point/) structure that has [Point.x](/psd/python-net/aspose.psd/point/) and [Point.y](/psd/python-net/aspose.psd/point/) values set to zero. |
+| empty [static] | [Point](/psd/python-net/aspose.psd/point/) | r | Gets a new instance of the [Point](/psd/python-net/aspose.psd/point/) structure that has [Point.x](/psd/python-net/aspose.psd/point/) and [Point.y](/psd/python-net/aspose.psd/point/) values set to zero. |
 | is_empty | bool | r | Gets a value indicating whether this [Point](/psd/python-net/aspose.psd/point/) is empty. |
 | x | int | r/w | Gets or sets the x-coordinate of this [Point](/psd/python-net/aspose.psd/point/). |
 | y | int | r/w | Gets or sets the y-coordinate of this [Point](/psd/python-net/aspose.psd/point/). |
@@ -76,7 +76,7 @@ Initializes a new instance of the [Point](/psd/python-net/aspose.psd/point/) str
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| size | [Size](/psd/python-net/aspose.psd/size) | Contains the new point coordinates. |
+| size | [Size](/psd/python-net/aspose.psd/size/) | Contains the new point coordinates. |
 
 ### Constructor: Point(x, y) {#Point_x_y_4}
 
@@ -107,14 +107,14 @@ Adds the specified [Size](/psd/python-net/aspose.psd/size/) to the specified [Po
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [Point](/psd/python-net/aspose.psd/point) | The [Point](/psd/python-net/aspose.psd/point/) to add to. |
-| size | [Size](/psd/python-net/aspose.psd/size) | The [Size](/psd/python-net/aspose.psd/size/) to add to the <paramref name="point" />. |
+| point | [Point](/psd/python-net/aspose.psd/point/) | The [Point](/psd/python-net/aspose.psd/point/) to add to. |
+| size | [Size](/psd/python-net/aspose.psd/size/) | The [Size](/psd/python-net/aspose.psd/size/) to add to the <paramref name="point" />. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Point](/psd/python-net/aspose.psd/point) | The [Point](/psd/python-net/aspose.psd/point/) that is the result of the addition operation. |
+| [Point](/psd/python-net/aspose.psd/point/) | The [Point](/psd/python-net/aspose.psd/point/) that is the result of the addition operation. |
 
 
 ### Method: ceiling(point)  [static] {#ceiling_point_2}
@@ -130,13 +130,13 @@ Converts the specified [PointF](/psd/python-net/aspose.psd/pointf/) to a [Point]
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | The [PointF](/psd/python-net/aspose.psd/pointf/) to convert. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | The [PointF](/psd/python-net/aspose.psd/pointf/) to convert. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Point](/psd/python-net/aspose.psd/point) | The [Point](/psd/python-net/aspose.psd/point/) this method converts to. |
+| [Point](/psd/python-net/aspose.psd/point/) | The [Point](/psd/python-net/aspose.psd/point/) this method converts to. |
 
 
 ### Method: offset(dx, dy) {#offset_dx_dy_3}
@@ -168,7 +168,7 @@ Translates this [Point](/psd/python-net/aspose.psd/point/) by the specified [Poi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [Point](/psd/python-net/aspose.psd/point) | The [Point](/psd/python-net/aspose.psd/point/) used to offset this [Point](/psd/python-net/aspose.psd/point/). |
+| point | [Point](/psd/python-net/aspose.psd/point/) | The [Point](/psd/python-net/aspose.psd/point/) used to offset this [Point](/psd/python-net/aspose.psd/point/). |
 
 ### Method: round(point)  [static] {#round_point_5}
 
@@ -183,13 +183,13 @@ Converts the specified [PointF](/psd/python-net/aspose.psd/pointf/) to a [Point]
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | The [PointF](/psd/python-net/aspose.psd/pointf/) to convert. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | The [PointF](/psd/python-net/aspose.psd/pointf/) to convert. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Point](/psd/python-net/aspose.psd/point) | The [Point](/psd/python-net/aspose.psd/point/) this method converts to. |
+| [Point](/psd/python-net/aspose.psd/point/) | The [Point](/psd/python-net/aspose.psd/point/) this method converts to. |
 
 
 ### Method: subtract(point, size)  [static] {#subtract_point_size_6}
@@ -205,14 +205,14 @@ Returns the result of subtracting specified [Size](/psd/python-net/aspose.psd/si
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [Point](/psd/python-net/aspose.psd/point) | The [Point](/psd/python-net/aspose.psd/point/) to be subtracted from. |
-| size | [Size](/psd/python-net/aspose.psd/size) | The [Size](/psd/python-net/aspose.psd/size/) to subtract from the <paramref name="point" />. |
+| point | [Point](/psd/python-net/aspose.psd/point/) | The [Point](/psd/python-net/aspose.psd/point/) to be subtracted from. |
+| size | [Size](/psd/python-net/aspose.psd/size/) | The [Size](/psd/python-net/aspose.psd/size/) to subtract from the <paramref name="point" />. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Point](/psd/python-net/aspose.psd/point) | The [Point](/psd/python-net/aspose.psd/point/) that is the result of the subtraction operation. |
+| [Point](/psd/python-net/aspose.psd/point/) | The [Point](/psd/python-net/aspose.psd/point/) that is the result of the subtraction operation. |
 
 
 ### Method: truncate(point)  [static] {#truncate_point_7}
@@ -228,12 +228,12 @@ Converts the specified [PointF](/psd/python-net/aspose.psd/pointf/) to a [Point]
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | The [PointF](/psd/python-net/aspose.psd/pointf/) to convert. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | The [PointF](/psd/python-net/aspose.psd/pointf/) to convert. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Point](/psd/python-net/aspose.psd/point) | The [Point](/psd/python-net/aspose.psd/point/) this method converts to. |
+| [Point](/psd/python-net/aspose.psd/point/) | The [Point](/psd/python-net/aspose.psd/point/) this method converts to. |
 
 

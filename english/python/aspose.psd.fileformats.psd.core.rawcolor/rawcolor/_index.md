@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.psd.core.rawcolor/rawcolor/
 
 **Full Name:** aspose.psd.fileformats.psd.core.rawcolor.RawColor
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -21,8 +21,8 @@ url: /python-net/aspose.psd.fileformats.psd.core.rawcolor/rawcolor/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| color_mode | short | r/w | Mode for the color to follow. |
-| components | [ColorComponent[]](/psd/python-net/aspose.psd.fileformats.psd.core.rawcolor/colorcomponent) | r | Gets the components of color. Each component is separate channel, and if you use not popular<br/>            color scheme, it's better to work with each channel separately. |
+| color_mode | int | r/w | Mode for the color to follow. |
+| components | [ColorComponent[]](/psd/python-net/aspose.psd.fileformats.psd.core.rawcolor/colorcomponent/) | r | Gets the components of color. Each component is separate channel, and if you use not popular<br/>            color scheme, it's better to work with each channel separately. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -47,7 +47,7 @@ Initializes a new instance of the [RawColor](/psd/python-net/aspose.psd.fileform
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| components | [ColorComponent[]](/psd/python-net/aspose.psd.fileformats.psd.core.rawcolor/colorcomponent) | The custom color components. |
+| components | [ColorComponent[]](/psd/python-net/aspose.psd.fileformats.psd.core.rawcolor/colorcomponent/) | The custom color components. |
 
 ### Constructor: RawColor(pixel_data_format, color_mode) {#RawColor_pixel_data_format_color_mode_2}
 
@@ -62,8 +62,8 @@ Initializes a new instance of the [RawColor](/psd/python-net/aspose.psd.fileform
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixel_data_format | [PixelDataFormat](/psd/python-net/aspose.psd/pixeldataformat) | The pixel data format. |
-| color_mode | short | Mode for the color to follow. |
+| pixel_data_format | [PixelDataFormat](/psd/python-net/aspose.psd/pixeldataformat/) | The pixel data format. |
+| color_mode | int | Mode for the color to follow. |
 
 ### Method: get_as_int() {#get_as_int__1}
 
@@ -94,7 +94,7 @@ Gets the color as long in case it's possible to get it.
 
 | Type | Description |
 | :- | :- |
-| long | Channels data stored in Int |
+| int | Channels data stored in Int |
 
 
 ### Method: get_bit_depth() {#get_bit_depth__3}
@@ -157,5 +157,5 @@ Sets data to all channels from int argument if it's possible
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| value | long | The int value that contains component data |
+| value | int | The int value that contains component data |
 

@@ -1,7 +1,7 @@
 ---
 title: IPartialRawDataLoader Class
 type: docs
-weight: 1930
+weight: 2000
 url: /python-net/aspose.psd/ipartialrawdataloader/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/ipartialrawdataloader/
 
 **Full Name:** aspose.psd.IPartialRawDataLoader
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -33,10 +33,10 @@ Processes the loaded data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The data rectangle. |
-| data | byte | The raw data. |
-| start | [Point](/psd/python-net/aspose.psd/point) | The start data point. If not equal to (left,top) meaning that it is not full rectangle we have. |
-| end | [Point](/psd/python-net/aspose.psd/point) | The end data point. If not equal to (right,bottom) meaning that it is not full rectangle we have. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The data rectangle. |
+| data | System.Byte | The raw data. |
+| start | [Point](/psd/python-net/aspose.psd/point/) | The start data point. If not equal to (left,top) meaning that it is not full rectangle we have. |
+| end | [Point](/psd/python-net/aspose.psd/point/) | The end data point. If not equal to (right,bottom) meaning that it is not full rectangle we have. |
 
 ### Method: process(rectangle, data, start, end, load_options) {#process_rectangle_data_start_end_load_options_2}
 
@@ -51,9 +51,9 @@ Processes the loaded data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The data rectangle. |
-| data | byte | The raw data. |
-| start | [Point](/psd/python-net/aspose.psd/point) | The start data point. If not equal to (left,top) meaning that it is not full rectangle we have. |
-| end | [Point](/psd/python-net/aspose.psd/point) | The end data point. If not equal to (right,bottom) meaning that it is not full rectangle we have. |
-| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions) | The load options. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The data rectangle. |
+| data | System.Byte | The raw data. |
+| start | [Point](/psd/python-net/aspose.psd/point/) | The start data point. If not equal to (left,top) meaning that it is not full rectangle we have. |
+| end | [Point](/psd/python-net/aspose.psd/point/) | The end data point. If not equal to (right,bottom) meaning that it is not full rectangle we have. |
+| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions/) | The load options. |
 

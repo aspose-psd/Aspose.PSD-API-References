@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/colormatrixextensions/
 
 **Full Name:** aspose.psd.extensions.ColorMatrixExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,7 +32,7 @@ url: /python-net/aspose.psd.extensions/colormatrixextensions/
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_matrix | [ColorMatrix](/psd/python-net/aspose.psd/colormatrix) |  |
+| color_matrix | [ColorMatrix](/psd/python-net/aspose.psd/colormatrix/) |  |
 
 **Returns**
 

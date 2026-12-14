@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.asynctask/asynctaskprogress/
 
 **Full Name:** aspose.psd.asynctask.AsyncTaskProgress
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -20,7 +20,7 @@ url: /python-net/aspose.psd.asynctask/asynctaskprogress/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| DURATION | datetime | r | The duration of the asynchronous task. |
+| DURATION | System.TimeSpan | r | The duration of the asynchronous task. |
 | PROGRESS_PERCENTAGE | int | r | The progress of the asynchronous task, in percent. |
 
 
@@ -38,5 +38,5 @@ Initializes a new instance of the [AsyncTaskProgress](/psd/python-net/aspose.psd
 | Parameter | Type | Description |
 | :- | :- | :- |
 | progress_percentage | int | The progress percentage. |
-| duration | datetime | The duration. |
+| duration | System.TimeSpan | The duration. |
 

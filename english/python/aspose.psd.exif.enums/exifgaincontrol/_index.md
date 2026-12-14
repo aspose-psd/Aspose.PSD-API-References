@@ -11,7 +11,7 @@ exif gain control enum.
 
 **Full Name:** aspose.psd.exif.enums.ExifGainControl
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Members**
 | **Member name** | **Description** |

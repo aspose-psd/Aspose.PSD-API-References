@@ -1,7 +1,7 @@
 ---
 title: RasterImage Class
 type: docs
-weight: 3730
+weight: 3840
 url: /python-net/aspose.psd/rasterimage/
 ---
 
@@ -13,43 +13,43 @@ url: /python-net/aspose.psd/rasterimage/
 
 **Inheritance:** IObjectWithBounds, IRasterImageArgb32PixelLoader, IRasterImageRawDataLoader, Image
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | auto_adjust_palette | bool | r/w | Gets or sets a value indicating whether automatic adjust palette. |
-| background_color | [Color](/psd/python-net/aspose.psd/color) | r/w | Gets or sets a value for the background color. |
+| background_color | [Color](/psd/python-net/aspose.psd/color/) | r/w | Gets or sets a value for the background color. |
 | bits_per_pixel | int | r | Gets the image bits per pixel count. |
-| bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle) | r | Gets the image bounds. |
+| bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | r | Gets the image bounds. |
 | buffer_size_hint | int | r/w | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
-| container | [Image](/psd/python-net/aspose.psd/image) | r | Gets the [Image](/psd/python-net/aspose.psd/image/) container. |
-| data_stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer) | r | Gets the object's data stream. |
+| container | [Image](/psd/python-net/aspose.psd/image/) | r | Gets the [Image](/psd/python-net/aspose.psd/image/) container. |
+| data_stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer/) | r | Gets the object's data stream. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
-| file_format | [FileFormat](/psd/python-net/aspose.psd/fileformat) | r | Gets a value of file format |
+| file_format | [FileFormat](/psd/python-net/aspose.psd/fileformat/) | r | Gets a value of file format |
 | has_alpha | bool | r | Gets a value indicating whether this instance has alpha. |
 | has_background_color | bool | r/w | Gets or sets a value indicating whether image has background color. |
 | has_transparent_color | bool | r/w | Gets a value indicating whether image has transparent color. |
 | height | int | r | Gets the image height. |
-| horizontal_resolution | double | r/w | Gets or sets the horizontal resolution, in pixels per inch, of this [RasterImage](/psd/python-net/aspose.psd/rasterimage/). |
+| horizontal_resolution | float | r/w | Gets or sets the horizontal resolution, in pixels per inch, of this [RasterImage](/psd/python-net/aspose.psd/rasterimage/). |
 | image_opacity | float | r | Gets opacity of this image. |
 | interrupt_monitor | [InterruptMonitor](/psd/python-net/aspose.psd.multithreading/interruptmonitor/) | r/w | Gets or sets the interrupt monitor. |
 | is_cached | bool | r | Gets a value indicating whether object's data is cached currently and no data reading is required. |
 | is_raw_data_available | bool | r | Gets a value indicating whether raw data loading is available. |
-| palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | r/w | Gets or sets the color palette. The color palette is not used when pixels are represented directly. |
+| palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | r/w | Gets or sets the color palette. The color palette is not used when pixels are represented directly. |
 | premultiply_components | bool | r/w | Gets or sets a value indicating whether the image components must be premultiplied. |
-| raw_custom_color_converter | [IColorConverter](/psd/python-net/aspose.psd/icolorconverter) | r/w | Gets or sets the custom color converter |
-| raw_data_format | [PixelDataFormat](/psd/python-net/aspose.psd/pixeldataformat) | r | Gets the raw data format. |
-| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings) | r | Gets the current raw data settings. Note when using these settings the data loads without conversion. |
+| raw_custom_color_converter | [IColorConverter](/psd/python-net/aspose.psd/icolorconverter/) | r/w | Gets or sets the custom color converter |
+| raw_data_format | [PixelDataFormat](/psd/python-net/aspose.psd/pixeldataformat/) | r | Gets the raw data format. |
+| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings/) | r | Gets the current raw data settings. Note when using these settings the data loads without conversion. |
 | raw_fallback_index | int | r/w | Gets or sets the fallback index to use when palette index is out of bounds |
-| raw_indexed_color_converter | [IIndexedColorConverter](/psd/python-net/aspose.psd/iindexedcolorconverter) | r/w | Gets or sets the indexed color converter |
+| raw_indexed_color_converter | [IIndexedColorConverter](/psd/python-net/aspose.psd/iindexedcolorconverter/) | r/w | Gets or sets the indexed color converter |
 | raw_line_size | int | r | Gets the raw line size in bytes. |
-| size | [Size](/psd/python-net/aspose.psd/size) | r | Gets the image size. |
-| transparent_color | [Color](/psd/python-net/aspose.psd/color) | r/w | Gets the image transparent color. |
+| size | [Size](/psd/python-net/aspose.psd/size/) | r | Gets the image size. |
+| transparent_color | [Color](/psd/python-net/aspose.psd/color/) | r/w | Gets the image transparent color. |
 | update_xmp_data | bool | r/w | Gets or sets a value indicating whether to update the XMP metadata. |
 | use_palette | bool | r | Gets a value indicating whether the image palette is used. |
 | use_raw_data | bool | r/w | Gets or sets a value indicating whether to use raw data loading when the raw data loading is available. |
-| vertical_resolution | double | r/w | Gets or sets the vertical resolution, in pixels per inch, of this [RasterImage](/psd/python-net/aspose.psd/rasterimage/). |
+| vertical_resolution | float | r/w | Gets or sets the vertical resolution, in pixels per inch, of this [RasterImage](/psd/python-net/aspose.psd/rasterimage/). |
 | width | int | r | Gets the image width. |
 | xmp_data | [XmpPacketWrapper](/psd/python-net/aspose.psd.xmp/xmppacketwrapper/) | r/w | Gets or sets the XMP metadata. |
 ## **Methods**
@@ -86,7 +86,7 @@ url: /python-net/aspose.psd/rasterimage/
 | [get_fitting_rectangle(rectangle, pixels, width, height)](#get_fitting_rectangle_rectangle_pixels_width_height_17) | Gets rectangle which fits the current image. |
 | [get_fitting_rectangle(rectangle, width, height)](#get_fitting_rectangle_rectangle_width_height_18) | Gets rectangle which fits the current image. |
 | [get_modify_date(use_default)](#get_modify_date_use_default_19) | Gets the date and time the resource image was last modified. |
-| [get_original_options()](#get_original_options__20) | Gets the options based on the original file settings.<br/>            This can be helpful to keep bit-depth and other parameters of the original image unchanged.<br/>            For example, if we load a black-white PNG image with 1 bit per pixel and then save it using the<br/>            [DataStreamSupporter.save(file_path)](/psd/python-net/aspose.psd/datastreamsupporter/) method, the output PNG image with 8-bit per pixel will be produced.<br/>            To avoid it and save PNG image with 1-bit per pixel, use this method to get corresponding saving options and pass them<br/>            to the [Image.save(file_path, options)](/psd/python-net/aspose.psd/image/) method as the second parameter. |
+| [get_original_options()](#get_original_options__20) | Gets the options based on the original file settings.<br/>            This can be helpful to keep bit-depth and other parameters of the original image unchanged.<br/>            For example, if we load a black-white PNG image with 1 bit per pixel and then save it using the<br/>            <DOM Element: class at 0x19fa22003a0>.DataStreamSupporter.save()(string) method, the output PNG image with 8-bit per pixel will be produced.<br/>            To avoid it and save PNG image with 1-bit per pixel, use this method to get corresponding saving options and pass them<br/>            to the <DOM Element: class at 0x19fa2334670>.Image.save()(string,Aspose.PSD.ImageOptionsBase) method as the second parameter. |
 | [get_pixel(x, y)](#get_pixel_x_y_21) | Gets an image pixel.<br/>            Performance Warning: Avoid using this method to iterate over all image pixels as it can lead to significant performance issues.<br/>            For more efficient pixel manipulation, use the `LoadArgb32Pixels` method to retrieve the entire pixel array simultaneously. |
 | [get_proportional_height(width, height, new_width)](#get_proportional_height_width_height_new_width_22) | Gets a proportional height. |
 | [get_proportional_width(width, height, new_height)](#get_proportional_width_width_height_new_height_23) | Gets a proportional width. |
@@ -99,7 +99,7 @@ url: /python-net/aspose.psd/rasterimage/
 | [load_argb_32_pixels(rectangle)](#load_argb_32_pixels_rectangle_29) | Loads 32-bit ARGB pixels. |
 | [load_argb_64_pixels(rectangle)](#load_argb_64_pixels_rectangle_30) | Loads 64-bit ARGB pixels. |
 | [load_cmyk_32_pixels(rectangle)](#load_cmyk_32_pixels_rectangle_31) | Loads pixels in CMYK format. |
-| [load_cmyk_pixels(rectangle)](#load_cmyk_pixels_rectangle_32) | Loads pixels in CMYK format.<br/>            This method is deprecated. Please use more effective the [RasterImage.load_cmyk_32_pixels(rectangle)](/psd/python-net/aspose.psd/rasterimage/) method. |
+| [load_cmyk_pixels(rectangle)](#load_cmyk_pixels_rectangle_32) | Loads pixels in CMYK format.<br/>            This method is deprecated. Please use more effective the Aspose.PSD.RasterImage.LoadCmyk32Pixels(Aspose.PSD.Rectangle) method. |
 | [load_partial_argb_32_pixels(rectangle, partial_pixel_loader)](#load_partial_argb_32_pixels_rectangle_partial_pixel_loader_33) | Loads 32-bit ARGB pixels partially by packs. |
 | [load_partial_pixels(desired_rectangle, pixel_loader)](#load_partial_pixels_desired_rectangle_pixel_loader_34) | Loads pixels partially by packs. |
 | [load_pixels(rectangle)](#load_pixels_rectangle_35) | Loads pixels. |
@@ -183,7 +183,7 @@ Determines whether image can be loaded from the specified file path and optional
 | Parameter | Type | Description |
 | :- | :- | :- |
 | file_path | string | The file path. |
-| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions) | The load options. |
+| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions/) | The load options. |
 
 **Returns**
 
@@ -228,7 +228,7 @@ Determines whether image can be loaded from the specified stream and optionally 
 | Parameter | Type | Description |
 | :- | :- | :- |
 | stream | _io.BufferedRandom | The stream to load from. |
-| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions) | The load options. |
+| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions/) | The load options. |
 
 **Returns**
 
@@ -250,7 +250,7 @@ Determines whether image can be saved to the specified file format represented b
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The save options to use. |
+| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The save options to use. |
 
 **Returns**
 
@@ -272,7 +272,7 @@ Creates a new image using the specified create options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image_options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The image options. |
+| image_options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The image options. |
 | width | int | The width. |
 | height | int | The height. |
 
@@ -280,7 +280,7 @@ Creates a new image using the specified create options.
 
 | Type | Description |
 | :- | :- |
-| [Image](/psd/python-net/aspose.psd/image) | The newly created image. |
+| [Image](/psd/python-net/aspose.psd/image/) | The newly created image. |
 
 
 ### Method: dither(dithering_method, bits_count) {#dither_dithering_method_bits_count_7}
@@ -296,7 +296,7 @@ Performs dithering on the current image.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| dithering_method | [DitheringMethod](/psd/python-net/aspose.psd/ditheringmethod) | The dithering method. |
+| dithering_method | [DitheringMethod](/psd/python-net/aspose.psd/ditheringmethod/) | The dithering method. |
 | bits_count | int | The final bits count for dithering. |
 
 ### Method: dither(dithering_method, bits_count, custom_palette) {#dither_dithering_method_bits_count_custom_palette_8}
@@ -312,9 +312,9 @@ Performs dithering on the current image.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| dithering_method | [DitheringMethod](/psd/python-net/aspose.psd/ditheringmethod) | The dithering method. |
+| dithering_method | [DitheringMethod](/psd/python-net/aspose.psd/ditheringmethod/) | The dithering method. |
 | bits_count | int | The final bits count for dithering. |
-| custom_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The custom palette for dithering. |
+| custom_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The custom palette for dithering. |
 
 ### Method: get_argb_32_pixel(x, y) {#get_argb_32_pixel_x_y_9}
 
@@ -352,13 +352,13 @@ Gets the default 32-bit ARGB pixels array.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to get pixels for. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to get pixels for. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| int | The default pixels array. |
+| int[] | The default pixels array. |
 
 
 ### Method: get_default_options(args) {#get_default_options_args_11}
@@ -374,13 +374,13 @@ Gets the default options.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| args | object | The arguments. |
+| args | System.Object | The arguments. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | Default options |
+| [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | Default options |
 
 
 ### Method: get_default_pixels(rectangle, partial_pixel_loader) {#get_default_pixels_rectangle_partial_pixel_loader_12}
@@ -396,8 +396,8 @@ Gets the default pixels array using partial pixel loader.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to get pixels for. |
-| partial_pixel_loader | [IPartialArgb32PixelLoader](/psd/python-net/aspose.psd/ipartialargb32pixelloader) | The partial pixel loader. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to get pixels for. |
+| partial_pixel_loader | [IPartialArgb32PixelLoader](/psd/python-net/aspose.psd/ipartialargb32pixelloader/) | The partial pixel loader. |
 
 ### Method: get_default_raw_data(rectangle, partial_raw_data_loader, raw_data_settings) {#get_default_raw_data_rectangle_partial_raw_data_loader_raw_data_settings_13}
 
@@ -412,9 +412,9 @@ Gets the default raw data array using partial pixel loader.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to get pixels for. |
-| partial_raw_data_loader | [IPartialRawDataLoader](/psd/python-net/aspose.psd/ipartialrawdataloader) | The partial raw data loader. |
-| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings) | The raw data settings. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to get pixels for. |
+| partial_raw_data_loader | [IPartialRawDataLoader](/psd/python-net/aspose.psd/ipartialrawdataloader/) | The partial raw data loader. |
+| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings/) | The raw data settings. |
 
 ### Method: get_default_raw_data(rectangle, raw_data_settings) {#get_default_raw_data_rectangle_raw_data_settings_14}
 
@@ -429,14 +429,14 @@ Gets the default raw data array.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to get raw data for. |
-| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings) | The raw data settings. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to get raw data for. |
+| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings/) | The raw data settings. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| byte | The default raw data array. |
+| System.Byte | The default raw data array. |
 
 
 ### Method: get_file_format(file_path)  [static] {#get_file_format_file_path_15}
@@ -458,7 +458,7 @@ Gets the file format.
 
 | Type | Description |
 | :- | :- |
-| [FileFormat](/psd/python-net/aspose.psd/fileformat) | The determined file format. |
+| [FileFormat](/psd/python-net/aspose.psd/fileformat/) | The determined file format. |
 
 
 ### Method: get_file_format(stream)  [static] {#get_file_format_stream_16}
@@ -480,7 +480,7 @@ Gets the file format.
 
 | Type | Description |
 | :- | :- |
-| [FileFormat](/psd/python-net/aspose.psd/fileformat) | The determined file format. |
+| [FileFormat](/psd/python-net/aspose.psd/fileformat/) | The determined file format. |
 
 
 ### Method: get_fitting_rectangle(rectangle, pixels, width, height)  [static] {#get_fitting_rectangle_rectangle_pixels_width_height_17}
@@ -496,8 +496,8 @@ Gets rectangle which fits the current image.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to get fitting rectangle for. |
-| pixels | int | The 32-bit ARGB pixels. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to get fitting rectangle for. |
+| pixels | int[] | The 32-bit ARGB pixels. |
 | width | int | The object width. |
 | height | int | The object height. |
 
@@ -505,7 +505,7 @@ Gets rectangle which fits the current image.
 
 | Type | Description |
 | :- | :- |
-| [Rectangle](/psd/python-net/aspose.psd/rectangle) | The fitting rectangle or exception if no fitting rectangle can be found. |
+| [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The fitting rectangle or exception if no fitting rectangle can be found. |
 
 
 ### Method: get_fitting_rectangle(rectangle, width, height)  [static] {#get_fitting_rectangle_rectangle_width_height_18}
@@ -521,7 +521,7 @@ Gets rectangle which fits the current image.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to get fitting rectangle for. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to get fitting rectangle for. |
 | width | int | The object width. |
 | height | int | The object height. |
 
@@ -529,7 +529,7 @@ Gets rectangle which fits the current image.
 
 | Type | Description |
 | :- | :- |
-| [Rectangle](/psd/python-net/aspose.psd/rectangle) | The fitting rectangle or exception if no fitting rectangle can be found. |
+| [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The fitting rectangle or exception if no fitting rectangle can be found. |
 
 
 ### Method: get_modify_date(use_default) {#get_modify_date_use_default_19}
@@ -551,7 +551,7 @@ Gets the date and time the resource image was last modified.
 
 | Type | Description |
 | :- | :- |
-| datetime | The date and time the resource image was last modified. |
+| System.DateTime | The date and time the resource image was last modified. |
 
 
 ### Method: get_original_options() {#get_original_options__20}
@@ -561,13 +561,13 @@ Gets the date and time the resource image was last modified.
  get_original_options() 
 ```
 
-Gets the options based on the original file settings.<br/>            This can be helpful to keep bit-depth and other parameters of the original image unchanged.<br/>            For example, if we load a black-white PNG image with 1 bit per pixel and then save it using the<br/>            [DataStreamSupporter.save(file_path)](/psd/python-net/aspose.psd/datastreamsupporter/) method, the output PNG image with 8-bit per pixel will be produced.<br/>            To avoid it and save PNG image with 1-bit per pixel, use this method to get corresponding saving options and pass them<br/>            to the [Image.save(file_path, options)](/psd/python-net/aspose.psd/image/) method as the second parameter.
+Gets the options based on the original file settings.<br/>            This can be helpful to keep bit-depth and other parameters of the original image unchanged.<br/>            For example, if we load a black-white PNG image with 1 bit per pixel and then save it using the<br/>            <DOM Element: class at 0x19fa22003a0>.DataStreamSupporter.save()(string) method, the output PNG image with 8-bit per pixel will be produced.<br/>            To avoid it and save PNG image with 1-bit per pixel, use this method to get corresponding saving options and pass them<br/>            to the <DOM Element: class at 0x19fa2334670>.Image.save()(string,Aspose.PSD.ImageOptionsBase) method as the second parameter.
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The options based on the original file settings. |
+| [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The options based on the original file settings. |
 
 
 ### Method: get_pixel(x, y) {#get_pixel_x_y_21}
@@ -590,7 +590,7 @@ Gets an image pixel.<br/>            Performance Warning: Avoid using this metho
 
 | Type | Description |
 | :- | :- |
-| [Color](/psd/python-net/aspose.psd/color) | The pixel color for the specified location. |
+| [Color](/psd/python-net/aspose.psd/color/) | The pixel color for the specified location. |
 
 
 ### Method: get_proportional_height(width, height, new_width)  [static] {#get_proportional_height_width_height_new_width_22}
@@ -676,7 +676,7 @@ Loads a new image from the specified file.
 
 | Type | Description |
 | :- | :- |
-| [Image](/psd/python-net/aspose.psd/image) | The loaded image. |
+| [Image](/psd/python-net/aspose.psd/image/) | The loaded image. |
 
 
 ### Method: load(file_path, load_options)  [static] {#load_file_path_load_options_26}
@@ -693,13 +693,13 @@ Loads a new image from the specified file.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | file_path | string | The file path to load image from. |
-| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions) | The load options. |
+| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions/) | The load options. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Image](/psd/python-net/aspose.psd/image) | The loaded image. |
+| [Image](/psd/python-net/aspose.psd/image/) | The loaded image. |
 
 
 ### Method: load(stream)  [static] {#load_stream_27}
@@ -721,7 +721,7 @@ Loads a new image from the specified stream.
 
 | Type | Description |
 | :- | :- |
-| [Image](/psd/python-net/aspose.psd/image) | The loaded image. |
+| [Image](/psd/python-net/aspose.psd/image/) | The loaded image. |
 
 
 ### Method: load(stream, load_options)  [static] {#load_stream_load_options_28}
@@ -738,13 +738,13 @@ Loads a new image from the specified stream.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | stream | _io.BufferedRandom | The stream to load image from. |
-| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions) | The load options. |
+| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions/) | The load options. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Image](/psd/python-net/aspose.psd/image) | The loaded image. |
+| [Image](/psd/python-net/aspose.psd/image/) | The loaded image. |
 
 
 ### Method: load_argb_32_pixels(rectangle) {#load_argb_32_pixels_rectangle_29}
@@ -760,13 +760,13 @@ Loads 32-bit ARGB pixels.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to load pixels from. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to load pixels from. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| int | The loaded 32-bit ARGB pixels array. |
+| int[] | The loaded 32-bit ARGB pixels array. |
 
 
 ### Method: load_argb_64_pixels(rectangle) {#load_argb_64_pixels_rectangle_30}
@@ -782,13 +782,13 @@ Loads 64-bit ARGB pixels.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to load pixels from. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to load pixels from. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| long | The loaded 64-bit ARGB pixels array. |
+| int[] | The loaded 64-bit ARGB pixels array. |
 
 
 ### Method: load_cmyk_32_pixels(rectangle) {#load_cmyk_32_pixels_rectangle_31}
@@ -804,13 +804,13 @@ Loads pixels in CMYK format.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to load pixels from. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to load pixels from. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| int | The loaded CMYK pixels presentes as 32-bit inateger values. |
+| int[] | The loaded CMYK pixels presentes as 32-bit inateger values. |
 
 
 ### Method: load_cmyk_pixels(rectangle) {#load_cmyk_pixels_rectangle_32}
@@ -820,19 +820,19 @@ Loads pixels in CMYK format.
  load_cmyk_pixels(rectangle) 
 ```
 
-Loads pixels in CMYK format.<br/>            This method is deprecated. Please use more effective the [RasterImage.load_cmyk_32_pixels(rectangle)](/psd/python-net/aspose.psd/rasterimage/) method.
+Loads pixels in CMYK format.<br/>            This method is deprecated. Please use more effective the Aspose.PSD.RasterImage.LoadCmyk32Pixels(Aspose.PSD.Rectangle) method.
 
 **Parameters:**
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to load pixels from. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to load pixels from. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [CmykColor[]](/psd/python-net/aspose.psd/cmykcolor) | The loaded CMYK pixels array. |
+| [CmykColor[]](/psd/python-net/aspose.psd/cmykcolor/) | The loaded CMYK pixels array. |
 
 
 ### Method: load_partial_argb_32_pixels(rectangle, partial_pixel_loader) {#load_partial_argb_32_pixels_rectangle_partial_pixel_loader_33}
@@ -848,8 +848,8 @@ Loads 32-bit ARGB pixels partially by packs.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The desired rectangle. |
-| partial_pixel_loader | [IPartialArgb32PixelLoader](/psd/python-net/aspose.psd/ipartialargb32pixelloader) | The 32-bit ARGB pixel loader. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The desired rectangle. |
+| partial_pixel_loader | [IPartialArgb32PixelLoader](/psd/python-net/aspose.psd/ipartialargb32pixelloader/) | The 32-bit ARGB pixel loader. |
 
 ### Method: load_partial_pixels(desired_rectangle, pixel_loader) {#load_partial_pixels_desired_rectangle_pixel_loader_34}
 
@@ -864,8 +864,8 @@ Loads pixels partially by packs.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| desired_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The desired rectangle. |
-| pixel_loader | [IPartialPixelLoader](/psd/python-net/aspose.psd/ipartialpixelloader) | The pixel loader. |
+| desired_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The desired rectangle. |
+| pixel_loader | [IPartialPixelLoader](/psd/python-net/aspose.psd/ipartialpixelloader/) | The pixel loader. |
 
 ### Method: load_pixels(rectangle) {#load_pixels_rectangle_35}
 
@@ -880,13 +880,13 @@ Loads pixels.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to load pixels from. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to load pixels from. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/psd/python-net/aspose.psd/color) | The loaded pixels array. |
+| [Color[]](/psd/python-net/aspose.psd/color/) | The loaded pixels array. |
 
 
 ### Method: load_raw_data(rectangle, dest_image_bounds, raw_data_settings, raw_data_loader) {#load_raw_data_rectangle_dest_image_bounds_raw_data_settings_raw_data_loader_36}
@@ -902,10 +902,10 @@ Loads raw data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to load raw data from. |
-| dest_image_bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The dest image bounds. |
-| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings) | The raw data settings to use for loaded data. Note if data is not in the format specified then data conversion will be performed. |
-| raw_data_loader | [IPartialRawDataLoader](/psd/python-net/aspose.psd/ipartialrawdataloader) | The raw data loader. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to load raw data from. |
+| dest_image_bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The dest image bounds. |
+| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings/) | The raw data settings to use for loaded data. Note if data is not in the format specified then data conversion will be performed. |
+| raw_data_loader | [IPartialRawDataLoader](/psd/python-net/aspose.psd/ipartialrawdataloader/) | The raw data loader. |
 
 ### Method: load_raw_data(rectangle, raw_data_settings, raw_data_loader) {#load_raw_data_rectangle_raw_data_settings_raw_data_loader_37}
 
@@ -920,9 +920,9 @@ Loads raw data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to load raw data from. |
-| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings) | The raw data settings to use for loaded data. Note if data is not in the format specified then data conversion will be performed. |
-| raw_data_loader | [IPartialRawDataLoader](/psd/python-net/aspose.psd/ipartialrawdataloader) | The raw data loader. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to load raw data from. |
+| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings/) | The raw data settings to use for loaded data. Note if data is not in the format specified then data conversion will be performed. |
+| raw_data_loader | [IPartialRawDataLoader](/psd/python-net/aspose.psd/ipartialrawdataloader/) | The raw data loader. |
 
 ### Method: read_argb_32_scan_line(scan_line_index) {#read_argb_32_scan_line_scan_line_index_38}
 
@@ -943,7 +943,7 @@ Reads the whole scan line by the specified scan line index.
 
 | Type | Description |
 | :- | :- |
-| int | The scan line 32-bit ARGB color values array. |
+| int[] | The scan line 32-bit ARGB color values array. |
 
 
 ### Method: read_scan_line(scan_line_index) {#read_scan_line_scan_line_index_39}
@@ -965,7 +965,7 @@ Reads the whole scan line by the specified scan line index.
 
 | Type | Description |
 | :- | :- |
-| [Color[]](/psd/python-net/aspose.psd/color) | The scan line pixel color values array. |
+| [Color[]](/psd/python-net/aspose.psd/color/) | The scan line pixel color values array. |
 
 
 ### Method: resize(new_width, new_height) {#resize_new_width_new_height_40}
@@ -999,7 +999,7 @@ Resizes the image.
 | :- | :- | :- |
 | new_width | int | The new width. |
 | new_height | int | The new height. |
-| resize_type | [ResizeType](/psd/python-net/aspose.psd/resizetype) | The resize type. |
+| resize_type | [ResizeType](/psd/python-net/aspose.psd/resizetype/) | The resize type. |
 
 ### Method: resize(new_width, new_height, settings) {#resize_new_width_new_height_settings_42}
 
@@ -1016,7 +1016,7 @@ Resizes the image.
 | :- | :- | :- |
 | new_width | int | The new width. |
 | new_height | int | The new height. |
-| settings | [ImageResizeSettings](/psd/python-net/aspose.psd/imageresizesettings) | The resize settings. |
+| settings | [ImageResizeSettings](/psd/python-net/aspose.psd/imageresizesettings/) | The resize settings. |
 
 ### Method: resize_height_proportionally(new_height) {#resize_height_proportionally_new_height_43}
 
@@ -1047,7 +1047,7 @@ Resizes the height proportionally.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | new_height | int | The new height. |
-| resize_type | [ResizeType](/psd/python-net/aspose.psd/resizetype) | Type of the resize. |
+| resize_type | [ResizeType](/psd/python-net/aspose.psd/resizetype/) | Type of the resize. |
 
 ### Method: resize_height_proportionally(new_height, settings) {#resize_height_proportionally_new_height_settings_45}
 
@@ -1063,7 +1063,7 @@ Resizes the height proportionally.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | new_height | int | The new height. |
-| settings | [ImageResizeSettings](/psd/python-net/aspose.psd/imageresizesettings) | The image resize settings. |
+| settings | [ImageResizeSettings](/psd/python-net/aspose.psd/imageresizesettings/) | The image resize settings. |
 
 ### Method: resize_width_proportionally(new_width) {#resize_width_proportionally_new_width_46}
 
@@ -1094,7 +1094,7 @@ Resizes the width proportionally.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | new_width | int | The new width. |
-| resize_type | [ResizeType](/psd/python-net/aspose.psd/resizetype) | Type of the resize. |
+| resize_type | [ResizeType](/psd/python-net/aspose.psd/resizetype/) | Type of the resize. |
 
 ### Method: resize_width_proportionally(new_width, settings) {#resize_width_proportionally_new_width_settings_48}
 
@@ -1110,7 +1110,7 @@ Resizes the width proportionally.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | new_width | int | The new width. |
-| settings | [ImageResizeSettings](/psd/python-net/aspose.psd/imageresizesettings) | The image resize settings. |
+| settings | [ImageResizeSettings](/psd/python-net/aspose.psd/imageresizesettings/) | The image resize settings. |
 
 ### Method: rotate_flip(rotate_flip_type) {#rotate_flip_rotate_flip_type_49}
 
@@ -1125,7 +1125,7 @@ Rotates, flips, or rotates and flips the image.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rotate_flip_type | [RotateFlipType](/psd/python-net/aspose.psd/rotatefliptype) | Type of the rotate flip. |
+| rotate_flip_type | [RotateFlipType](/psd/python-net/aspose.psd/rotatefliptype/) | Type of the rotate flip. |
 
 ### Method: save(file_path) {#save_file_path_50}
 
@@ -1156,7 +1156,7 @@ Saves the object's data to the specified file location in the specified file for
 | Parameter | Type | Description |
 | :- | :- | :- |
 | file_path | string | The file path. |
-| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The options. |
+| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The options. |
 
 ### Method: save(file_path, options, bounds_rectangle) {#save_file_path_options_bounds_rectangle_52}
 
@@ -1172,8 +1172,8 @@ Saves the object's data to the specified file location in the specified file for
 | Parameter | Type | Description |
 | :- | :- | :- |
 | file_path | string | The file path. |
-| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The options. |
-| bounds_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The destination image bounds rectangle. Set the empty rectangle for use sourse bounds. |
+| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The options. |
+| bounds_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The destination image bounds rectangle. Set the empty rectangle for use sourse bounds. |
 
 ### Method: save(file_path, over_write) {#save_file_path_over_write_53}
 
@@ -1220,7 +1220,7 @@ Saves the image's data to the specified stream in the specified file format acco
 | Parameter | Type | Description |
 | :- | :- | :- |
 | stream | _io.BufferedRandom | The stream to save the image's data to. |
-| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The save options. |
+| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The save options. |
 
 ### Method: save(stream, options_base, bounds_rectangle) {#save_stream_options_base_bounds_rectangle_56}
 
@@ -1236,8 +1236,8 @@ Saves the image's data to the specified stream in the specified file format acco
 | Parameter | Type | Description |
 | :- | :- | :- |
 | stream | _io.BufferedRandom | The stream to save the image's data to. |
-| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The save options. |
-| bounds_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The destination image bounds rectangle. Set the empty rectangle for use source bounds. |
+| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The save options. |
+| bounds_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The destination image bounds rectangle. Set the empty rectangle for use source bounds. |
 
 ### Method: save_argb_32_pixels(rectangle, pixels) {#save_argb_32_pixels_rectangle_pixels_57}
 
@@ -1252,8 +1252,8 @@ Saves the 32-bit ARGB pixels.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to save pixels to. |
-| pixels | int | The 32-bit ARGB pixels array. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to save pixels to. |
+| pixels | int[] | The 32-bit ARGB pixels array. |
 
 ### Method: save_pixels(rectangle, pixels) {#save_pixels_rectangle_pixels_58}
 
@@ -1268,8 +1268,8 @@ Saves the pixels.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to save pixels to. |
-| pixels | [Color[]](/psd/python-net/aspose.psd/color) | The pixels array. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to save pixels to. |
+| pixels | [Color[]](/psd/python-net/aspose.psd/color/) | The pixels array. |
 
 ### Method: save_raw_data(data, data_offset, rectangle, raw_data_settings) {#save_raw_data_data_data_offset_rectangle_raw_data_settings_59}
 
@@ -1284,10 +1284,10 @@ Saves the raw data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | byte | The raw data. |
+| data | System.Byte | The raw data. |
 | data_offset | int | The starting raw data offset. |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The raw data rectangle. |
-| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings) | The raw data settings the data is in. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The raw data rectangle. |
+| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings/) | The raw data settings the data is in. |
 
 ### Method: set_argb_32_pixel(x, y, argb_32_color) {#set_argb_32_pixel_x_y_argb_32_color_60}
 
@@ -1319,7 +1319,7 @@ Sets the image palette.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The palette to set. |
+| palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The palette to set. |
 | update_colors | bool | if set to <c>true</c> colors will be updated according to the new palette; otherwise color indexes remain unchanged. Note that unchanged indexes may crash the image on loading if some indexes have no corresponding palette entries. |
 
 ### Method: set_pixel(x, y, color) {#set_pixel_x_y_color_62}
@@ -1337,7 +1337,7 @@ Sets an image pixel for the specified position.
 | :- | :- | :- |
 | x | int | The pixel x location. |
 | y | int | The pixel y location. |
-| color | [Color](/psd/python-net/aspose.psd/color) | The pixel color for the specified position. |
+| color | [Color](/psd/python-net/aspose.psd/color/) | The pixel color for the specified position. |
 
 ### Method: to_bitmap() {#to_bitmap__63}
 
@@ -1369,7 +1369,7 @@ Writes the whole scan line to the specified scan line index.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | scan_line_index | int | Zero based index of the scan line. |
-| argb_32_pixels | int | The 32-bit ARGB colors array to write. |
+| argb_32_pixels | int[] | The 32-bit ARGB colors array to write. |
 
 ### Method: write_scan_line(scan_line_index, pixels) {#write_scan_line_scan_line_index_pixels_65}
 
@@ -1385,5 +1385,5 @@ Writes the whole scan line to the specified scan line index.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | scan_line_index | int | Zero based index of the scan line. |
-| pixels | [Color[]](/psd/python-net/aspose.psd/color) | The pixel colors array to write. |
+| pixels | [Color[]](/psd/python-net/aspose.psd/color/) | The pixel colors array to write. |
 

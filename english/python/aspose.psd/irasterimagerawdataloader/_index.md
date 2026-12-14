@@ -1,7 +1,7 @@
 ---
 title: IRasterImageRawDataLoader Class
 type: docs
-weight: 2010
+weight: 2080
 url: /python-net/aspose.psd/irasterimagerawdataloader/
 ---
 
@@ -11,13 +11,13 @@ url: /python-net/aspose.psd/irasterimagerawdataloader/
 
 **Full Name:** aspose.psd.IRasterImageRawDataLoader
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | is_raw_data_available | bool | r | Gets a value indicating whether raw data loading is supported. |
-| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings) | r | Gets the current raw data settings. Note when using these settings the data loads without conversion. |
+| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings/) | r | Gets the current raw data settings. Note when using these settings the data loads without conversion. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -37,7 +37,7 @@ Loads raw data.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The rectangle to load raw data from. |
-| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings) | The raw data settings to use for loaded data. Note if data is not in the format specified then data conversion will be performed. |
-| raw_data_loader | [IPartialRawDataLoader](/psd/python-net/aspose.psd/ipartialrawdataloader) | The raw data loader. |
+| rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The rectangle to load raw data from. |
+| raw_data_settings | [RawDataSettings](/psd/python-net/aspose.psd/rawdatasettings/) | The raw data settings to use for loaded data. Note if data is not in the format specified then data conversion will be performed. |
+| raw_data_loader | [IPartialRawDataLoader](/psd/python-net/aspose.psd/ipartialrawdataloader/) | The raw data loader. |
 

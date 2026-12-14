@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.asynctask/asynctaskexception/
 
 **Full Name:** aspose.psd.asynctask.AsyncTaskException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
