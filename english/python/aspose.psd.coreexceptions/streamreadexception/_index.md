@@ -1,7 +1,7 @@
 ---
 title: StreamReadException Class
 type: docs
-weight: 240
+weight: 250
 url: /python-net/aspose.psd.coreexceptions/streamreadexception/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.coreexceptions/streamreadexception/
 
 **Inheritance:** FrameworkException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

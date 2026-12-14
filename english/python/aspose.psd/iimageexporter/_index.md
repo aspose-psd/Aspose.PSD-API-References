@@ -1,7 +1,7 @@
 ---
 title: IImageExporter Class
 type: docs
-weight: 1780
+weight: 1850
 url: /python-net/aspose.psd/iimageexporter/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/iimageexporter/
 
 **Full Name:** aspose.psd.IImageExporter
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -33,9 +33,9 @@ Exports the specified image data into specified data format.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) | The image data to export. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | The image data to export. |
 | stream | _io.BufferedRandom | The stream to export data to. |
-| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | Options for image export |
+| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | Options for image export |
 
 ### Method: export(image, stream, options_base, bounds_rectangle) {#export_image_stream_options_base_bounds_rectangle_2}
 
@@ -50,8 +50,8 @@ Exports the specified image data into specified data format.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) | The image data to export. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | The image data to export. |
 | stream | _io.BufferedRandom | The stream to export data to. |
-| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | Options for image export |
-| bounds_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The bounds rectangle. |
+| options_base | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | Options for image export |
+| bounds_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The bounds rectangle. |
 

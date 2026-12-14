@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/colorextensions/
 
 **Full Name:** aspose.psd.extensions.ColorExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -33,7 +33,7 @@ Converts the [Color](/psd/python-net/aspose.psd/color/) to the aspose.pydrawing.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color | [Color](/psd/python-net/aspose.psd/color) | The[Color](/psd/python-net/aspose.psd/color/) to convert. |
+| color | [Color](/psd/python-net/aspose.psd/color/) | The[Color](/psd/python-net/aspose.psd/color/) to convert. |
 
 **Returns**
 
@@ -55,7 +55,7 @@ Converts the [Color](/psd/python-net/aspose.psd/color/) array to the aspose.pydr
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| colors | [Color[]](/psd/python-net/aspose.psd/color) | The[Color](/psd/python-net/aspose.psd/color/) array to convert. |
+| colors | [Color[]](/psd/python-net/aspose.psd/color/) | The[Color](/psd/python-net/aspose.psd/color/) array to convert. |
 
 **Returns**
 

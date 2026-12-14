@@ -1,7 +1,7 @@
 ---
 title: IIndexedColorConverter Class
 type: docs
-weight: 1820
+weight: 1890
 url: /python-net/aspose.psd/iindexedcolorconverter/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/iindexedcolorconverter/
 
 **Full Name:** aspose.psd.IIndexedColorConverter
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,7 +32,7 @@ Fills the indexed to indexed image conversion map.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| map | byte | The conversion map. |
-| source_format | [PixelDataFormat](/psd/python-net/aspose.psd/pixeldataformat) | The source format. |
-| dest_format | [PixelDataFormat](/psd/python-net/aspose.psd/pixeldataformat) | The destination format. |
+| map | System.Byte | The conversion map. |
+| source_format | [PixelDataFormat](/psd/python-net/aspose.psd/pixeldataformat/) | The source format. |
+| dest_format | [PixelDataFormat](/psd/python-net/aspose.psd/pixeldataformat/) | The destination format. |
 

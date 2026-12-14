@@ -1,7 +1,7 @@
 ---
 title: PenType Enumeration
 type: docs
-weight: 6060
+weight: 6210
 url: /python-net/aspose.psd/pentype/
 ---
 
@@ -11,7 +11,7 @@ Specifies the type of fill a [Pen](/psd/python-net/aspose.psd/pen/) object uses 
 
 **Full Name:** aspose.psd.PenType
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Members**
 | **Member name** | **Description** |

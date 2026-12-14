@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/initialfillrulerecord/
 
 **Inheritance:** VectorPathRecord
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -25,7 +25,7 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/initialfillrulerecord/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | is_fill_starts_with_all_pixels | bool | r/w | Gets or sets a value indicating whether is fill starts with all pixels. |
-| type | [VectorPathType](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorpathtype) | r | Gets the type. |
+| type | [VectorPathType](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorpathtype/) | r | Gets the type. |
 
 
 ### Constructor: InitialFillRuleRecord() {#InitialFillRuleRecord__1}
@@ -50,7 +50,7 @@ Initializes a new instance of the [InitialFillRuleRecord](/psd/python-net/aspose
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | byte | The record data. |
+| data | System.Byte | The record data. |
 
 ### Constructor: InitialFillRuleRecord(is_fill_starts_with_all_pixels) {#InitialFillRuleRecord_is_fill_starts_with_all_pixels_3}
 

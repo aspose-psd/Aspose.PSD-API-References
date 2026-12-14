@@ -1,7 +1,7 @@
 ---
 title: IndexOutOFRangeException Class
 type: docs
-weight: 110
+weight: 120
 url: /python-net/aspose.psd.coreexceptions/indexoutofrangeexception/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.coreexceptions/indexoutofrangeexception/
 
 **Full Name:** aspose.psd.coreexceptions.IndexOutOFRangeException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

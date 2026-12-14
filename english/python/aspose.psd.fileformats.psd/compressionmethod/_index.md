@@ -1,7 +1,7 @@
 ---
 title: CompressionMethod Enumeration
 type: docs
-weight: 2400
+weight: 2530
 url: /python-net/aspose.psd.fileformats.psd/compressionmethod/
 ---
 
@@ -11,7 +11,7 @@ Defines the compression method used for image data.
 
 **Full Name:** aspose.psd.fileformats.psd.CompressionMethod
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Members**
 | **Member name** | **Description** |

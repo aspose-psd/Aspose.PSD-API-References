@@ -1,7 +1,7 @@
 ---
 title: PointF Class
 type: docs
-weight: 3540
+weight: 3650
 url: /python-net/aspose.psd/pointf/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/pointf/
 
 **Full Name:** aspose.psd.PointF
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -21,7 +21,7 @@ url: /python-net/aspose.psd/pointf/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| empty [static] | [PointF](/psd/python-net/aspose.psd/pointf) | r | Gets a new instance of the [PointF](/psd/python-net/aspose.psd/pointf/) structure that has [PointF.x](/psd/python-net/aspose.psd/pointf/) and [PointF.y](/psd/python-net/aspose.psd/pointf/) values set to zero. |
+| empty [static] | [PointF](/psd/python-net/aspose.psd/pointf/) | r | Gets a new instance of the [PointF](/psd/python-net/aspose.psd/pointf/) structure that has [PointF.x](/psd/python-net/aspose.psd/pointf/) and [PointF.y](/psd/python-net/aspose.psd/pointf/) values set to zero. |
 | is_empty | bool | r | Gets a value indicating whether this [PointF](/psd/python-net/aspose.psd/pointf/) is empty. |
 | x | float | r/w | Gets or sets the x-coordinate of this [PointF](/psd/python-net/aspose.psd/pointf/). |
 | y | float | r/w | Gets or sets the y-coordinate of this [PointF](/psd/python-net/aspose.psd/pointf/). |
@@ -72,14 +72,14 @@ Translates a given [PointF](/psd/python-net/aspose.psd/pointf/) by the specified
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | The [PointF](/psd/python-net/aspose.psd/pointf/) to translate. |
-| size | [Size](/psd/python-net/aspose.psd/size) | The [Size](/psd/python-net/aspose.psd/size/) that specifies the numbers to add to the coordinates of <paramref name="point" />. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | The [PointF](/psd/python-net/aspose.psd/pointf/) to translate. |
+| size | [Size](/psd/python-net/aspose.psd/size/) | The [Size](/psd/python-net/aspose.psd/size/) that specifies the numbers to add to the coordinates of <paramref name="point" />. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [PointF](/psd/python-net/aspose.psd/pointf) | The translated [PointF](/psd/python-net/aspose.psd/pointf/). |
+| [PointF](/psd/python-net/aspose.psd/pointf/) | The translated [PointF](/psd/python-net/aspose.psd/pointf/). |
 
 
 ### Method: add(point, size)  [static] {#add_point_size_2}
@@ -95,14 +95,14 @@ Translates a given [PointF](/psd/python-net/aspose.psd/pointf/) by the specified
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | The [PointF](/psd/python-net/aspose.psd/pointf/) to translate. |
-| size | [SizeF](/psd/python-net/aspose.psd/sizef) | The [Size](/psd/python-net/aspose.psd/size/) that specifies the numbers to add to the coordinates of <paramref name="point" />. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | The [PointF](/psd/python-net/aspose.psd/pointf/) to translate. |
+| size | [SizeF](/psd/python-net/aspose.psd/sizef/) | The [Size](/psd/python-net/aspose.psd/size/) that specifies the numbers to add to the coordinates of <paramref name="point" />. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [PointF](/psd/python-net/aspose.psd/pointf) | The translated [PointF](/psd/python-net/aspose.psd/pointf/). |
+| [PointF](/psd/python-net/aspose.psd/pointf/) | The translated [PointF](/psd/python-net/aspose.psd/pointf/). |
 
 
 ### Method: subtract(point, size)  [static] {#subtract_point_size_3}
@@ -118,14 +118,14 @@ Translates a [PointF](/psd/python-net/aspose.psd/pointf/) by the negative of a s
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | The [PointF](/psd/python-net/aspose.psd/pointf/) to translate. |
-| size | [Size](/psd/python-net/aspose.psd/size) | The [Size](/psd/python-net/aspose.psd/size/) that specifies the numbers to subtract from the coordinates of <paramref name="point" />. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | The [PointF](/psd/python-net/aspose.psd/pointf/) to translate. |
+| size | [Size](/psd/python-net/aspose.psd/size/) | The [Size](/psd/python-net/aspose.psd/size/) that specifies the numbers to subtract from the coordinates of <paramref name="point" />. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [PointF](/psd/python-net/aspose.psd/pointf) | The translated [PointF](/psd/python-net/aspose.psd/pointf/). |
+| [PointF](/psd/python-net/aspose.psd/pointf/) | The translated [PointF](/psd/python-net/aspose.psd/pointf/). |
 
 
 ### Method: subtract(point, size)  [static] {#subtract_point_size_4}
@@ -141,13 +141,13 @@ Translates a [PointF](/psd/python-net/aspose.psd/pointf/) by the negative of a s
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | The [PointF](/psd/python-net/aspose.psd/pointf/) to translate. |
-| size | [SizeF](/psd/python-net/aspose.psd/sizef) | The [Size](/psd/python-net/aspose.psd/size/) that specifies the numbers to subtract from the coordinates of <paramref name="point" />. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | The [PointF](/psd/python-net/aspose.psd/pointf/) to translate. |
+| size | [SizeF](/psd/python-net/aspose.psd/sizef/) | The [Size](/psd/python-net/aspose.psd/size/) that specifies the numbers to subtract from the coordinates of <paramref name="point" />. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [PointF](/psd/python-net/aspose.psd/pointf) | The translated [PointF](/psd/python-net/aspose.psd/pointf/). |
+| [PointF](/psd/python-net/aspose.psd/pointf/) | The translated [PointF](/psd/python-net/aspose.psd/pointf/). |
 
 

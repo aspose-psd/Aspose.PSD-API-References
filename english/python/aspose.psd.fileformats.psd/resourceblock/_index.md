@@ -1,7 +1,7 @@
 ---
 title: ResourceBlock Class
 type: docs
-weight: 1820
+weight: 1940
 url: /python-net/aspose.psd.fileformats.psd/resourceblock/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.psd/resourceblock/
 
 **Full Name:** aspose.psd.fileformats.psd.ResourceBlock
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
@@ -19,7 +19,7 @@ url: /python-net/aspose.psd.fileformats.psd/resourceblock/
 | RESOUCE_BLOCK_ME_SA_SIGNATURE [static] | int | r | The resource signature of ImageReady. |
 | RESOUCE_BLOCK_SIGNATURE [static] | int | r | The regular Photoshop resource signature. |
 | data_size | int | r | Gets the resource data size in bytes. |
-| id | short | r/w | Gets or sets the unique identifier for the resource. |
+| id | int | r/w | Gets or sets the unique identifier for the resource. |
 | minimal_version | int | r | Gets the minimal required PSD version. |
 | name | string | r/w | Gets or sets the resource name. Pascal string, padded to make the size even (a null name consists of two bytes of 0). |
 | signature | int | r | Gets the resource signature. Should be always '8BIM'. |
@@ -44,5 +44,5 @@ Saves the resource block to the specified stream.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| stream | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer) | The stream to save the resource block to. |
+| stream | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer/) | The stream to save the resource block to. |
 

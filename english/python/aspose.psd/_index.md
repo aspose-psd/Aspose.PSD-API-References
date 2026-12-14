@@ -15,6 +15,7 @@ The module is the core for nested modules and the most basic objects used for As
 | [Brush](/psd/python-net/aspose.psd/brush/) | The base brush class. |
 | [BuildVersionInfo](/psd/python-net/aspose.psd/buildversioninfo/) | Contains the current build version information. |
 | [Cache](/psd/python-net/aspose.psd/cache/) | Contains cache settings. |
+| [CancelToken](/psd/python-net/aspose.psd/canceltoken/) | A lightweight cancellation token implementation used throughout the library.<br/>            Used for support of .NET Framework 2.0, Python and Java<br/>            It provides a subset of the functionality of . |
 | [CmykColor](/psd/python-net/aspose.psd/cmykcolor/) | The CMYK color of pixel. |
 | [CmykColorHelper](/psd/python-net/aspose.psd/cmykcolorhelper/) | Helper methods to work with CMYK color presented as a signed 32-bit integer value.<br/>            Provides the similar API as the [CmykColor](/psd/python-net/aspose.psd/cmykcolor/) struct.<br/>            It's more lightweight because CMYK color is presented just as Int32 rather than structure with internal fields.<br/>            Please prefer to use static methods of this class when possible instead of the deprecated<br/>            [CmykColor](/psd/python-net/aspose.psd/cmykcolor/) struct. |
 | [Color](/psd/python-net/aspose.psd/color/) | The color of the pixel. |
@@ -33,8 +34,6 @@ The module is the core for nested modules and the most basic objects used for As
 | [FontSettings](/psd/python-net/aspose.psd/fontsettings/) | General PSD vector formats renderer font settings. |
 | [Graphics](/psd/python-net/aspose.psd/graphics/) | Represents the graphics according to the graphics engine used in the current assembly. |
 | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | Represents a series of connected lines and curves. This class cannot be inherited. |
-| [IAdvancedBufferProcessor](/psd/python-net/aspose.psd/iadvancedbufferprocessor/) |  |
-| [IBufferProcessor](/psd/python-net/aspose.psd/ibufferprocessor/) |  |
 | [IColorConverter](/psd/python-net/aspose.psd/icolorconverter/) | The color converter. |
 | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The color palette interface. |
 | [IImageCreator](/psd/python-net/aspose.psd/iimagecreator/) | The image creator. |

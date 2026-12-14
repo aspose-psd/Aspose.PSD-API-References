@@ -1,7 +1,7 @@
 ---
 title: ImageLoadException Class
 type: docs
-weight: 90
+weight: 100
 url: /python-net/aspose.psd.coreexceptions/imageloadexception/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.coreexceptions/imageloadexception/
 
 **Inheritance:** ImageException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

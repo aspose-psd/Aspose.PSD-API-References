@@ -1,7 +1,7 @@
 ---
 title: ColorPaletteHelper Class
 type: docs
-weight: 800
+weight: 860
 url: /python-net/aspose.psd/colorpalettehelper/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/colorpalettehelper/
 
 **Full Name:** aspose.psd.ColorPaletteHelper
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -42,7 +42,7 @@ Creates the 4 bit color palette.
 
 | Type | Description |
 | :- | :- |
-| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The 4 bit color palette. |
+| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The 4 bit color palette. |
 
 
 ### Method: create_4_bit_grayscale(min_is_white)  [static] {#create_4_bit_grayscale_min_is_white_2}
@@ -64,7 +64,7 @@ Creates the 4 bit grayscale palette.
 
 | Type | Description |
 | :- | :- |
-| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The 4 bit grayscale palette. |
+| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The 4 bit grayscale palette. |
 
 
 ### Method: create_8_bit()  [static] {#create_8_bit__3}
@@ -80,7 +80,7 @@ Creates the 8 bit color palette.
 
 | Type | Description |
 | :- | :- |
-| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The 8 bit color palette. |
+| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The 8 bit color palette. |
 
 
 ### Method: create_8_bit_grayscale(min_is_white)  [static] {#create_8_bit_grayscale_min_is_white_4}
@@ -102,7 +102,7 @@ Creates the 8 bit grayscale palette.
 
 | Type | Description |
 | :- | :- |
-| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The 8 bit grayscale palette. |
+| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The 8 bit grayscale palette. |
 
 
 ### Method: create_monochrome()  [static] {#create_monochrome__5}
@@ -118,7 +118,7 @@ Creates a monochrome color palette containing 2 colors only.
 
 | Type | Description |
 | :- | :- |
-| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | Color palette for monochrome images. |
+| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | Color palette for monochrome images. |
 
 
 ### Method: get_close_image_palette(image, dest_bounds, entries_count)  [static] {#get_close_image_palette_image_dest_bounds_entries_count_6}
@@ -134,15 +134,15 @@ Gets color palette from raster image (palletizes image) in case the image does n
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [RasterImage](/psd/python-net/aspose.psd/rasterimage) | The raster image. |
-| dest_bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The destination image bounds. |
+| image | [RasterImage](/psd/python-net/aspose.psd/rasterimage/) | The raster image. |
+| dest_bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The destination image bounds. |
 | entries_count | int | The desired entries count. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The color palette which starts with the most frequent colors from the <paramref name="image" /> and contains <paramref name="entriesCount" /> entries. |
+| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The color palette which starts with the most frequent colors from the <paramref name="image" /> and contains <paramref name="entriesCount" /> entries. |
 
 
 ### Method: get_close_image_palette(image, dest_bounds, entries_count, use_image_palette)  [static] {#get_close_image_palette_image_dest_bounds_entries_count_use_image_palette_7}
@@ -158,8 +158,8 @@ Gets color palette from raster image (palletizes image) in case the image does n
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [RasterImage](/psd/python-net/aspose.psd/rasterimage) | The raster image. |
-| dest_bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The destination image bounds. |
+| image | [RasterImage](/psd/python-net/aspose.psd/rasterimage/) | The raster image. |
+| dest_bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The destination image bounds. |
 | entries_count | int | The desired entries count. |
 | use_image_palette | bool | If set, it will use its own image palette if available |
 
@@ -167,7 +167,7 @@ Gets color palette from raster image (palletizes image) in case the image does n
 
 | Type | Description |
 | :- | :- |
-| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The color palette which starts with the most frequent colors from the <paramref name="image" /> and contains <paramref name="entriesCount" /> entries. |
+| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The color palette which starts with the most frequent colors from the <paramref name="image" /> and contains <paramref name="entriesCount" /> entries. |
 
 
 ### Method: get_close_image_palette(image, entries_count)  [static] {#get_close_image_palette_image_entries_count_8}
@@ -183,14 +183,14 @@ Gets color palette from raster image (palletizes image) in case the image does n
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [RasterImage](/psd/python-net/aspose.psd/rasterimage) | The raster image. |
+| image | [RasterImage](/psd/python-net/aspose.psd/rasterimage/) | The raster image. |
 | entries_count | int | The desired entries count. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The color palette which starts with the most frequent colors from the <paramref name="image" /> and contains <paramref name="entriesCount" /> entries. |
+| [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The color palette which starts with the most frequent colors from the <paramref name="image" /> and contains <paramref name="entriesCount" /> entries. |
 
 
 ### Method: get_downscale_palette(image)  [static] {#get_downscale_palette_image_9}
@@ -206,13 +206,13 @@ Get 256 color palette, composed from upper bits of initial image color values.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [RasterImage](/psd/python-net/aspose.psd/rasterimage) | The image. |
+| image | [RasterImage](/psd/python-net/aspose.psd/rasterimage/) | The image. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [ColorPalette](/psd/python-net/aspose.psd/colorpalette) | The [ColorPalette](/psd/python-net/aspose.psd/colorpalette/). |
+| [ColorPalette](/psd/python-net/aspose.psd/colorpalette/) | The [ColorPalette](/psd/python-net/aspose.psd/colorpalette/). |
 
 
 ### Method: get_uniform_color_palette(image)  [static] {#get_uniform_color_palette_image_10}
@@ -228,13 +228,13 @@ Get uniform 256 color palette.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [RasterImage](/psd/python-net/aspose.psd/rasterimage) | The image. |
+| image | [RasterImage](/psd/python-net/aspose.psd/rasterimage/) | The image. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [ColorPalette](/psd/python-net/aspose.psd/colorpalette) | The [ColorPalette](/psd/python-net/aspose.psd/colorpalette/). |
+| [ColorPalette](/psd/python-net/aspose.psd/colorpalette/) | The [ColorPalette](/psd/python-net/aspose.psd/colorpalette/). |
 
 
 ### Method: has_transparent_colors(palette)  [static] {#has_transparent_colors_palette_11}
@@ -250,7 +250,7 @@ Determines whether the specified palette has transparent colors.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The palette. |
+| palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The palette. |
 
 **Returns**
 

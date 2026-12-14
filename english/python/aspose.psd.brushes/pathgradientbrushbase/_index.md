@@ -13,20 +13,20 @@ url: /python-net/aspose.psd.brushes/pathgradientbrushbase/
 
 **Inheritance:** TransformBrush
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| center_point | [PointF](/psd/python-net/aspose.psd/pointf) | r/w | Gets or sets the center point of the path gradient. |
+| center_point | [PointF](/psd/python-net/aspose.psd/pointf/) | r/w | Gets or sets the center point of the path gradient. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
-| focus_scales | [PointF](/psd/python-net/aspose.psd/pointf) | r/w | Gets or sets the focus point for the gradient falloff. |
-| graphics_path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath) | r | Gets the graphics path this brush was build upon. |
+| focus_scales | [PointF](/psd/python-net/aspose.psd/pointf/) | r/w | Gets or sets the focus point for the gradient falloff. |
+| graphics_path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | r | Gets the graphics path this brush was build upon. |
 | is_transform_changed | bool | r | Gets a value indicating whether transformations were changed in some way. For example setting the transformation matrix or<br/>            calling any of the methods altering the transformation matrix. The property is introduced for backward compatibility with GDI+. |
 | opacity | float | r/w | Gets or sets the brush opacity. The value should be between 0 and 1. Value of 0 means that brush is fully visible, value of 1 means the brush is fully opaque. |
-| path_points | [PointF[]](/psd/python-net/aspose.psd/pointf) | r | Gets the path points this brush was build upon. |
-| transform | [Matrix](/psd/python-net/aspose.psd/matrix) | r/w | Gets or sets a copy [Matrix](/psd/python-net/aspose.psd/matrix/) that defines a local geometric transform for this [TransformBrush](/psd/python-net/aspose.psd.brushes/transformbrush/). |
-| wrap_mode | [WrapMode](/psd/python-net/aspose.psd/wrapmode) | r/w | Gets or sets a [WrapMode](/psd/python-net/aspose.psd/wrapmode/) enumeration that indicates the wrap mode for this [TransformBrush](/psd/python-net/aspose.psd.brushes/transformbrush/). |
+| path_points | [PointF[]](/psd/python-net/aspose.psd/pointf/) | r | Gets the path points this brush was build upon. |
+| transform | [Matrix](/psd/python-net/aspose.psd/matrix/) | r/w | Gets or sets a copy [Matrix](/psd/python-net/aspose.psd/matrix/) that defines a local geometric transform for this [TransformBrush](/psd/python-net/aspose.psd.brushes/transformbrush/). |
+| wrap_mode | [WrapMode](/psd/python-net/aspose.psd/wrapmode/) | r/w | Gets or sets a [WrapMode](/psd/python-net/aspose.psd/wrapmode/) enumeration that indicates the wrap mode for this [TransformBrush](/psd/python-net/aspose.psd.brushes/transformbrush/). |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -55,7 +55,7 @@ Creates a new deep clone of the current [Brush](/psd/python-net/aspose.psd/brush
 
 | Type | Description |
 | :- | :- |
-| [Brush](/psd/python-net/aspose.psd/brush) | A new [Brush](/psd/python-net/aspose.psd/brush/) which is the deep clone of this [Brush](/psd/python-net/aspose.psd/brush/) instance. |
+| [Brush](/psd/python-net/aspose.psd/brush/) | A new [Brush](/psd/python-net/aspose.psd/brush/) which is the deep clone of this [Brush](/psd/python-net/aspose.psd/brush/) instance. |
 
 
 ### Method: multiply_transform(matrix) {#multiply_transform_matrix_2}
@@ -71,7 +71,7 @@ Multiplies the [Matrix](/psd/python-net/aspose.psd/matrix/) that represents the 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to multiply the geometric transform. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to multiply the geometric transform. |
 
 ### Method: multiply_transform(matrix, order) {#multiply_transform_matrix_order_3}
 
@@ -86,8 +86,8 @@ Multiplies the [Matrix](/psd/python-net/aspose.psd/matrix/) that represents the 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to multiply the geometric transform. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies in which order to multiply the two matrices. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to multiply the geometric transform. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies in which order to multiply the two matrices. |
 
 ### Method: rotate_transform(angle) {#rotate_transform_angle_4}
 
@@ -118,7 +118,7 @@ Rotates the local geometric transform by the specified amount in the specified o
 | Parameter | Type | Description |
 | :- | :- | :- |
 | angle | float | The angle of rotation. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies whether to append or prepend the rotation matrix. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies whether to append or prepend the rotation matrix. |
 
 ### Method: scale_transform(sx, sy) {#scale_transform_sx_sy_6}
 
@@ -151,7 +151,7 @@ Scales the local geometric transform by the specified amounts in the specified o
 | :- | :- | :- |
 | sx | float | The amount by which to scale the transform in the x-axis direction. |
 | sy | float | The amount by which to scale the transform in the y-axis direction. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies whether to append or prepend the scaling matrix. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | A [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) that specifies whether to append or prepend the scaling matrix. |
 
 ### Method: translate_transform(dx, dy) {#translate_transform_dx_dy_8}
 
@@ -184,5 +184,5 @@ Translates the local geometric transform by the specified dimensions in the spec
 | :- | :- | :- |
 | dx | float | The value of the translation in x. |
 | dy | float | The value of the translation in y. |
-| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder) | The order (prepend or append) in which to apply the translation. |
+| order | [MatrixOrder](/psd/python-net/aspose.psd/matrixorder/) | The order (prepend or append) in which to apply the translation. |
 

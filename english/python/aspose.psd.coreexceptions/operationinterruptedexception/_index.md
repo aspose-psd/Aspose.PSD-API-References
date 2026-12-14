@@ -1,7 +1,7 @@
 ---
 title: OperationInterruptedException Class
 type: docs
-weight: 170
+weight: 180
 url: /python-net/aspose.psd.coreexceptions/operationinterruptedexception/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.coreexceptions/operationinterruptedexception/
 
 **Inheritance:** FrameworkException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

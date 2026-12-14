@@ -11,7 +11,7 @@ Vector Path Type according to PSD Format Specification
 
 **Full Name:** aspose.psd.fileformats.core.vectorpaths.VectorPathType
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Members**
 | **Member name** | **Description** |

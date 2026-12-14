@@ -1,7 +1,7 @@
 ---
 title: ColorMap Class
 type: docs
-weight: 740
+weight: 800
 url: /python-net/aspose.psd/colormap/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/colormap/
 
 **Full Name:** aspose.psd.ColorMap
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -20,8 +20,8 @@ url: /python-net/aspose.psd/colormap/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| new_color | [Color](/psd/python-net/aspose.psd/color) | r/w | Gets or sets the new [Color](/psd/python-net/aspose.psd/color/) structure to which to convert. |
-| old_color | [Color](/psd/python-net/aspose.psd/color) | r/w | Gets or sets the existing [Color](/psd/python-net/aspose.psd/color/) structure to be converted. |
+| new_color | [Color](/psd/python-net/aspose.psd/color/) | r/w | Gets or sets the new [Color](/psd/python-net/aspose.psd/color/) structure to which to convert. |
+| old_color | [Color](/psd/python-net/aspose.psd/color/) | r/w | Gets or sets the existing [Color](/psd/python-net/aspose.psd/color/) structure to be converted. |
 
 
 ### Constructor: ColorMap() {#ColorMap__1}

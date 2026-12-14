@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.coreexceptions.imageformats/pngimageexception/
 
 **Full Name:** aspose.psd.coreexceptions.imageformats.PngImageException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

@@ -1,7 +1,7 @@
 ---
 title: TransparencySupporter Class
 type: docs
-weight: 4540
+weight: 4670
 url: /python-net/aspose.psd/transparencysupporter/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/transparencysupporter/
 
 **Full Name:** aspose.psd.TransparencySupporter
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

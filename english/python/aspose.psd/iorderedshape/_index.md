@@ -1,7 +1,7 @@
 ---
 title: IOrderedShape Class
 type: docs
-weight: 1890
+weight: 1960
 url: /python-net/aspose.psd/iorderedshape/
 ---
 
@@ -11,14 +11,14 @@ url: /python-net/aspose.psd/iorderedshape/
 
 **Full Name:** aspose.psd.IOrderedShape
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| end_point | [PointF](/psd/python-net/aspose.psd/pointf) | r | Gets the ending shape point. |
+| end_point | [PointF](/psd/python-net/aspose.psd/pointf/) | r | Gets the ending shape point. |
 | is_closed | bool | r/w | Gets or sets a value indicating whether ordered shape is closed. When processing closed ordered shape the starting and ending points have no meaning. |
-| start_point | [PointF](/psd/python-net/aspose.psd/pointf) | r | Gets the starting shape point. |
+| start_point | [PointF](/psd/python-net/aspose.psd/pointf/) | r | Gets the starting shape point. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |

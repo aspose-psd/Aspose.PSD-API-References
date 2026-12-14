@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.brushes/solidbrush/
 
 **Inheritance:** Brush
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -23,7 +23,7 @@ url: /python-net/aspose.psd.brushes/solidbrush/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| color | [Color](/psd/python-net/aspose.psd/color) | r/w | Gets or sets the brush color. |
+| color | [Color](/psd/python-net/aspose.psd/color/) | r/w | Gets or sets the brush color. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
 | opacity | float | r/w | Gets or sets the brush opacity. The value should be between 0 and 1. Value of 0 means that brush is fully visible, value of 1 means the brush is fully opaque. |
 ## **Methods**
@@ -54,7 +54,7 @@ Initializes a new instance of the [SolidBrush](/psd/python-net/aspose.psd.brushe
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color | [Color](/psd/python-net/aspose.psd/color) | The solid brush color. |
+| color | [Color](/psd/python-net/aspose.psd/color/) | The solid brush color. |
 
 ### Method: deep_clone() {#deep_clone__1}
 
@@ -69,6 +69,6 @@ Creates a new deep clone of the current [Brush](/psd/python-net/aspose.psd/brush
 
 | Type | Description |
 | :- | :- |
-| [Brush](/psd/python-net/aspose.psd/brush) | A new [Brush](/psd/python-net/aspose.psd/brush/) which is the deep clone of this [Brush](/psd/python-net/aspose.psd/brush/) instance. |
+| [Brush](/psd/python-net/aspose.psd/brush/) | A new [Brush](/psd/python-net/aspose.psd/brush/) which is the deep clone of this [Brush](/psd/python-net/aspose.psd/brush/) instance. |
 
 

@@ -1,7 +1,7 @@
 ---
 title: Blend Class
 type: docs
-weight: 350
+weight: 390
 url: /python-net/aspose.psd/blend/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/blend/
 
 **Full Name:** aspose.psd.Blend
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -21,8 +21,8 @@ url: /python-net/aspose.psd/blend/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| factors | float | r/w | Gets or sets the array of blend factors for the gradient. |
-| positions | float | r/w | Gets or sets the array of blend positions for the gradient. |
+| factors | float[] | r/w | Gets or sets the array of blend factors for the gradient. |
+| positions | float[] | r/w | Gets or sets the array of blend positions for the gradient. |
 
 
 ### Constructor: Blend() {#Blend__1}

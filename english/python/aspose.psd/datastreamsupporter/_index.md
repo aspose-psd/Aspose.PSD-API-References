@@ -1,7 +1,7 @@
 ---
 title: DataStreamSupporter Class
 type: docs
-weight: 1020
+weight: 1080
 url: /python-net/aspose.psd/datastreamsupporter/
 ---
 
@@ -13,12 +13,12 @@ url: /python-net/aspose.psd/datastreamsupporter/
 
 **Inheritance:** DisposableObject
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| data_stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer) | r | Gets the object's data stream. |
+| data_stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer/) | r | Gets the object's data stream. |
 | disposed | bool | r | Gets a value indicating whether this instance is disposed. |
 | is_cached | bool | r | Gets a value indicating whether object's data is cached currently and no data reading is required. |
 ## **Methods**

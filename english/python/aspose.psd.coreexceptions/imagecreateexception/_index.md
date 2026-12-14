@@ -1,7 +1,7 @@
 ---
 title: ImageCreateException Class
 type: docs
-weight: 70
+weight: 80
 url: /python-net/aspose.psd.coreexceptions/imagecreateexception/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.coreexceptions/imagecreateexception/
 
 **Inheritance:** ImageException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

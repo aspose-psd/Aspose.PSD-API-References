@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/clipboardrecord/
 
 **Inheritance:** VectorPathRecord
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -23,9 +23,9 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/clipboardrecord/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| bounding_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | r/w | Gets or sets the bounding rect. |
+| bounding_rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | r/w | Gets or sets the bounding rect. |
 | resolution | float | r/w | Gets or sets the resolution. |
-| type | [VectorPathType](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorpathtype) | r | Gets the type. |
+| type | [VectorPathType](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorpathtype/) | r | Gets the type. |
 
 
 ### Constructor: ClipboardRecord() {#ClipboardRecord__1}
@@ -50,5 +50,5 @@ Initializes a new instance of the [ClipboardRecord](/psd/python-net/aspose.psd.f
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | byte | The record data. |
+| data | System.Byte | The record data. |
 

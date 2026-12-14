@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/brushextensions/
 
 **Full Name:** aspose.psd.extensions.BrushExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,7 +32,7 @@ url: /python-net/aspose.psd.extensions/brushextensions/
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| brush | [Brush](/psd/python-net/aspose.psd/brush) |  |
+| brush | [Brush](/psd/python-net/aspose.psd/brush/) |  |
 
 **Returns**
 

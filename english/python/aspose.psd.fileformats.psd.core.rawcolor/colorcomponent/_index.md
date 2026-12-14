@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.psd.core.rawcolor/colorcomponent/
 
 **Full Name:** aspose.psd.fileformats.psd.core.rawcolor.ColorComponent
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -20,12 +20,12 @@ url: /python-net/aspose.psd.fileformats.psd.core.rawcolor/colorcomponent/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| bit_depth | byte | r | Gets the bit depth of Color Component/Channel |
+| bit_depth | System.Byte | r | Gets the bit depth of Color Component/Channel |
 | description | string | r | Gets the description of Color Component |
 | full_name | string | r | Gets the full name of color component with name and space-separated description |
 | name | string | r | Gets the name of color component. |
-| permitted_full_names [static] | string | r | Gets the permitted full names. |
-| value | ulong | r/w | Gets or sets the value. <br/>            Please note, if you try to set value that is more than <br/>            possible stored in current bit depth, you'll get an exception |
+| permitted_full_names [static] | string[] | r | Gets the permitted full names. |
+| value | int | r/w | Gets or sets the value. <br/>            Please note, if you try to set value that is more than <br/>            possible stored in current bit depth, you'll get an exception |
 
 
 ### Constructor: ColorComponent(bit_depth, full_name) {#ColorComponent_bit_depth_full_name_1}
@@ -41,6 +41,6 @@ Initializes a new instance of the [ColorComponent](/psd/python-net/aspose.psd.fi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| bit_depth | byte | The bit depth. |
+| bit_depth | System.Byte | The bit depth. |
 | full_name | string | The full name. |
 

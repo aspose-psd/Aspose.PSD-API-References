@@ -1,7 +1,7 @@
 ---
 title: RectangleF Class
 type: docs
-weight: 3820
+weight: 3940
 url: /python-net/aspose.psd/rectanglef/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/rectanglef/
 
 **Full Name:** aspose.psd.RectangleF
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -23,13 +23,13 @@ url: /python-net/aspose.psd/rectanglef/
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | bottom | float | r/w | Gets or sets the y-coordinate that is the sum of [RectangleF.y](/psd/python-net/aspose.psd/rectanglef/) and [RectangleF.height](/psd/python-net/aspose.psd/rectanglef/) of this [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure. |
-| empty [static] | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | r | Gets a new instance of the [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that has [RectangleF.x](/psd/python-net/aspose.psd/rectanglef/), [RectangleF.y](/psd/python-net/aspose.psd/rectanglef/), [RectangleF.width](/psd/python-net/aspose.psd/rectanglef/) and [RectangleF.height](/psd/python-net/aspose.psd/rectanglef/) values set to zero. |
+| empty [static] | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | r | Gets a new instance of the [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that has [RectangleF.x](/psd/python-net/aspose.psd/rectanglef/), [RectangleF.y](/psd/python-net/aspose.psd/rectanglef/), [RectangleF.width](/psd/python-net/aspose.psd/rectanglef/) and [RectangleF.height](/psd/python-net/aspose.psd/rectanglef/) values set to zero. |
 | height | float | r/w | Gets or sets the height of this [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure. |
 | is_empty | bool | r | Gets a value indicating whether the [RectangleF.width](/psd/python-net/aspose.psd/rectanglef/) or [RectangleF.height](/psd/python-net/aspose.psd/rectanglef/) property of this [RectangleF](/psd/python-net/aspose.psd/rectanglef/) has a value of zero. |
 | left | float | r/w | Gets or sets the x-coordinate of the left edge of this [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure. |
-| location | [PointF](/psd/python-net/aspose.psd/pointf) | r/w | Gets or sets the coordinates of the upper-left corner of this [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure. |
+| location | [PointF](/psd/python-net/aspose.psd/pointf/) | r/w | Gets or sets the coordinates of the upper-left corner of this [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure. |
 | right | float | r/w | Gets or sets the x-coordinate that is the sum of [RectangleF.x](/psd/python-net/aspose.psd/rectanglef/) and [RectangleF.width](/psd/python-net/aspose.psd/rectanglef/) of this [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure. |
-| size | [SizeF](/psd/python-net/aspose.psd/sizef) | r/w | Gets or sets the size of this [RectangleF](/psd/python-net/aspose.psd/rectanglef/). |
+| size | [SizeF](/psd/python-net/aspose.psd/sizef/) | r/w | Gets or sets the size of this [RectangleF](/psd/python-net/aspose.psd/rectanglef/). |
 | top | float | r/w | Gets or sets the y-coordinate of the top edge of this [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure. |
 | width | float | r/w | Gets or sets the width of this [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure. |
 | x | float | r/w | Gets or sets the x-coordinate of the upper-left corner of this [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure. |
@@ -76,8 +76,8 @@ Initializes a new instance of the [RectangleF](/psd/python-net/aspose.psd/rectan
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| location | [PointF](/psd/python-net/aspose.psd/pointf) | A [PointF](/psd/python-net/aspose.psd/pointf/) that represents the upper-left corner of the rectangular region. |
-| size | [SizeF](/psd/python-net/aspose.psd/sizef) | A [SizeF](/psd/python-net/aspose.psd/sizef/) that represents the width and height of the rectangular region. |
+| location | [PointF](/psd/python-net/aspose.psd/pointf/) | A [PointF](/psd/python-net/aspose.psd/pointf/) that represents the upper-left corner of the rectangular region. |
+| size | [SizeF](/psd/python-net/aspose.psd/sizef/) | A [SizeF](/psd/python-net/aspose.psd/sizef/) that represents the width and height of the rectangular region. |
 
 ### Constructor: RectangleF(x, y, width, height) {#RectangleF_x_y_width_height_3}
 
@@ -110,7 +110,7 @@ Determines if the specified point is contained within this [RectangleF](/psd/pyt
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | The [PointF](/psd/python-net/aspose.psd/pointf/) to test. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | The [PointF](/psd/python-net/aspose.psd/pointf/) to test. |
 
 **Returns**
 
@@ -132,7 +132,7 @@ Determines if the rectangular region represented by <paramref name="rect" /> is 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) to test. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) to test. |
 
 **Returns**
 
@@ -186,7 +186,7 @@ Creates a [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure with up
 
 | Type | Description |
 | :- | :- |
-| [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The new [RectangleF](/psd/python-net/aspose.psd/rectanglef/) that this method creates. |
+| [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The new [RectangleF](/psd/python-net/aspose.psd/rectanglef/) that this method creates. |
 
 
 ### Method: from_points(point1, point2)  [static] {#from_points_point1_point2_5}
@@ -202,14 +202,14 @@ Creates a new [Rectangle](/psd/python-net/aspose.psd/rectangle/) from two points
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point1 | [PointF](/psd/python-net/aspose.psd/pointf) | The first [Point](/psd/python-net/aspose.psd/point/) for the new rectangle. |
-| point2 | [PointF](/psd/python-net/aspose.psd/pointf) | The second [Point](/psd/python-net/aspose.psd/point/) for the new rectangle. |
+| point1 | [PointF](/psd/python-net/aspose.psd/pointf/) | The first [Point](/psd/python-net/aspose.psd/point/) for the new rectangle. |
+| point2 | [PointF](/psd/python-net/aspose.psd/pointf/) | The second [Point](/psd/python-net/aspose.psd/point/) for the new rectangle. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A newly created [Rectangle](/psd/python-net/aspose.psd/rectangle/). |
+| [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A newly created [Rectangle](/psd/python-net/aspose.psd/rectangle/). |
 
 
 ### Method: inflate(rect, x, y)  [static] {#inflate_rect_x_y_6}
@@ -225,7 +225,7 @@ Creates and returns an inflated copy of the specified [RectangleF](/psd/python-n
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) to be copied. This rectangle is not modified. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) to be copied. This rectangle is not modified. |
 | x | float | The amount to inflate the copy of the rectangle horizontally. |
 | y | float | The amount to inflate the copy of the rectangle vertically. |
 
@@ -233,7 +233,7 @@ Creates and returns an inflated copy of the specified [RectangleF](/psd/python-n
 
 | Type | Description |
 | :- | :- |
-| [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The inflated [RectangleF](/psd/python-net/aspose.psd/rectanglef/). |
+| [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The inflated [RectangleF](/psd/python-net/aspose.psd/rectanglef/). |
 
 
 ### Method: inflate(size) {#inflate_size_7}
@@ -249,7 +249,7 @@ Inflates this [RectangleF](/psd/python-net/aspose.psd/rectanglef/) by the specif
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| size | [SizeF](/psd/python-net/aspose.psd/sizef) | The amount to inflate this rectangle. |
+| size | [SizeF](/psd/python-net/aspose.psd/sizef/) | The amount to inflate this rectangle. |
 
 ### Method: inflate(x, y) {#inflate_x_y_8}
 
@@ -280,14 +280,14 @@ Returns a [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that re
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| a | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A first rectangle to intersect. |
-| b | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A second rectangle to intersect. |
+| a | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A first rectangle to intersect. |
+| b | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A second rectangle to intersect. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A third [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure the size of which represents the overlapped area of the two specified rectangles. |
+| [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A third [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure the size of which represents the overlapped area of the two specified rectangles. |
 
 
 ### Method: intersect(rect) {#intersect_rect_10}
@@ -303,7 +303,7 @@ Replaces this [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure wit
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The rectangle to intersect. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The rectangle to intersect. |
 
 ### Method: intersects_with(rect) {#intersects_with_rect_11}
 
@@ -318,7 +318,7 @@ Determines if this rectangle intersects with <paramref name="rect" />.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The rectangle to test. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The rectangle to test. |
 
 **Returns**
 
@@ -340,7 +340,7 @@ Adjusts the location of this rectangle by the specified amount.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pos | [PointF](/psd/python-net/aspose.psd/pointf) | The amount to offset the location. |
+| pos | [PointF](/psd/python-net/aspose.psd/pointf/) | The amount to offset the location. |
 
 ### Method: offset(x, y) {#offset_x_y_13}
 
@@ -371,13 +371,13 @@ Creates the smallest possible third rectangle that can contain both of two recta
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| a | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A first rectangle to union. |
-| b | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A second rectangle to union. |
+| a | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A first rectangle to union. |
+| b | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A second rectangle to union. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A third [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that contains both of the two rectangles that form the union. |
+| [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A third [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that contains both of the two rectangles that form the union. |
 
 

@@ -1,7 +1,7 @@
 ---
 title: ColorPalette Class
 type: docs
-weight: 790
+weight: 850
 url: /python-net/aspose.psd/colorpalette/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/colorpalette/
 
 **Inheritance:** IColorPalette
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -25,8 +25,8 @@ url: /python-net/aspose.psd/colorpalette/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| argb_32_entries | int | r | Gets an array of 32-bit ARGB structures. |
-| entries | [Color[]](/psd/python-net/aspose.psd/color) | r | Gets an array of [Color](/psd/python-net/aspose.psd/color/) structures. |
+| argb_32_entries | int[] | r | Gets an array of 32-bit ARGB structures. |
+| entries | [Color[]](/psd/python-net/aspose.psd/color/) | r | Gets an array of [Color](/psd/python-net/aspose.psd/color/) structures. |
 | entries_count | int | r | Gets the entries count. |
 | is_compact_palette | bool | r | Gets or sets a value indicating whether compact palette is used. |
 ## **Methods**
@@ -53,7 +53,7 @@ Initializes a new instance of the [ColorPalette](/psd/python-net/aspose.psd/colo
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| argb_32_entries | int | The 32-bit ARGB color palette entries. |
+| argb_32_entries | int[] | The 32-bit ARGB color palette entries. |
 
 ### Constructor: ColorPalette(argb_32_entries, is_compact_palette) {#ColorPalette_argb_32_entries_is_compact_palette_2}
 
@@ -68,7 +68,7 @@ Initializes a new instance of the [ColorPalette](/psd/python-net/aspose.psd/colo
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| argb_32_entries | int | The 32-bit ARGB color palette entries. |
+| argb_32_entries | int[] | The 32-bit ARGB color palette entries. |
 | is_compact_palette | bool | Indicating whether compact it palette. |
 
 ### Constructor: ColorPalette(entries) {#ColorPalette_entries_3}
@@ -84,7 +84,7 @@ Initializes a new instance of the [ColorPalette](/psd/python-net/aspose.psd/colo
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| entries | [Color[]](/psd/python-net/aspose.psd/color) |  |
+| entries | [Color[]](/psd/python-net/aspose.psd/color/) |  |
 
 ### Constructor: ColorPalette(entries, is_compact_palette) {#ColorPalette_entries_is_compact_palette_4}
 
@@ -99,7 +99,7 @@ Initializes a new instance of the [ColorPalette](/psd/python-net/aspose.psd/colo
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| entries | [Color[]](/psd/python-net/aspose.psd/color) |  |
+| entries | [Color[]](/psd/python-net/aspose.psd/color/) |  |
 | is_compact_palette | bool | Indicating whether compact it palette. |
 
 ### Method: copy_palette(color_palette)  [static] {#copy_palette_color_palette_1}
@@ -115,13 +115,13 @@ Copies the palette.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The color palette. |
+| color_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The color palette. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [ColorPalette](/psd/python-net/aspose.psd/colorpalette) | The newly created and copied palette or null if null palette passed. |
+| [ColorPalette](/psd/python-net/aspose.psd/colorpalette/) | The newly created and copied palette or null if null palette passed. |
 
 
 ### Method: copy_palette(color_palette, use_compact_palette)  [static] {#copy_palette_color_palette_use_compact_palette_2}
@@ -137,14 +137,14 @@ Copies the palette.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette) | The color palette. |
+| color_palette | [IColorPalette](/psd/python-net/aspose.psd/icolorpalette/) | The color palette. |
 | use_compact_palette | bool | Indicating whether compact palette. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [ColorPalette](/psd/python-net/aspose.psd/colorpalette) | The newly created and copied palette or null if null palette passed. |
+| [ColorPalette](/psd/python-net/aspose.psd/colorpalette/) | The newly created and copied palette or null if null palette passed. |
 
 
 ### Method: get_argb_32_color(index) {#get_argb_32_color_index_3}
@@ -188,7 +188,7 @@ Gets the palette color by index.
 
 | Type | Description |
 | :- | :- |
-| [Color](/psd/python-net/aspose.psd/color) | The color palette entry specified by the <paramref name="index" />. |
+| [Color](/psd/python-net/aspose.psd/color/) | The color palette entry specified by the <paramref name="index" />. |
 
 
 ### Method: get_nearest_color_index(argb_32_color) {#get_nearest_color_index_argb_32_color_5}
@@ -226,7 +226,7 @@ Gets the index of the nearest color.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color | [Color](/psd/python-net/aspose.psd/color) |  |
+| color | [Color](/psd/python-net/aspose.psd/color/) |  |
 
 **Returns**
 

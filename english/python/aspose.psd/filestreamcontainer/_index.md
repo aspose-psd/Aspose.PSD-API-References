@@ -1,7 +1,7 @@
 ---
 title: FileStreamContainer Class
 type: docs
-weight: 1260
+weight: 1340
 url: /python-net/aspose.psd/filestreamcontainer/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/filestreamcontainer/
 
 **Inheritance:** StreamContainer
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
@@ -27,10 +27,10 @@ url: /python-net/aspose.psd/filestreamcontainer/
 | is_created | bool | r | Gets a value indicating whether stream was created explicitly. |
 | is_stream_disposed_on_close | bool | r | Gets a value indicating whether this stream is disposed on close. |
 | is_temporal | bool | r/w | Gets or sets a value indicating whether stream is temporal. |
-| length | long | r/w | Gets or sets the stream length in bytes. This value is less than the  by the starting stream position passed in the StreamContainer constructor. |
-| position | long | r/w | Gets or sets the current position within the stream. This value represents offset from the starting stream position passed in the StreamContainer constructor. |
+| length | int | r/w | Gets or sets the stream length in bytes. This value is less than the  by the starting stream position passed in the StreamContainer constructor. |
+| position | int | r/w | Gets or sets the current position within the stream. This value represents offset from the starting stream position passed in the StreamContainer constructor. |
 | stream | _io.BufferedRandom | r | Gets the data stream. |
-| sync_root | object | r | Gets an object that can be used to synchronize access to the synchronized resource. |
+| sync_root | System.Object | r | Gets an object that can be used to synchronize access to the synchronized resource. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -77,7 +77,7 @@ Creates a new file stream.
 
 | Type | Description |
 | :- | :- |
-| [FileStreamContainer](/psd/python-net/aspose.psd/filestreamcontainer) | The file stream container. |
+| [FileStreamContainer](/psd/python-net/aspose.psd/filestreamcontainer/) | The file stream container. |
 
 
 ### Method: open_file_stream(file_location)  [static] {#open_file_stream_file_location_2}
@@ -99,7 +99,7 @@ Opens an existing file stream. If file stream does not exist the appropriate exc
 
 | Type | Description |
 | :- | :- |
-| [FileStreamContainer](/psd/python-net/aspose.psd/filestreamcontainer) | The file stream container. |
+| [FileStreamContainer](/psd/python-net/aspose.psd/filestreamcontainer/) | The file stream container. |
 
 
 ### Method: read(buffer, offset, count) {#read_buffer_offset_count_3}
@@ -115,7 +115,7 @@ Reads a sequence of bytes from the current stream and advances the position with
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| buffer | byte | An array of bytes. When this method returns, the buffer contains the specified byte array with the values between <paramref name="offset" /> and (<paramref name="offset" /> + <paramref name="count" /> - 1) replaced by the bytes read from the current source. |
+| buffer | System.Byte | An array of bytes. When this method returns, the buffer contains the specified byte array with the values between <paramref name="offset" /> and (<paramref name="offset" /> + <paramref name="count" /> - 1) replaced by the bytes read from the current source. |
 | offset | int | The zero-based byte offset in <paramref name="buffer" /> at which to begin storing the data read from the current stream. |
 | count | int | The maximum number of bytes to be read from the current stream. |
 
@@ -139,7 +139,7 @@ Reads bytes to fill the specified bytes buffer.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| bytes | byte | The bytes to fill. |
+| bytes | System.Byte | The bytes to fill. |
 
 **Returns**
 
@@ -210,7 +210,7 @@ Saves (copies) the stream's data to the specified stream.
 | :- | :- | :- |
 | destination_stream | _io.BufferedRandom | The stream to save the data to. |
 | buffer_size | int | The buffer size. By default [StreamContainer.READ_WRITE_BYTES_COUNT](/psd/python-net/aspose.psd/streamcontainer/) value is used. |
-| length | long | The stream data length to copy. By default the length is set to [StreamContainer.length](/psd/python-net/aspose.psd/streamcontainer/) value. |
+| length | int | The stream data length to copy. By default the length is set to [StreamContainer.length](/psd/python-net/aspose.psd/streamcontainer/) value. |
 
 ### Method: save(file_path) {#save_file_path_9}
 
@@ -258,7 +258,7 @@ Saves (copies) the stream's data to the specified stream.
 | :- | :- | :- |
 | file_path | string | The file path to save the stream data to. |
 | buffer_size | int | The buffer size. By default [StreamContainer.READ_WRITE_BYTES_COUNT](/psd/python-net/aspose.psd/streamcontainer/) value is used. |
-| length | long | The stream data length to copy. By default the length is set to [StreamContainer.length](/psd/python-net/aspose.psd/streamcontainer/) value. |
+| length | int | The stream data length to copy. By default the length is set to [StreamContainer.length](/psd/python-net/aspose.psd/streamcontainer/) value. |
 
 ### Method: seek(offset, origin) {#seek_offset_origin_12}
 
@@ -273,14 +273,14 @@ Sets the position within the current stream.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| offset | long | A byte offset relative to the <paramref name="origin" /> parameter. This value represents offset from the starting stream position passed in the StreamContainer constructor. |
-| origin | [SeekOrigin](/psd/python-net/aspose.psd/seekorigin) | A value of type SeekOrigin indicating the reference point used to obtain the new position. |
+| offset | int | A byte offset relative to the <paramref name="origin" /> parameter. This value represents offset from the starting stream position passed in the StreamContainer constructor. |
+| origin | [SeekOrigin](/psd/python-net/aspose.psd/seekorigin/) | A value of type SeekOrigin indicating the reference point used to obtain the new position. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| long | The new position within the current stream. |
+| int | The new position within the current stream. |
 
 
 ### Method: to_bytes() {#to_bytes__13}
@@ -296,7 +296,7 @@ Converts the stream data to the int array.
 
 | Type | Description |
 | :- | :- |
-| byte | The stream data converted to the int array. |
+| System.Byte | The stream data converted to the int array. |
 
 
 ### Method: to_bytes(position, bytes_count) {#to_bytes_position_bytes_count_14}
@@ -312,14 +312,14 @@ Converts the stream data to the int array.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| position | long | The position to start reading bytes from. |
-| bytes_count | long | The bytes count to read. |
+| position | int | The position to start reading bytes from. |
+| bytes_count | int | The bytes count to read. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| byte | The stream data converted to the int array. |
+| System.Byte | The stream data converted to the int array. |
 
 
 ### Method: write(buffer, offset, count) {#write_buffer_offset_count_15}
@@ -335,7 +335,7 @@ Writes a sequence of bytes to the current stream and advances the current positi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| buffer | byte | An array of bytes. This method copies <paramref name="count" /> bytes from <paramref name="buffer" /> to the current stream. |
+| buffer | System.Byte | An array of bytes. This method copies <paramref name="count" /> bytes from <paramref name="buffer" /> to the current stream. |
 | offset | int | The zero-based byte offset in <paramref name="buffer" /> at which to begin copying bytes to the current stream. |
 | count | int | The number of bytes to be written to the current stream. |
 
@@ -352,7 +352,7 @@ Writes all of the specified bytes to the stream.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| bytes | byte | The bytes to write. |
+| bytes | System.Byte | The bytes to write. |
 
 ### Method: write_byte(value) {#write_byte_value_17}
 
@@ -367,7 +367,7 @@ Writes a byte to the current position in the stream and advances the position wi
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| value | byte | The byte to write to the stream. |
+| value | System.Byte | The byte to write to the stream. |
 
 ### Method: write_to(stream_container) {#write_to_stream_container_18}
 
@@ -382,7 +382,7 @@ Copies the contained data to another [StreamContainer](/psd/python-net/aspose.ps
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer) | The stream container to copy to. |
+| stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer/) | The stream container to copy to. |
 
 ### Method: write_to(stream_container, length) {#write_to_stream_container_length_19}
 
@@ -397,6 +397,6 @@ Copies the contained data to another [StreamContainer](/psd/python-net/aspose.ps
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer) | The stream container to copy to. |
-| length | long | The bytes count to write. |
+| stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer/) | The stream container to copy to. |
+| length | int | The bytes count to write. |
 

@@ -1,7 +1,7 @@
 ---
 title: XmpException Class
 type: docs
-weight: 260
+weight: 270
 url: /python-net/aspose.psd.coreexceptions/xmpexception/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.coreexceptions/xmpexception/
 
 **Inheritance:** FrameworkException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

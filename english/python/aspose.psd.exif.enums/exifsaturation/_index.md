@@ -11,7 +11,7 @@ exif saturation enum.
 
 **Full Name:** aspose.psd.exif.enums.ExifSaturation
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Members**
 | **Member name** | **Description** |

@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.customfonthandler/customfontdata/
 
 **Full Name:** aspose.psd.customfonthandler.CustomFontData
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -20,7 +20,7 @@ url: /python-net/aspose.psd.customfonthandler/customfontdata/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| font_data | byte | r | Gets the font data. |
+| font_data | System.Byte | r | Gets the font data. |
 | font_name | string | r | Gets the name of the font. |
 
 
@@ -38,5 +38,5 @@ Initializes a new instance of the [CustomFontData](/psd/python-net/aspose.psd.cu
 | Parameter | Type | Description |
 | :- | :- | :- |
 | font_name | string | Name of the font. |
-| font_data | byte | The font data. |
+| font_data | System.Byte | The font data. |
 

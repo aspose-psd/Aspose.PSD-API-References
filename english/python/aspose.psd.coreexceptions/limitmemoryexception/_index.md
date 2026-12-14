@@ -1,7 +1,7 @@
 ---
 title: LimitMemoryException Class
 type: docs
-weight: 150
+weight: 160
 url: /python-net/aspose.psd.coreexceptions/limitmemoryexception/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.coreexceptions/limitmemoryexception/
 
 **Full Name:** aspose.psd.coreexceptions.LimitMemoryException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -21,7 +21,7 @@ url: /python-net/aspose.psd.coreexceptions/limitmemoryexception/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| reduce_memory_factor | long | r/w | Gets or sets the reduce memory factor. |
+| reduce_memory_factor | int | r/w | Gets or sets the reduce memory factor. |
 
 
 ### Constructor: LimitMemoryException(message) {#LimitMemoryException_message_1}
@@ -53,5 +53,5 @@ Initializes a new instance of the [LimitMemoryException](/psd/python-net/aspose.
 | Parameter | Type | Description |
 | :- | :- | :- |
 | message | string | The exception message. |
-| reduce_memory_factor | long | The reduce memory factor. |
+| reduce_memory_factor | int | The reduce memory factor. |
 

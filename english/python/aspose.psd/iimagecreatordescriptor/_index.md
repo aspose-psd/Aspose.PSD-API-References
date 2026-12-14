@@ -1,7 +1,7 @@
 ---
 title: IImageCreatorDescriptor Class
 type: docs
-weight: 1760
+weight: 1830
 url: /python-net/aspose.psd/iimagecreatordescriptor/
 ---
 
@@ -11,14 +11,8 @@ url: /python-net/aspose.psd/iimagecreatordescriptor/
 
 **Full Name:** aspose.psd.IImageCreatorDescriptor
 
-**Inheritance:** IImageDescriptor
+**Aspose.PSD Version:** 26.12.0
 
-**Aspose.PSD Version:** 26.11
-
-## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
-| :- | :- | :- | :- |
-| supported_format | [FileFormat](/psd/python-net/aspose.psd/fileformat) | r | Gets the supported format. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -39,7 +33,7 @@ Determines whether image creator can create a new image using the <paramref name
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image_options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The image options. |
+| image_options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The image options. |
 
 **Returns**
 
@@ -61,6 +55,6 @@ Creates a new creator instance.
 
 | Type | Description |
 | :- | :- |
-| [IImageCreator](/psd/python-net/aspose.psd/iimagecreator) | A new creator instance. |
+| [IImageCreator](/psd/python-net/aspose.psd/iimagecreator/) | A new creator instance. |
 
 

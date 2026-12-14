@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/stringformatextensions/
 
 **Full Name:** aspose.psd.extensions.StringFormatExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,7 +32,7 @@ url: /python-net/aspose.psd.extensions/stringformatextensions/
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| string_format | [StringFormat](/psd/python-net/aspose.psd/stringformat) |  |
+| string_format | [StringFormat](/psd/python-net/aspose.psd/stringformat/) |  |
 
 **Returns**
 

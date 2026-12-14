@@ -1,7 +1,7 @@
 ---
 title: IImageLoader Class
 type: docs
-weight: 1800
+weight: 1870
 url: /python-net/aspose.psd/iimageloader/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/iimageloader/
 
 **Full Name:** aspose.psd.IImageLoader
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,13 +32,13 @@ Opens a new image with <paramref name="loadOptions" />.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer) | The stream container. |
-| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions) | The load options. |
+| stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer/) | The stream container. |
+| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions/) | The load options. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [Image](/psd/python-net/aspose.psd/image) | A newly opened image instance. |
+| [Image](/psd/python-net/aspose.psd/image/) | A newly opened image instance. |
 
 

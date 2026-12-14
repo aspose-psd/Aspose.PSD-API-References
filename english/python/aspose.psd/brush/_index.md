@@ -1,7 +1,7 @@
 ---
 title: Brush Class
 type: docs
-weight: 470
+weight: 510
 url: /python-net/aspose.psd/brush/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/brush/
 
 **Inheritance:** DisposableObject
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
@@ -39,6 +39,6 @@ Creates a new deep clone of the current [Brush](/psd/python-net/aspose.psd/brush
 
 | Type | Description |
 | :- | :- |
-| [Brush](/psd/python-net/aspose.psd/brush) | A new [Brush](/psd/python-net/aspose.psd/brush/) which is the deep clone of this [Brush](/psd/python-net/aspose.psd/brush/) instance. |
+| [Brush](/psd/python-net/aspose.psd/brush/) | A new [Brush](/psd/python-net/aspose.psd/brush/) which is the deep clone of this [Brush](/psd/python-net/aspose.psd/brush/) instance. |
 
 

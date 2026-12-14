@@ -1,7 +1,7 @@
 ---
 title: ImageException Class
 type: docs
-weight: 80
+weight: 90
 url: /python-net/aspose.psd.coreexceptions/imageexception/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.coreexceptions/imageexception/
 
 **Full Name:** aspose.psd.coreexceptions.ImageException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

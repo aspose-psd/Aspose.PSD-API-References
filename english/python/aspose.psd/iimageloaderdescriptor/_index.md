@@ -1,7 +1,7 @@
 ---
 title: IImageLoaderDescriptor Class
 type: docs
-weight: 1810
+weight: 1880
 url: /python-net/aspose.psd/iimageloaderdescriptor/
 ---
 
@@ -11,14 +11,8 @@ url: /python-net/aspose.psd/iimageloaderdescriptor/
 
 **Full Name:** aspose.psd.IImageLoaderDescriptor
 
-**Inheritance:** IImageDescriptor
+**Aspose.PSD Version:** 26.12.0
 
-**Aspose.PSD Version:** 26.11
-
-## **Properties**
-| **Name** | **Type** | **Access** | **Description** |
-| :- | :- | :- | :- |
-| supported_format | [FileFormat](/psd/python-net/aspose.psd/fileformat) | r | Gets the supported format. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -39,8 +33,8 @@ Determines whether image loader can read a new image from the specified stream a
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer) | The stream container. |
-| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions) | The file format details specified by <paramref name="loadOptions" />. The <paramref name="loadOptions" /> may be null. |
+| stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer/) | The stream container. |
+| load_options | [LoadOptions](/psd/python-net/aspose.psd/loadoptions/) | The file format details specified by <paramref name="loadOptions" />. The <paramref name="loadOptions" /> may be null. |
 
 **Returns**
 
@@ -62,6 +56,6 @@ Creates a new loader instance.
 
 | Type | Description |
 | :- | :- |
-| [IImageLoader](/psd/python-net/aspose.psd/iimageloader) | A new loader instance. |
+| [IImageLoader](/psd/python-net/aspose.psd/iimageloader/) | A new loader instance. |
 
 

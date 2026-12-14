@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/vectorshapeboundingbox/
 
 **Full Name:** aspose.psd.fileformats.core.vectorpaths.VectorShapeBoundingBox
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -20,13 +20,13 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/vectorshapeboundingbox/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| bottom | double | r/w | Gets or sets the bottom. |
-| bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle) | r/w | Gets or sets the bounds of the shape bounding box. |
-| left | double | r/w | Gets or sets the left. |
+| bottom | float | r/w | Gets or sets the bottom. |
+| bounds | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | r/w | Gets or sets the bounds of the shape bounding box. |
+| left | float | r/w | Gets or sets the left. |
 | points_unit_type | [UnitTypes](/psd/python-net/aspose.psd.fileformats.psd.layers.layerresources.typetoolinfostructures/unittypes/) | r/w | Gets or sets unit type of the points that determine the corners of the box. |
 | quad_version | int | r/w | Gets or sets the unit value quad version. |
-| right | double | r/w | Gets or sets the right. |
-| top | double | r/w | Gets or sets the top. |
+| right | float | r/w | Gets or sets the right. |
+| top | float | r/w | Gets or sets the top. |
 
 
 ### Constructor: VectorShapeBoundingBox() {#VectorShapeBoundingBox__1}

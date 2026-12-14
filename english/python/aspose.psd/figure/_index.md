@@ -1,7 +1,7 @@
 ---
 title: Figure Class
 type: docs
-weight: 1210
+weight: 1290
 url: /python-net/aspose.psd/figure/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd/figure/
 
 **Inheritance:** ObjectWithBounds
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -22,10 +22,10 @@ url: /python-net/aspose.psd/figure/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| bounds | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | r | Gets or sets the object's bounds. |
+| bounds | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | r | Gets or sets the object's bounds. |
 | is_closed | bool | r/w | Gets or sets a value indicating whether this figure is closed. A closed figure will make a difference only in case where<br/>            the first and the last figure's shapes are continuous shapes. In such case the first point of the first shape will be<br/>            connected by a straight line from the last point of the last shape. |
-| segments | [ShapeSegment[]](/psd/python-net/aspose.psd/shapesegment) | r | Gets the whole figure segments. |
-| shapes | [Shape[]](/psd/python-net/aspose.psd/shape) | r | Gets the figure shapes. |
+| segments | [ShapeSegment[]](/psd/python-net/aspose.psd/shapesegment/) | r | Gets the whole figure segments. |
+| shapes | [Shape[]](/psd/python-net/aspose.psd/shape/) | r | Gets the figure shapes. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -61,7 +61,7 @@ Adds a shape to the figure.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| shape | [Shape](/psd/python-net/aspose.psd/shape) | The shape to add. |
+| shape | [Shape](/psd/python-net/aspose.psd/shape/) | The shape to add. |
 
 ### Method: add_shapes(shapes) {#add_shapes_shapes_2}
 
@@ -76,7 +76,7 @@ Adds a range of shapes to the figure.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| shapes | [Shape[]](/psd/python-net/aspose.psd/shape) | The shapes to add. |
+| shapes | [Shape[]](/psd/python-net/aspose.psd/shape/) | The shapes to add. |
 
 ### Method: get_bounds(matrix) {#get_bounds_matrix_3}
 
@@ -91,13 +91,13 @@ Gets the object's bounds.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | The matrix to apply before bounds will be calculated. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | The matrix to apply before bounds will be calculated. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The estimated object's bounds. |
+| [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The estimated object's bounds. |
 
 
 ### Method: get_bounds(matrix, pen) {#get_bounds_matrix_pen_4}
@@ -113,14 +113,14 @@ Gets the object's bounds.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | The matrix to apply before bounds will be calculated. |
-| pen | [Pen](/psd/python-net/aspose.psd/pen) | The pen to use for object. This can influence the object's bounds size. |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | The matrix to apply before bounds will be calculated. |
+| pen | [Pen](/psd/python-net/aspose.psd/pen/) | The pen to use for object. This can influence the object's bounds size. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The estimated object's bounds. |
+| [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The estimated object's bounds. |
 
 
 ### Method: remove_shape(shape) {#remove_shape_shape_5}
@@ -136,7 +136,7 @@ Removes a shape from the figure.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| shape | [Shape](/psd/python-net/aspose.psd/shape) | The shape to remove. |
+| shape | [Shape](/psd/python-net/aspose.psd/shape/) | The shape to remove. |
 
 ### Method: remove_shapes(shapes) {#remove_shapes_shapes_6}
 
@@ -151,7 +151,7 @@ Removes a range of shapes from the figure.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| shapes | [Shape[]](/psd/python-net/aspose.psd/shape) | The shapes range to remove. |
+| shapes | [Shape[]](/psd/python-net/aspose.psd/shape/) | The shapes range to remove. |
 
 ### Method: transform(transform) {#transform_transform_7}
 
@@ -166,5 +166,5 @@ Applies the specified transformation to the shape.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| transform | [Matrix](/psd/python-net/aspose.psd/matrix) | The transformation to apply. |
+| transform | [Matrix](/psd/python-net/aspose.psd/matrix/) | The transformation to apply. |
 

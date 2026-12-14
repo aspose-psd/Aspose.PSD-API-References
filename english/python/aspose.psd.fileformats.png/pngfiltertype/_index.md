@@ -11,7 +11,7 @@ The png filter type.
 
 **Full Name:** aspose.psd.fileformats.png.PngFilterType
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Members**
 | **Member name** | **Description** |

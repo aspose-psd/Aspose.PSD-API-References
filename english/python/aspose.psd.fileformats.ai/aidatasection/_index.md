@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.ai/aidatasection/
 
 **Inheritance:** DisposableObject
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |

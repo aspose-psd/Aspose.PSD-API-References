@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/colormapextensions/
 
 **Full Name:** aspose.psd.extensions.ColorMapExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -33,7 +33,7 @@ url: /python-net/aspose.psd.extensions/colormapextensions/
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_map | [ColorMap](/psd/python-net/aspose.psd/colormap) |  |
+| color_map | [ColorMap](/psd/python-net/aspose.psd/colormap/) |  |
 
 **Returns**
 
@@ -55,7 +55,7 @@ url: /python-net/aspose.psd.extensions/colormapextensions/
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_maps | [ColorMap[]](/psd/python-net/aspose.psd/colormap) |  |
+| color_maps | [ColorMap[]](/psd/python-net/aspose.psd/colormap/) |  |
 
 **Returns**
 

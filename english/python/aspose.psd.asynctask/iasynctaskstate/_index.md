@@ -11,13 +11,13 @@ url: /python-net/aspose.psd.asynctask/iasynctaskstate/
 
 **Full Name:** aspose.psd.asynctask.IAsyncTaskState
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
 | is_canceled | bool | r | Gets a value indicating whether the asynchronous task is canceled. |
-| progress | [AsyncTaskProgress](/psd/python-net/aspose.psd.asynctask/asynctaskprogress) | r | Gets the progress of the asynchronous task. |
+| progress | [AsyncTaskProgress](/psd/python-net/aspose.psd.asynctask/asynctaskprogress/) | r | Gets the progress of the asynchronous task. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |

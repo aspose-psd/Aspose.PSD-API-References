@@ -1,7 +1,7 @@
 ---
 title: Region Class
 type: docs
-weight: 3860
+weight: 3980
 url: /python-net/aspose.psd/region/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/region/
 
 **Full Name:** aspose.psd.Region
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -90,7 +90,7 @@ Initializes a new [Region](/psd/python-net/aspose.psd/region/) with the specifie
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath) | A [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) that defines the new [Region](/psd/python-net/aspose.psd/region/). |
+| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | A [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) that defines the new [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Constructor: Region(rect) {#Region_rect_3}
 
@@ -105,7 +105,7 @@ Initializes a new [Region](/psd/python-net/aspose.psd/region/) from the specifie
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that defines the interior of the new [Region](/psd/python-net/aspose.psd/region/). |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that defines the interior of the new [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Constructor: Region(rect) {#Region_rect_4}
 
@@ -120,7 +120,7 @@ Initializes a new [Region](/psd/python-net/aspose.psd/region/) from the specifie
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that defines the interior of the new [Region](/psd/python-net/aspose.psd/region/). |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | A [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure that defines the interior of the new [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: complement(path) {#complement_path_1}
 
@@ -135,7 +135,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to contain the portion
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to complement this [Region](/psd/python-net/aspose.psd/region/). |
+| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to complement this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: complement(rect) {#complement_rect_2}
 
@@ -150,7 +150,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to contain the portion
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to complement this [Region](/psd/python-net/aspose.psd/region/). |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to complement this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: complement(rect) {#complement_rect_3}
 
@@ -165,7 +165,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to contain the portion
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to complement this [Region](/psd/python-net/aspose.psd/region/). |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to complement this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: complement(region) {#complement_region_4}
 
@@ -180,7 +180,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to contain the portion
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| region | [Region](/psd/python-net/aspose.psd/region) | The [Region](/psd/python-net/aspose.psd/region/) object to complement this [Region](/psd/python-net/aspose.psd/region/) object. |
+| region | [Region](/psd/python-net/aspose.psd/region/) | The [Region](/psd/python-net/aspose.psd/region/) object to complement this [Region](/psd/python-net/aspose.psd/region/) object. |
 
 ### Method: deep_clone() {#deep_clone__5}
 
@@ -195,7 +195,7 @@ Creates an exact deep copy of this [Region](/psd/python-net/aspose.psd/region/).
 
 | Type | Description |
 | :- | :- |
-| [Region](/psd/python-net/aspose.psd/region) | The [Region](/psd/python-net/aspose.psd/region/) that this method creates. |
+| [Region](/psd/python-net/aspose.psd/region/) | The [Region](/psd/python-net/aspose.psd/region/) that this method creates. |
 
 
 ### Method: exclude(path) {#exclude_path_6}
@@ -211,7 +211,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to contain only the po
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to exclude from this [Region](/psd/python-net/aspose.psd/region/). |
+| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to exclude from this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: exclude(rect) {#exclude_rect_7}
 
@@ -226,7 +226,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to contain only the po
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to exclude from this [Region](/psd/python-net/aspose.psd/region/). |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to exclude from this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: exclude(rect) {#exclude_rect_8}
 
@@ -241,7 +241,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to contain only the po
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to exclude from this [Region](/psd/python-net/aspose.psd/region/). |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to exclude from this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: exclude(region) {#exclude_region_9}
 
@@ -256,7 +256,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to contain only the po
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| region | [Region](/psd/python-net/aspose.psd/region) | The [Region](/psd/python-net/aspose.psd/region/) to exclude from this [Region](/psd/python-net/aspose.psd/region/). |
+| region | [Region](/psd/python-net/aspose.psd/region/) | The [Region](/psd/python-net/aspose.psd/region/) to exclude from this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: intersect(path) {#intersect_path_10}
 
@@ -271,7 +271,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to the intersection of
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to intersect with this [Region](/psd/python-net/aspose.psd/region/). |
+| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to intersect with this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: intersect(rect) {#intersect_rect_11}
 
@@ -286,7 +286,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to the intersection of
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to intersect with this [Region](/psd/python-net/aspose.psd/region/). |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to intersect with this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: intersect(rect) {#intersect_rect_12}
 
@@ -301,7 +301,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to the intersection of
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to intersect with this [Region](/psd/python-net/aspose.psd/region/). |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to intersect with this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: intersect(region) {#intersect_region_13}
 
@@ -316,7 +316,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to the intersection of
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| region | [Region](/psd/python-net/aspose.psd/region) | The [Region](/psd/python-net/aspose.psd/region/) to intersect with this [Region](/psd/python-net/aspose.psd/region/). |
+| region | [Region](/psd/python-net/aspose.psd/region/) | The [Region](/psd/python-net/aspose.psd/region/) to intersect with this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: is_empty(g) {#is_empty_g_14}
 
@@ -331,7 +331,7 @@ Tests whether this [Region](/psd/python-net/aspose.psd/region/) has an empty int
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| g | [Graphics](/psd/python-net/aspose.psd/graphics) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a drawing surface. |
+| g | [Graphics](/psd/python-net/aspose.psd/graphics/) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a drawing surface. |
 
 **Returns**
 
@@ -353,7 +353,7 @@ Tests whether this [Region](/psd/python-net/aspose.psd/region/) has an infinite 
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| g | [Graphics](/psd/python-net/aspose.psd/graphics) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a drawing surface. |
+| g | [Graphics](/psd/python-net/aspose.psd/graphics/) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a drawing surface. |
 
 **Returns**
 
@@ -375,7 +375,7 @@ Tests whether the specified [PointF](/psd/python-net/aspose.psd/pointf/) structu
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | The [PointF](/psd/python-net/aspose.psd/pointf/) structure to test. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | The [PointF](/psd/python-net/aspose.psd/pointf/) structure to test. |
 
 **Returns**
 
@@ -397,7 +397,7 @@ Tests whether the specified [PointF](/psd/python-net/aspose.psd/pointf/) structu
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [Point](/psd/python-net/aspose.psd/point) | The [PointF](/psd/python-net/aspose.psd/pointf/) structure to test. |
+| point | [Point](/psd/python-net/aspose.psd/point/) | The [PointF](/psd/python-net/aspose.psd/pointf/) structure to test. |
 
 **Returns**
 
@@ -419,8 +419,8 @@ Tests whether the specified [PointF](/psd/python-net/aspose.psd/pointf/) structu
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [PointF](/psd/python-net/aspose.psd/pointf) | The [PointF](/psd/python-net/aspose.psd/pointf/) structure to test. |
-| g | [Graphics](/psd/python-net/aspose.psd/graphics) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
+| point | [PointF](/psd/python-net/aspose.psd/pointf/) | The [PointF](/psd/python-net/aspose.psd/pointf/) structure to test. |
+| g | [Graphics](/psd/python-net/aspose.psd/graphics/) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
 
 **Returns**
 
@@ -442,8 +442,8 @@ Tests whether the specified [PointF](/psd/python-net/aspose.psd/pointf/) structu
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| point | [Point](/psd/python-net/aspose.psd/point) | The [PointF](/psd/python-net/aspose.psd/pointf/) structure to test. |
-| g | [Graphics](/psd/python-net/aspose.psd/graphics) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
+| point | [Point](/psd/python-net/aspose.psd/point/) | The [PointF](/psd/python-net/aspose.psd/pointf/) structure to test. |
+| g | [Graphics](/psd/python-net/aspose.psd/graphics/) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
 
 **Returns**
 
@@ -465,7 +465,7 @@ Tests whether any portion of the specified [RectangleF](/psd/python-net/aspose.p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to test. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to test. |
 
 **Returns**
 
@@ -487,7 +487,7 @@ Tests whether any portion of the specified [RectangleF](/psd/python-net/aspose.p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to test. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to test. |
 
 **Returns**
 
@@ -509,8 +509,8 @@ Tests whether any portion of the specified [RectangleF](/psd/python-net/aspose.p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to test. |
-| g | [Graphics](/psd/python-net/aspose.psd/graphics) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to test. |
+| g | [Graphics](/psd/python-net/aspose.psd/graphics/) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
 
 **Returns**
 
@@ -532,8 +532,8 @@ Tests whether any portion of the specified [RectangleF](/psd/python-net/aspose.p
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to test. |
-| g | [Graphics](/psd/python-net/aspose.psd/graphics) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to test. |
+| g | [Graphics](/psd/python-net/aspose.psd/graphics/) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
 
 **Returns**
 
@@ -580,7 +580,7 @@ Tests whether the specified point is contained within this [Region](/psd/python-
 | :- | :- | :- |
 | x | float | The x-coordinate of the point to test. |
 | y | float | The y-coordinate of the point to test. |
-| g | [Graphics](/psd/python-net/aspose.psd/graphics) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
+| g | [Graphics](/psd/python-net/aspose.psd/graphics/) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
 
 **Returns**
 
@@ -604,7 +604,7 @@ Tests whether the specified point is contained within this [Region](/psd/python-
 | :- | :- | :- |
 | x | int | The x-coordinate of the point to test. |
 | y | int | The y-coordinate of the point to test. |
-| g | [Graphics](/psd/python-net/aspose.psd/graphics) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
+| g | [Graphics](/psd/python-net/aspose.psd/graphics/) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
 
 **Returns**
 
@@ -680,7 +680,7 @@ Tests whether any portion of the specified rectangle is contained within this [R
 | y | float | The y-coordinate of the upper-left corner of the rectangle to test. |
 | width | float | The width of the rectangle to test. |
 | height | float | The height of the rectangle to test. |
-| g | [Graphics](/psd/python-net/aspose.psd/graphics) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
+| g | [Graphics](/psd/python-net/aspose.psd/graphics/) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
 
 **Returns**
 
@@ -706,7 +706,7 @@ Tests whether any portion of the specified rectangle is contained within this [R
 | y | int | The y-coordinate of the upper-left corner of the rectangle to test. |
 | width | int | The width of the rectangle to test. |
 | height | int | The height of the rectangle to test. |
-| g | [Graphics](/psd/python-net/aspose.psd/graphics) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
+| g | [Graphics](/psd/python-net/aspose.psd/graphics/) | A [Graphics](/psd/python-net/aspose.psd/graphics/) that represents a graphics context. |
 
 **Returns**
 
@@ -728,7 +728,7 @@ Transforms this [Region](/psd/python-net/aspose.psd/region/) by the specified [M
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| matrix | [Matrix](/psd/python-net/aspose.psd/matrix) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to transform this [Region](/psd/python-net/aspose.psd/region/). |
+| matrix | [Matrix](/psd/python-net/aspose.psd/matrix/) | The [Matrix](/psd/python-net/aspose.psd/matrix/) by which to transform this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: translate(dx, dy) {#translate_dx_dy_32}
 
@@ -775,7 +775,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to the union of itself
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to unite with this [Region](/psd/python-net/aspose.psd/region/). |
+| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to unite with this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: union(rect) {#union_rect_35}
 
@@ -790,7 +790,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to the union of itself
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to unite with this [Region](/psd/python-net/aspose.psd/region/). |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to unite with this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: union(rect) {#union_rect_36}
 
@@ -805,7 +805,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to the union of itself
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to unite with this [Region](/psd/python-net/aspose.psd/region/). |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to unite with this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: union(region) {#union_region_37}
 
@@ -820,7 +820,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to the union of itself
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| region | [Region](/psd/python-net/aspose.psd/region) | The [Region](/psd/python-net/aspose.psd/region/) to unite with this [Region](/psd/python-net/aspose.psd/region/). |
+| region | [Region](/psd/python-net/aspose.psd/region/) | The [Region](/psd/python-net/aspose.psd/region/) to unite with this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: xor(path) {#xor_path_38}
 
@@ -835,7 +835,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to the union minus the
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to xor with this [Region](/psd/python-net/aspose.psd/region/). |
+| path | [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) | The [GraphicsPath](/psd/python-net/aspose.psd/graphicspath/) to xor with this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: xor(rect) {#xor_rect_39}
 
@@ -850,7 +850,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to the union minus the
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to xor with this [Region](/psd/python-net/aspose.psd/region/). |
+| rect | [RectangleF](/psd/python-net/aspose.psd/rectanglef/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to xor with this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: xor(rect) {#xor_rect_40}
 
@@ -865,7 +865,7 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to the union minus the
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to xor with this [Region](/psd/python-net/aspose.psd/region/). |
+| rect | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The [RectangleF](/psd/python-net/aspose.psd/rectanglef/) structure to xor with this [Region](/psd/python-net/aspose.psd/region/). |
 
 ### Method: xor(region) {#xor_region_41}
 
@@ -880,5 +880,5 @@ Updates this [Region](/psd/python-net/aspose.psd/region/) to the union minus the
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| region | [Region](/psd/python-net/aspose.psd/region) | The [Region](/psd/python-net/aspose.psd/region/) to xor with this [Region](/psd/python-net/aspose.psd/region/). |
+| region | [Region](/psd/python-net/aspose.psd/region/) | The [Region](/psd/python-net/aspose.psd/region/) to xor with this [Region](/psd/python-net/aspose.psd/region/). |
 

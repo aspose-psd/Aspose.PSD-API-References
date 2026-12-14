@@ -1,7 +1,7 @@
 ---
 title: IImageDescriptor Class
 type: docs
-weight: 1770
+weight: 1840
 url: /python-net/aspose.psd/iimagedescriptor/
 ---
 
@@ -11,11 +11,11 @@ url: /python-net/aspose.psd/iimagedescriptor/
 
 **Full Name:** aspose.psd.IImageDescriptor
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| supported_format | [FileFormat](/psd/python-net/aspose.psd/fileformat) | r | Gets the supported format. |
+| supported_format | [FileFormat](/psd/python-net/aspose.psd/fileformat/) | r | Gets the supported format. |
 
 

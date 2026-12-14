@@ -1,7 +1,7 @@
 ---
 title: IPartialPixelLoader Class
 type: docs
-weight: 1920
+weight: 1990
 url: /python-net/aspose.psd/ipartialpixelloader/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/ipartialpixelloader/
 
 **Full Name:** aspose.psd.IPartialPixelLoader
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,8 +32,8 @@ Processes the loaded pixels.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| pixels_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle) | The pixels rectangle. |
-| pixels | [Color[]](/psd/python-net/aspose.psd/color) | The pixels. |
-| start | [Point](/psd/python-net/aspose.psd/point) | The start pixels point. If not equal to (left,top) meaning that it is not full rectangle we have. |
-| end | [Point](/psd/python-net/aspose.psd/point) | The end pixels point. If not equal to (right,bottom) meaning that it is not full rectangle we have. |
+| pixels_rectangle | [Rectangle](/psd/python-net/aspose.psd/rectangle/) | The pixels rectangle. |
+| pixels | [Color[]](/psd/python-net/aspose.psd/color/) | The pixels. |
+| start | [Point](/psd/python-net/aspose.psd/point/) | The start pixels point. If not equal to (left,top) meaning that it is not full rectangle we have. |
+| end | [Point](/psd/python-net/aspose.psd/point/) | The end pixels point. If not equal to (right,bottom) meaning that it is not full rectangle we have. |
 

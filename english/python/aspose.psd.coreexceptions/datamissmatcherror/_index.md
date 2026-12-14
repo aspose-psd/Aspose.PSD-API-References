@@ -1,7 +1,7 @@
 ---
 title: DataMissmatchError Class
 type: docs
-weight: 30
+weight: 40
 url: /python-net/aspose.psd.coreexceptions/datamissmatcherror/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.coreexceptions/datamissmatcherror/
 
 **Full Name:** aspose.psd.coreexceptions.DataMissmatchError
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

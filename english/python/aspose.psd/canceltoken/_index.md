@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/canceltoken/
 
 **Full Name:** aspose.psd.CancelToken
 
-**Aspose.PSD Version:** 26.11.0
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

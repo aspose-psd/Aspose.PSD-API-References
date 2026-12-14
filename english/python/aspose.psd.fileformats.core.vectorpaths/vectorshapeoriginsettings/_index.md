@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/vectorshapeoriginsettin
 
 **Full Name:** aspose.psd.fileformats.core.vectorpaths.VectorShapeOriginSettings
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -30,13 +30,13 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/vectorshapeoriginsettin
 | is_shape_invalidated | bool | r/w | Gets or sets a value indicating whether shape is invalidated. |
 | is_shape_invalidated_present | bool | r | Gets a value indicating whether this instance has a shape invalidated property set. |
 | is_transform_present | bool | r | Gets a value indicating whether this instance has the transform property. |
-| origin_box_corners | double | r/w | Gets or sets the origin box corners. |
+| origin_box_corners | float[] | r/w | Gets or sets the origin box corners. |
 | origin_index | int | r/w | Gets or sets the origin shape index. |
-| origin_radii_rectangle | [VectorShapeRadiiRectangle](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorshaperadiirectangle) | r/w | Gets or sets the origin radii rectangle. |
-| origin_resolution | double | r/w | Gets or sets the origin resolution. |
-| origin_shape_box | [VectorShapeBoundingBox](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorshapeboundingbox) | r/w | Gets or sets the origin shape bounding box. |
+| origin_radii_rectangle | [VectorShapeRadiiRectangle](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorshaperadiirectangle/) | r/w | Gets or sets the origin radii rectangle. |
+| origin_resolution | float | r/w | Gets or sets the origin resolution. |
+| origin_shape_box | [VectorShapeBoundingBox](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorshapeboundingbox/) | r/w | Gets or sets the origin shape bounding box. |
 | origin_type | int | r/w | Gets or sets the type of the origin. |
-| transform | [VectorShapeTransform](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorshapetransform) | r/w | Gets or sets the transformation matrix. |
+| transform | [VectorShapeTransform](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorshapetransform/) | r/w | Gets or sets the transformation matrix. |
 
 
 ### Constructor: VectorShapeOriginSettings() {#VectorShapeOriginSettings__1}

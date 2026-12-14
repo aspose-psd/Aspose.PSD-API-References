@@ -1,7 +1,7 @@
 ---
 title: ColorBlend Class
 type: docs
-weight: 680
+weight: 740
 url: /python-net/aspose.psd/colorblend/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/colorblend/
 
 **Full Name:** aspose.psd.ColorBlend
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -21,8 +21,8 @@ url: /python-net/aspose.psd/colorblend/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| colors | [Color[]](/psd/python-net/aspose.psd/color) | r/w | Gets or sets an array of colors that represents the colors to use at corresponding positions along a gradient. |
-| positions | float | r/w | Gets or sets the positions along a gradient line. |
+| colors | [Color[]](/psd/python-net/aspose.psd/color/) | r/w | Gets or sets an array of colors that represents the colors to use at corresponding positions along a gradient. |
+| positions | float[] | r/w | Gets or sets the positions along a gradient line. |
 
 
 ### Constructor: ColorBlend() {#ColorBlend__1}

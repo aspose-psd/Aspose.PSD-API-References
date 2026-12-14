@@ -1,7 +1,7 @@
 ---
 title: ColorMatrix Class
 type: docs
-weight: 760
+weight: 820
 url: /python-net/aspose.psd/colormatrix/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/colormatrix/
 
 **Full Name:** aspose.psd.ColorMatrix
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -77,7 +77,7 @@ Initializes a new instance of the [ColorMatrix](/psd/python-net/aspose.psd/color
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| new_color_matrix | float[] | The values of the elements for the new [ColorMatrix](/psd/python-net/aspose.psd/colormatrix/). |
+| new_color_matrix | System.Single[] | The values of the elements for the new [ColorMatrix](/psd/python-net/aspose.psd/colormatrix/). |
 
 ### Method: get_matrix() {#get_matrix__1}
 
@@ -92,6 +92,6 @@ Gets the matrix values.
 
 | Type | Description |
 | :- | :- |
-| float[] | The matrix values array. |
+| System.Single[] | The matrix values array. |
 
 

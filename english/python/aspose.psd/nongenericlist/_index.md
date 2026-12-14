@@ -1,7 +1,7 @@
 ---
 title: NonGenericList Class
 type: docs
-weight: 3110
+weight: 3220
 url: /python-net/aspose.psd/nongenericlist/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/nongenericlist/
 
 **Full Name:** aspose.psd.NonGenericList
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |

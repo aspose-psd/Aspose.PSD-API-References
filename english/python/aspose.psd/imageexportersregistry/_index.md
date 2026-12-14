@@ -1,7 +1,7 @@
 ---
 title: ImageExportersRegistry Class
 type: docs
-weight: 2220
+weight: 2300
 url: /python-net/aspose.psd/imageexportersregistry/
 ---
 
@@ -11,13 +11,13 @@ url: /python-net/aspose.psd/imageexportersregistry/
 
 **Full Name:** aspose.psd.ImageExportersRegistry
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| registered_exporter_descriptors [static] | [IImageExporterDescriptor[]](/psd/python-net/aspose.psd/iimageexporterdescriptor) | r | Gets the registered exporter descriptors. |
-| registered_formats [static] | [FileFormat](/psd/python-net/aspose.psd/fileformat) | r | Gets the registered export formats. |
+| registered_exporter_descriptors [static] | [IImageExporterDescriptor[]](/psd/python-net/aspose.psd/iimageexporterdescriptor/) | r | Gets the registered exporter descriptors. |
+| registered_formats [static] | [FileFormat](/psd/python-net/aspose.psd/fileformat/) | r | Gets the registered export formats. |
 ## **Methods**
 | **Name** | **Description** |
 | :- | :- |
@@ -41,14 +41,14 @@ Creates the first found exporter suitable for the specified save options and ima
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) | The image to export. |
-| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The save options to use for export. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | The image to export. |
+| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The save options to use for export. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [IImageExporter](/psd/python-net/aspose.psd/iimageexporter) | The exporter which supports the specified image and save options or null if no such exporter is found. |
+| [IImageExporter](/psd/python-net/aspose.psd/iimageexporter/) | The exporter which supports the specified image and save options or null if no such exporter is found. |
 
 
 ### Method: get_first_supported_descriptor(image, options)  [static] {#get_first_supported_descriptor_image_options_2}
@@ -64,14 +64,14 @@ Gets the fist found supported descriptor suitable for the specified save options
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image | [Image](/psd/python-net/aspose.psd/image) | The image to export. |
-| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The options. |
+| image | [Image](/psd/python-net/aspose.psd/image/) | The image to export. |
+| options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The options. |
 
 **Returns**
 
 | Type | Description |
 | :- | :- |
-| [IImageExporterDescriptor](/psd/python-net/aspose.psd/iimageexporterdescriptor) | The exporter descriptor which supports the specified image and save options or null if no such descriptor is found. |
+| [IImageExporterDescriptor](/psd/python-net/aspose.psd/iimageexporterdescriptor/) | The exporter descriptor which supports the specified image and save options or null if no such descriptor is found. |
 
 
 ### Method: register(image_exporter_descriptor)  [static] {#register_image_exporter_descriptor_3}
@@ -87,7 +87,7 @@ Registers the specified image exporter descriptor.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| image_exporter_descriptor | [IImageExporterDescriptor](/psd/python-net/aspose.psd/iimageexporterdescriptor) | The image exporter descriptor. |
+| image_exporter_descriptor | [IImageExporterDescriptor](/psd/python-net/aspose.psd/iimageexporterdescriptor/) | The image exporter descriptor. |
 
 ### Method: register_exporter(exporter_descriptor)  [static] {#register_exporter_exporter_descriptor_4}
 
@@ -102,7 +102,7 @@ Registers the exporter.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| exporter_descriptor | [IImageExporterDescriptor](/psd/python-net/aspose.psd/iimageexporterdescriptor) | The exporter descriptor to register. |
+| exporter_descriptor | [IImageExporterDescriptor](/psd/python-net/aspose.psd/iimageexporterdescriptor/) | The exporter descriptor to register. |
 
 ### Method: unregister_exporter(exporter_descriptor)  [static] {#unregister_exporter_exporter_descriptor_5}
 
@@ -117,5 +117,5 @@ Unregisters the exporter.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| exporter_descriptor | [IImageExporterDescriptor](/psd/python-net/aspose.psd/iimageexporterdescriptor) | The exporter descriptor to unregister. |
+| exporter_descriptor | [IImageExporterDescriptor](/psd/python-net/aspose.psd/iimageexporterdescriptor/) | The exporter descriptor to unregister. |
 

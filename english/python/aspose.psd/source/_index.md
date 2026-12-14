@@ -1,7 +1,7 @@
 ---
 title: Source Class
 type: docs
-weight: 4200
+weight: 4330
 url: /python-net/aspose.psd/source/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/source/
 
 **Full Name:** aspose.psd.Source
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,6 +32,6 @@ Gets the stream container.
 
 | Type | Description |
 | :- | :- |
-| [StreamContainer](/psd/python-net/aspose.psd/streamcontainer) | the stream container. |
+| [StreamContainer](/psd/python-net/aspose.psd/streamcontainer/) | the stream container. |
 
 

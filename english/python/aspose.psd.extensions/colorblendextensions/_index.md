@@ -11,7 +11,7 @@ url: /python-net/aspose.psd.extensions/colorblendextensions/
 
 **Full Name:** aspose.psd.extensions.ColorBlendExtensions
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,7 +32,7 @@ url: /python-net/aspose.psd.extensions/colorblendextensions/
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color_blend | [ColorBlend](/psd/python-net/aspose.psd/colorblend) |  |
+| color_blend | [ColorBlend](/psd/python-net/aspose.psd/colorblend/) |  |
 
 **Returns**
 

@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/pathfillrulerecord/
 
 **Inheritance:** VectorPathRecord
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
@@ -23,7 +23,7 @@ url: /python-net/aspose.psd.fileformats.core.vectorpaths/pathfillrulerecord/
 ## **Properties**
 | **Name** | **Type** | **Access** | **Description** |
 | :- | :- | :- | :- |
-| type | [VectorPathType](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorpathtype) | r | Gets the type. |
+| type | [VectorPathType](/psd/python-net/aspose.psd.fileformats.core.vectorpaths/vectorpathtype/) | r | Gets the type. |
 
 
 ### Constructor: PathFillRuleRecord() {#PathFillRuleRecord__1}
@@ -48,5 +48,5 @@ Initializes a new instance of the [PathFillRuleRecord](/psd/python-net/aspose.ps
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | byte | The record data. |
+| data | System.Byte | The record data. |
 

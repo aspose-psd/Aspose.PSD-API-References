@@ -1,7 +1,7 @@
 ---
 title: IImageCreator Class
 type: docs
-weight: 1750
+weight: 1820
 url: /python-net/aspose.psd/iimagecreator/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.psd/iimagecreator/
 
 **Full Name:** aspose.psd.IImageCreator
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Methods**
 | **Name** | **Description** |
@@ -32,8 +32,8 @@ Creates a new image instance with <paramref name="imageOptions" />.
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer) | The stream container to create image data in. |
-| image_options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase) | The image options. |
+| stream_container | [StreamContainer](/psd/python-net/aspose.psd/streamcontainer/) | The stream container to create image data in. |
+| image_options | [ImageOptionsBase](/psd/python-net/aspose.psd/imageoptionsbase/) | The image options. |
 | width | int | width of new image |
 | height | int | height of new image |
 
@@ -41,6 +41,6 @@ Creates a new image instance with <paramref name="imageOptions" />.
 
 | Type | Description |
 | :- | :- |
-| [Image](/psd/python-net/aspose.psd/image) | A new image instance. |
+| [Image](/psd/python-net/aspose.psd/image/) | A new image instance. |
 
 

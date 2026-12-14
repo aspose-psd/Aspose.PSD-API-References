@@ -1,7 +1,7 @@
 ---
 title: ImageSaveException Class
 type: docs
-weight: 100
+weight: 110
 url: /python-net/aspose.psd.coreexceptions/imagesaveexception/
 ---
 
@@ -13,7 +13,7 @@ url: /python-net/aspose.psd.coreexceptions/imagesaveexception/
 
 **Inheritance:** ImageException
 
-**Aspose.PSD Version:** 26.11
+**Aspose.PSD Version:** 26.12.0
 
 ## **Constructors**
 | **Name** | **Description** |
