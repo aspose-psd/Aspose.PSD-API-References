@@ -3,7 +3,7 @@ title: ColorTranslator
 second_title: Aspose.PSD for Java API Reference
 description: Translates colors to and from GDI Color structures.
 type: docs
-weight: 30
+weight: 31
 url: /java/com.aspose.psd/colortranslator/
 ---
 

@@ -3,7 +3,7 @@ title: Graphics
 second_title: Aspose.PSD for Java API Reference
 description: Represents the graphics according to the graphics engine used in the current assembly.
 type: docs
-weight: 49
+weight: 50
 url: /java/com.aspose.psd/graphics/
 ---
 

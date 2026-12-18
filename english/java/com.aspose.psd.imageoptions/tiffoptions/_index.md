@@ -44,6 +44,7 @@ The tiff file format options. Note that width and height tags will get overwritt
 | [getBufferSizeHint()](#getBufferSizeHint--) | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
 | [getByteOrder()](#getByteOrder--) | Gets or sets a value indicating the tiff byte order. |
 | [getCache_internalized(int tag)](#getCache-internalized-int-) | Gets the cache. |
+| [getCancelToken()](#getCancelToken--) | Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. |
 | [getClass()](#getClass--) |  |
 | [getColorMap()](#getColorMap--) | Gets or sets the color map. |
 | [getCompressedQuality()](#getCompressedQuality--) | Gets compressed image quality. |
@@ -133,6 +134,7 @@ The tiff file format options. Note that width and height tags will get overwritt
 | [setBitsPerSample(int[] value)](#setBitsPerSample-int---) | Sets the bits per sample. |
 | [setBufferSizeHint(int value)](#setBufferSizeHint-int-) | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
 | [setByteOrder(int value)](#setByteOrder-int-) | Gets or sets a value indicating the tiff byte order. |
+| [setCancelToken(CancelToken value)](#setCancelToken-com.aspose.psd.CancelToken-) | Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. |
 | [setColorMap(int[] value)](#setColorMap-int---) | Gets or sets the color map. |
 | [setCompressedQuality(int value)](#setCompressedQuality-int-) | Sets compressed image quality. |
 | [setCompression(int value)](#setCompression-int-) | Sets the compression. |
@@ -432,6 +434,16 @@ Gets the cache.
 
 **Returns:**
 long[] - The tag value.
+### getCancelToken() {#getCancelToken--}
+```
+public final CancelToken getCancelToken()
+```
+
+
+Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. This token is not serialized.
+
+**Returns:**
+[CancelToken](../../com.aspose.psd/canceltoken)
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -1383,6 +1395,19 @@ Gets or sets a value indicating the tiff byte order.
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int |  |
+
+### setCancelToken(CancelToken value) {#setCancelToken-com.aspose.psd.CancelToken-}
+```
+public final void setCancelToken(CancelToken value)
+```
+
+
+Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. This token is not serialized.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [CancelToken](../../com.aspose.psd/canceltoken) |  |
 
 ### setColorMap(int[] value) {#setColorMap-int---}
 ```

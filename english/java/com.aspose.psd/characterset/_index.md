@@ -3,7 +3,7 @@ title: CharacterSet
 second_title: Aspose.PSD for Java API Reference
 description: Represents the character set used.
 type: docs
-weight: 16
+weight: 17
 url: /java/com.aspose.psd/characterset/
 ---
 

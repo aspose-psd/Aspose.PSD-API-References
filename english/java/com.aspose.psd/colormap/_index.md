@@ -3,7 +3,7 @@ title: ColorMap
 second_title: Aspose.PSD for Java API Reference
 description: Defines a map for converting colors.
 type: docs
-weight: 24
+weight: 25
 url: /java/com.aspose.psd/colormap/
 ---
 

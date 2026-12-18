@@ -3,7 +3,7 @@ title: InterpolationMode
 second_title: Aspose.PSD for Java API Reference
 description: The com.aspose.psd.InterpolationMode enumeration specifies the algorithm that is used when images are scaled or rotated.
 type: docs
-weight: 63
+weight: 64
 url: /java/com.aspose.psd/interpolationmode/
 ---
 

@@ -3,7 +3,7 @@ title: ImageAttributes
 second_title: Aspose.PSD for Java API Reference
 description: An com.aspose.psd.ImageAttributes object contains information about how bitmap and metafile colors are manipulated during rendering.
 type: docs
-weight: 55
+weight: 56
 url: /java/com.aspose.psd/imageattributes/
 ---
 

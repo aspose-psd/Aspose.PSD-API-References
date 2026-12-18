@@ -3,7 +3,7 @@ title: GraphicsUnit
 second_title: Aspose.PSD for Java API Reference
 description: Specifies the unit of measure for the given data.
 type: docs
-weight: 51
+weight: 52
 url: /java/com.aspose.psd/graphicsunit/
 ---
 

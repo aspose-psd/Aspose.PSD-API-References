@@ -3,7 +3,7 @@ title: FontSettings
 second_title: Aspose.PSD for Java API Reference
 description: General imaging vector formats renderer font settings.
 type: docs
-weight: 47
+weight: 48
 url: /java/com.aspose.psd/fontsettings/
 ---
 

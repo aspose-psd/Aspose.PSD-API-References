@@ -3,7 +3,7 @@ title: DitheringMethods
 second_title: Aspose.PSD for Java API Reference
 description: The dithering methods used to control color conversion.
 type: docs
-weight: 41
+weight: 42
 url: /java/com.aspose.psd/ditheringmethods/
 ---
 

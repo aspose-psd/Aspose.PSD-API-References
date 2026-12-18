@@ -3,7 +3,7 @@ title: OperationInterruptedException
 second_title: Aspose.PSD for Java API Reference
 description: Occurs when an operation is interrupted.
 type: docs
-weight: 20
+weight: 21
 url: /java/com.aspose.psd.coreexceptions/operationinterruptedexception/
 ---
 

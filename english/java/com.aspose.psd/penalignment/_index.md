@@ -3,7 +3,7 @@ title: PenAlignment
 second_title: Aspose.PSD for Java API Reference
 description: Specifies the alignment of a Pen object in relation to the theoretical zero-width line.
 type: docs
-weight: 78
+weight: 79
 url: /java/com.aspose.psd/penalignment/
 ---
 

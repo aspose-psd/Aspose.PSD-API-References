@@ -3,7 +3,7 @@ title: NonGenericList
 second_title: Aspose.PSD for Java API Reference
 description: Non generic list of objects
 type: docs
-weight: 73
+weight: 74
 url: /java/com.aspose.psd/nongenericlist/
 ---
 

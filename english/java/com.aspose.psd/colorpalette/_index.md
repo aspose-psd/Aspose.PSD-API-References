@@ -3,7 +3,7 @@ title: ColorPalette
 second_title: Aspose.PSD for Java API Reference
 description: Defines an array of colors that make up a color palette.
 type: docs
-weight: 27
+weight: 28
 url: /java/com.aspose.psd/colorpalette/
 ---
 

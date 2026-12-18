@@ -3,7 +3,7 @@ title: HotkeyPrefix
 second_title: Aspose.PSD for Java API Reference
 description: Specifies the type of display for hot-key prefixes that relate to text.
 type: docs
-weight: 53
+weight: 54
 url: /java/com.aspose.psd/hotkeyprefix/
 ---
 

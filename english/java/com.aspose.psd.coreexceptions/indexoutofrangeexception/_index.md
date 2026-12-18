@@ -3,7 +3,7 @@ title: IndexOutOFRangeException
 second_title: Aspose.PSD for Java API Reference
 description: The compressor exception.
 type: docs
-weight: 17
+weight: 18
 url: /java/com.aspose.psd.coreexceptions/indexoutofrangeexception/
 ---
 

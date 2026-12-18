@@ -3,7 +3,7 @@ title: ColorMatrixFlag
 second_title: Aspose.PSD for Java API Reference
 description: Specifies the types of images and colors that will be affected by the color and grayscale adjustment settings of an ImageAttributes.
 type: docs
-weight: 26
+weight: 27
 url: /java/com.aspose.psd/colormatrixflag/
 ---
 

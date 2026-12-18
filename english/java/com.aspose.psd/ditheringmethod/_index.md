@@ -3,7 +3,7 @@ title: DitheringMethod
 second_title: Aspose.PSD for Java API Reference
 description: Dithering method.
 type: docs
-weight: 40
+weight: 41
 url: /java/com.aspose.psd/ditheringmethod/
 ---
 

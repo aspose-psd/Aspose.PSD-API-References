@@ -3,7 +3,7 @@ title: ColorAdjustType
 second_title: Aspose.PSD for Java API Reference
 description: Specifies which objects use color adjustment information.
 type: docs
-weight: 20
+weight: 21
 url: /java/com.aspose.psd/coloradjusttype/
 ---
 

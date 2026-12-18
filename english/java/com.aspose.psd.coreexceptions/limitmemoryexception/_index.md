@@ -3,7 +3,7 @@ title: LimitMemoryException
 second_title: Aspose.PSD for Java API Reference
 description: The limit memory exception.
 type: docs
-weight: 18
+weight: 19
 url: /java/com.aspose.psd.coreexceptions/limitmemoryexception/
 ---
 

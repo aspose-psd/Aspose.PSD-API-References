@@ -3,7 +3,7 @@ title: ImageExportersRegistry
 second_title: Aspose.PSD for Java API Reference
 description: Represents the image exporters registry.
 type: docs
-weight: 57
+weight: 58
 url: /java/com.aspose.psd/imageexportersregistry/
 ---
 

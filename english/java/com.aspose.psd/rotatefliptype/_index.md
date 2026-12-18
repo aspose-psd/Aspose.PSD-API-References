@@ -3,7 +3,7 @@ title: RotateFlipType
 second_title: Aspose.PSD for Java API Reference
 description: 
 type: docs
-weight: 94
+weight: 95
 url: /java/com.aspose.psd/rotatefliptype/
 ---
 

@@ -15,6 +15,7 @@ The package contains exceptions thrown by any of the core Imaging components.
 
 | Class | Description |
 | --- | --- |
+| [CancelRequestedException](../com.aspose.psd.coreexceptions/cancelrequestedexception) | Occurs when a cancellation requested using CancelToken |
 | [CompressorException](../com.aspose.psd.coreexceptions/compressorexception) | The compressor exception. |
 | [DataMissmatchError](../com.aspose.psd.coreexceptions/datamissmatcherror) | Data mismatch exception class |
 | [FrameworkException](../com.aspose.psd.coreexceptions/frameworkexception) | The imaging framework exception. |

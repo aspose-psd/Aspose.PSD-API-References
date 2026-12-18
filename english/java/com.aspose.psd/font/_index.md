@@ -3,7 +3,7 @@ title: Font
 second_title: Aspose.PSD for Java API Reference
 description: Defines a particular format for text including font face size and style attributes.
 type: docs
-weight: 46
+weight: 47
 url: /java/com.aspose.psd/font/
 ---
 
