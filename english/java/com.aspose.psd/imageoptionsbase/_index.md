@@ -3,7 +3,7 @@ title: ImageOptionsBase
 second_title: Aspose.PSD for Java API Reference
 description: The image base options.
 type: docs
-weight: 60
+weight: 61
 url: /java/com.aspose.psd/imageoptionsbase/
 ---
 
@@ -28,6 +28,7 @@ The image base options.
 | [dispose()](#dispose--) | Disposes the current instance. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getBufferSizeHint()](#getBufferSizeHint--) | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [getCancelToken()](#getCancelToken--) | Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. |
 | [getClass()](#getClass--) |  |
 | [getDefaultReplacementFont()](#getDefaultReplacementFont--) | Gets or sets the default replacement font (font that will be used to draw text when exporting to raster, if existing layer font in PSD file is not presented in system). |
 | [getDisposed()](#getDisposed--) | Gets a value indicating whether this instance is disposed. |
@@ -44,6 +45,7 @@ The image base options.
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [setBufferSizeHint(int value)](#setBufferSizeHint-int-) | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [setCancelToken(CancelToken value)](#setCancelToken-com.aspose.psd.CancelToken-) | Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. |
 | [setDefaultReplacementFont(String value)](#setDefaultReplacementFont-java.lang.String-) | Gets or sets the default replacement font (font that will be used to draw text when exporting to raster, if existing layer font in PSD file is not presented in system). |
 | [setFullFrame(boolean value)](#setFullFrame-boolean-) | Sets a value indicating whether [full frame]. |
 | [setIgnoreAfterCreate_internalized(boolean value)](#setIgnoreAfterCreate-internalized-boolean-) | Gets or sets a value indicating whether ignore after create event. |
@@ -131,6 +133,16 @@ Value: The buffer size hint, in megabytes. Non-positive value means no memory li
 
 **Returns:**
 int
+### getCancelToken() {#getCancelToken--}
+```
+public final CancelToken getCancelToken()
+```
+
+
+Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. This token is not serialized.
+
+**Returns:**
+[CancelToken](../../com.aspose.psd/canceltoken)
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -303,6 +315,19 @@ Value: The buffer size hint, in megabytes. Non-positive value means no memory li
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int |  |
+
+### setCancelToken(CancelToken value) {#setCancelToken-com.aspose.psd.CancelToken-}
+```
+public final void setCancelToken(CancelToken value)
+```
+
+
+Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. This token is not serialized.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [CancelToken](../../com.aspose.psd/canceltoken) |  |
 
 ### setDefaultReplacementFont(String value) {#setDefaultReplacementFont-java.lang.String-}
 ```

@@ -3,7 +3,7 @@ title: CompositeException
 second_title: Aspose.PSD for Java API Reference
 description: The composite exception
 type: docs
-weight: 31
+weight: 32
 url: /java/com.aspose.psd/compositeexception/
 ---
 

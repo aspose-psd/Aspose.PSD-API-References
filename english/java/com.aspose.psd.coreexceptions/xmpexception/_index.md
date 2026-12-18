@@ -3,7 +3,7 @@ title: XmpException
 second_title: Aspose.PSD for Java API Reference
 description: The exception that is thrown when XMP has invalid structure.
 type: docs
-weight: 23
+weight: 24
 url: /java/com.aspose.psd.coreexceptions/xmpexception/
 ---
 

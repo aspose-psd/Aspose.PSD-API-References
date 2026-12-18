@@ -3,7 +3,7 @@ title: ColorMatrix
 second_title: Aspose.PSD for Java API Reference
 description: Defines a 5 x 5 matrix that contains the coordinates for the RGBA space.
 type: docs
-weight: 25
+weight: 26
 url: /java/com.aspose.psd/colormatrix/
 ---
 

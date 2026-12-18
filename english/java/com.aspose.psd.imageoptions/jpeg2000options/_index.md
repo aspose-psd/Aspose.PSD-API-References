@@ -31,6 +31,7 @@ The Jpeg2000 file format options.
 | [dispose()](#dispose--) | Disposes the current instance. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getBufferSizeHint()](#getBufferSizeHint--) | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [getCancelToken()](#getCancelToken--) | Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. |
 | [getClass()](#getClass--) |  |
 | [getCodec()](#getCodec--) | Gets or sets the JPEG2000 codec |
 | [getComments()](#getComments--) | Gets or sets the Jpeg comment markers. |
@@ -51,6 +52,7 @@ The Jpeg2000 file format options.
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [setBufferSizeHint(int value)](#setBufferSizeHint-int-) | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [setCancelToken(CancelToken value)](#setCancelToken-com.aspose.psd.CancelToken-) | Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. |
 | [setCodec(int value)](#setCodec-int-) | Gets or sets the JPEG2000 codec |
 | [setComments(String[] value)](#setComments-java.lang.String---) | Gets or sets the Jpeg comment markers. |
 | [setCompressionRatios(int[] value)](#setCompressionRatios-int---) | Gets or sets the Array of compression ratio. |
@@ -163,6 +165,16 @@ Value: The buffer size hint, in megabytes. Non-positive value means no memory li
 
 **Returns:**
 int
+### getCancelToken() {#getCancelToken--}
+```
+public final CancelToken getCancelToken()
+```
+
+
+Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. This token is not serialized.
+
+**Returns:**
+[CancelToken](../../com.aspose.psd/canceltoken)
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -373,6 +385,19 @@ Value: The buffer size hint, in megabytes. Non-positive value means no memory li
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int |  |
+
+### setCancelToken(CancelToken value) {#setCancelToken-com.aspose.psd.CancelToken-}
+```
+public final void setCancelToken(CancelToken value)
+```
+
+
+Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. This token is not serialized.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [CancelToken](../../com.aspose.psd/canceltoken) |  |
 
 ### setCodec(int value) {#setCodec-int-}
 ```

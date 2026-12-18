@@ -3,7 +3,7 @@ title: LinqWrapperException
 second_title: Aspose.PSD for Java API Reference
 description: LinqWrapper exceptions class.
 type: docs
-weight: 19
+weight: 20
 url: /java/com.aspose.psd.coreexceptions/linqwrapperexception/
 ---
 

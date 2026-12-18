@@ -3,7 +3,7 @@ title: Metered
 second_title: Aspose.PSD for Java API Reference
 description: Provides metered methods for integration
 type: docs
-weight: 71
+weight: 72
 url: /java/com.aspose.psd/metered/
 ---
 

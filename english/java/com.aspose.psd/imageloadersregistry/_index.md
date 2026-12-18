@@ -3,7 +3,7 @@ title: ImageLoadersRegistry
 second_title: Aspose.PSD for Java API Reference
 description: Represents the image loaders registry.
 type: docs
-weight: 59
+weight: 60
 url: /java/com.aspose.psd/imageloadersregistry/
 ---
 

@@ -3,7 +3,7 @@ title: ImageCreateException
 second_title: Aspose.PSD for Java API Reference
 description: The image create exception.
 type: docs
-weight: 13
+weight: 14
 url: /java/com.aspose.psd.coreexceptions/imagecreateexception/
 ---
 

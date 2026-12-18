@@ -3,7 +3,7 @@ title: HatchStyle
 second_title: Aspose.PSD for Java API Reference
 description: Specifies the different patterns available for HatchBrush objects.
 type: docs
-weight: 52
+weight: 53
 url: /java/com.aspose.psd/hatchstyle/
 ---
 

@@ -3,7 +3,7 @@ title: CmykColor
 second_title: Aspose.PSD for Java API Reference
 description: The CMYK color of pixel.
 type: docs
-weight: 17
+weight: 18
 url: /java/com.aspose.psd/cmykcolor/
 ---
 

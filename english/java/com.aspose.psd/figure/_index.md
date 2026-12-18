@@ -3,7 +3,7 @@ title: Figure
 second_title: Aspose.PSD for Java API Reference
 description: The figure.
 type: docs
-weight: 42
+weight: 43
 url: /java/com.aspose.psd/figure/
 ---
 

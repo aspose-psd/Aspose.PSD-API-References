@@ -3,7 +3,7 @@ title: CmykColorHelper
 second_title: Aspose.PSD for Java API Reference
 description: Helper methods to work with CMYK color presented as a signed 32-bit integer value.
 type: docs
-weight: 18
+weight: 19
 url: /java/com.aspose.psd/cmykcolorhelper/
 ---
 

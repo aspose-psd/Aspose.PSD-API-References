@@ -3,7 +3,7 @@ title: KnownColor
 second_title: Aspose.PSD for Java API Reference
 description: Specifies the known system colors.
 type: docs
-weight: 64
+weight: 65
 url: /java/com.aspose.psd/knowncolor/
 ---
 

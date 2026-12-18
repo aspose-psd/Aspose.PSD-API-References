@@ -34,6 +34,7 @@ the CMX exporter options.
 | [getBorderX()](#getBorderX--) | Gets or sets the border X. |
 | [getBorderY()](#getBorderY--) | Gets or sets the border Y. |
 | [getBufferSizeHint()](#getBufferSizeHint--) | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [getCancelToken()](#getCancelToken--) | Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. |
 | [getCenterDrawing()](#getCenterDrawing--) | Gets a value indicating whether center drawing. |
 | [getClass()](#getClass--) |  |
 | [getDefaultReplacementFont()](#getDefaultReplacementFont--) | Gets or sets the default replacement font (font that will be used to draw text when exporting to raster, if existing layer font in PSD file is not presented in system). |
@@ -61,6 +62,7 @@ the CMX exporter options.
 | [setBorderX(float value)](#setBorderX-float-) | Gets or sets the border X. |
 | [setBorderY(float value)](#setBorderY-float-) | Gets or sets the border Y. |
 | [setBufferSizeHint(int value)](#setBufferSizeHint-int-) | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [setCancelToken(CancelToken value)](#setCancelToken-com.aspose.psd.CancelToken-) | Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. |
 | [setCenterDrawing(boolean value)](#setCenterDrawing-boolean-) | Sets a value indicating whether center drawing. |
 | [setDefaultReplacementFont(String value)](#setDefaultReplacementFont-java.lang.String-) | Gets or sets the default replacement font (font that will be used to draw text when exporting to raster, if existing layer font in PSD file is not presented in system). |
 | [setDrawColor(Color value)](#setDrawColor-com.aspose.psd.Color-) | Sets a foreground color. |
@@ -207,6 +209,16 @@ Value: The buffer size hint, in megabytes. Non-positive value means no memory li
 
 **Returns:**
 int
+### getCancelToken() {#getCancelToken--}
+```
+public final CancelToken getCancelToken()
+```
+
+
+Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. This token is not serialized.
+
+**Returns:**
+[CancelToken](../../com.aspose.psd/canceltoken)
 ### getCenterDrawing() {#getCenterDrawing--}
 ```
 public boolean getCenterDrawing()
@@ -502,6 +514,19 @@ Value: The buffer size hint, in megabytes. Non-positive value means no memory li
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int |  |
+
+### setCancelToken(CancelToken value) {#setCancelToken-com.aspose.psd.CancelToken-}
+```
+public final void setCancelToken(CancelToken value)
+```
+
+
+Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. This token is not serialized.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [CancelToken](../../com.aspose.psd/canceltoken) |  |
 
 ### setCenterDrawing(boolean value) {#setCenterDrawing-boolean-}
 ```

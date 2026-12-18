@@ -3,7 +3,7 @@ title: DataMissmatchError
 second_title: Aspose.PSD for Java API Reference
 description: Data mismatch exception class
 type: docs
-weight: 11
+weight: 12
 url: /java/com.aspose.psd.coreexceptions/datamissmatcherror/
 ---
 

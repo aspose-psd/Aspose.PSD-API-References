@@ -3,7 +3,7 @@ title: DataStreamSupporter
 second_title: Aspose.PSD for Java API Reference
 description: The data stream container.
 type: docs
-weight: 38
+weight: 39
 url: /java/com.aspose.psd/datastreamsupporter/
 ---
 

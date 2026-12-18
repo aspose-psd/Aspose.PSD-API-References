@@ -3,7 +3,7 @@ title: FileFormat
 second_title: Aspose.PSD for Java API Reference
 description: One of supported PSD file formats.
 type: docs
-weight: 43
+weight: 44
 url: /java/com.aspose.psd/fileformat/
 ---
 

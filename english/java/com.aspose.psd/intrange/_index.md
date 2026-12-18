@@ -3,7 +3,7 @@ title: IntRange
 second_title: Aspose.PSD for Java API Reference
 description: Class for representing sequence of elements
 type: docs
-weight: 62
+weight: 63
 url: /java/com.aspose.psd/intrange/
 ---
 
