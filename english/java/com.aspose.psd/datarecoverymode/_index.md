@@ -3,7 +3,7 @@ title: DataRecoveryMode
 second_title: Aspose.PSD for Java API Reference
 description: The data recovery mode.
 type: docs
-weight: 37
+weight: 38
 url: /java/com.aspose.psd/datarecoverymode/
 ---
 

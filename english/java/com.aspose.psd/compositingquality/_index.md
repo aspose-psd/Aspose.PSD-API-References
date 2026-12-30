@@ -3,7 +3,7 @@ title: CompositingQuality
 second_title: Aspose.PSD for Java API Reference
 description: Specifies the quality level to use during compositing.
 type: docs
-weight: 32
+weight: 33
 url: /java/com.aspose.psd/compositingquality/
 ---
 

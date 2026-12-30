@@ -3,7 +3,7 @@ title: FileStreamContainer
 second_title: Aspose.PSD for Java API Reference
 description: Helper for file stream processing.
 type: docs
-weight: 44
+weight: 45
 url: /java/com.aspose.psd/filestreamcontainer/
 ---
 

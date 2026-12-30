@@ -3,7 +3,7 @@ title: RdOptimizationError
 second_title: Aspose.PSD for Java API Reference
 description: RD optimization error exception class
 type: docs
-weight: 21
+weight: 22
 url: /java/com.aspose.psd.coreexceptions/rdoptimizationerror/
 ---
 

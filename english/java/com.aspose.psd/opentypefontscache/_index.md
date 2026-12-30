@@ -3,7 +3,7 @@ title: OpenTypeFontsCache
 second_title: Aspose.PSD for Java API Reference
 description: OpenTypeInfoCacheProcessor
 type: docs
-weight: 75
+weight: 76
 url: /java/com.aspose.psd/opentypefontscache/
 ---
 

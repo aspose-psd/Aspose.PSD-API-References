@@ -3,7 +3,7 @@ title: StreamReadException
 second_title: Aspose.PSD for Java API Reference
 description: The stream reading exception.
 type: docs
-weight: 22
+weight: 23
 url: /java/com.aspose.psd.coreexceptions/streamreadexception/
 ---
 

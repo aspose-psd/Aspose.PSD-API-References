@@ -3,7 +3,7 @@ title: CustomLineCap
 second_title: Aspose.PSD for Java API Reference
 description: Encapsulates a custom user-defined line cap.
 type: docs
-weight: 34
+weight: 35
 url: /java/com.aspose.psd/customlinecap/
 ---
 

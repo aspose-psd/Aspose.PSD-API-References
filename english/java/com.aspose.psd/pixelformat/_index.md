@@ -3,7 +3,7 @@ title: PixelFormat
 second_title: Aspose.PSD for Java API Reference
 description: The pixel data format actual meaning.
 type: docs
-weight: 81
+weight: 82
 url: /java/com.aspose.psd/pixelformat/
 ---
 

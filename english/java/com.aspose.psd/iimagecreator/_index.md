@@ -3,7 +3,7 @@ title: IImageCreator
 second_title: Aspose.PSD for Java API Reference
 description: The image creator.
 type: docs
-weight: 116
+weight: 117
 url: /java/com.aspose.psd/iimagecreator/
 ---
 ```

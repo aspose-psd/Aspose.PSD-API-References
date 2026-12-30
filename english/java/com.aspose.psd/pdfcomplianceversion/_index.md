@@ -3,7 +3,7 @@ title: PdfComplianceVersion
 second_title: Aspose.PSD for Java API Reference
 description: Specifies the PDF compliance level to output file.
 type: docs
-weight: 76
+weight: 77
 url: /java/com.aspose.psd/pdfcomplianceversion/
 ---
 

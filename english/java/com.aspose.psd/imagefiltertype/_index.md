@@ -3,7 +3,7 @@ title: ImageFilterType
 second_title: Aspose.PSD for Java API Reference
 description: Image filters to use
 type: docs
-weight: 58
+weight: 59
 url: /java/com.aspose.psd/imagefiltertype/
 ---
 

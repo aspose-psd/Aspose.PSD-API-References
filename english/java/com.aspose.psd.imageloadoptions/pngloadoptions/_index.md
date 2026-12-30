@@ -30,6 +30,7 @@ The png load options.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getBufferSizeHint()](#getBufferSizeHint--) | Gets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [getCancelToken()](#getCancelToken--) | Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel load operations. |
 | [getClass()](#getClass--) |  |
 | [getDataBackgroundColor()](#getDataBackgroundColor--) | Gets the  Image  background  Color . |
 | [getDataRecoveryMode()](#getDataRecoveryMode--) | Gets the data recovery mode. |
@@ -42,6 +43,7 @@ The png load options.
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [setBufferSizeHint(int value)](#setBufferSizeHint-int-) | Sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [setCancelToken(CancelToken value)](#setCancelToken-com.aspose.psd.CancelToken-) | Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel load operations. |
 | [setDataBackgroundColor(Color value)](#setDataBackgroundColor-com.aspose.psd.Color-) | Sets the  Image  background  Color . |
 | [setDataRecoveryMode(int value)](#setDataRecoveryMode-int-) | Sets the data recovery mode. |
 | [setIgnoreAfterLoad_internalized(boolean value)](#setIgnoreAfterLoad-internalized-boolean-) | Sets a value indicating whether [ignore after load]. |
@@ -97,6 +99,16 @@ Value: The buffer size hint, in megabytes. Non-positive value means no memory li
 
 **Returns:**
 int - the buffer size hint which is defined max allowed size for all internal buffers.
+### getCancelToken() {#getCancelToken--}
+```
+public final CancelToken getCancelToken()
+```
+
+
+Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel load operations. This token is not serialized.
+
+**Returns:**
+[CancelToken](../../com.aspose.psd/canceltoken)
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -221,6 +233,19 @@ Value: The buffer size hint, in megabytes. Non-positive value means no memory li
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int | the buffer size hint which is defined max allowed size for all internal buffers. |
+
+### setCancelToken(CancelToken value) {#setCancelToken-com.aspose.psd.CancelToken-}
+```
+public final void setCancelToken(CancelToken value)
+```
+
+
+Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel load operations. This token is not serialized.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [CancelToken](../../com.aspose.psd/canceltoken) |  |
 
 ### setDataBackgroundColor(Color value) {#setDataBackgroundColor-com.aspose.psd.Color-}
 ```

@@ -3,7 +3,7 @@ title: WarpMode
 second_title: Aspose.PSD for Java API Reference
 description: Specifies the type of warp transformation applied.
 type: docs
-weight: 112
+weight: 113
 url: /java/com.aspose.psd/warpmode/
 ---
 

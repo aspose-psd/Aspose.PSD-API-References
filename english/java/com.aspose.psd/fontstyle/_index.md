@@ -3,7 +3,7 @@ title: FontStyle
 second_title: Aspose.PSD for Java API Reference
 description: Specifies style information applied to text.
 type: docs
-weight: 48
+weight: 49
 url: /java/com.aspose.psd/fontstyle/
 ---
 

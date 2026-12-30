@@ -3,7 +3,7 @@ title: ImageResizeSettings
 second_title: Aspose.PSD for Java API Reference
 description: Image resize settings class
 type: docs
-weight: 61
+weight: 62
 url: /java/com.aspose.psd/imageresizesettings/
 ---
 

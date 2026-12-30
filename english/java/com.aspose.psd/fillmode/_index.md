@@ -3,7 +3,7 @@ title: FillMode
 second_title: Aspose.PSD for Java API Reference
 description: Specifies how the interior of a closed path is filled.
 type: docs
-weight: 45
+weight: 46
 url: /java/com.aspose.psd/fillmode/
 ---
 

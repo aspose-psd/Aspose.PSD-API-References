@@ -3,7 +3,7 @@ title: ImageCreatorsRegistry
 second_title: Aspose.PSD for Java API Reference
 description: Represents the image creators registry.
 type: docs
-weight: 56
+weight: 57
 url: /java/com.aspose.psd/imagecreatorsregistry/
 ---
 

@@ -3,7 +3,7 @@ title: Color
 second_title: Aspose.PSD for Java API Reference
 description: The color of the pixel.
 type: docs
-weight: 19
+weight: 20
 url: /java/com.aspose.psd/color/
 ---
 

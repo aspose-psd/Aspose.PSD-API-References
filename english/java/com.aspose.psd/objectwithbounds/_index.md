@@ -3,7 +3,7 @@ title: ObjectWithBounds
 second_title: Aspose.PSD for Java API Reference
 description: The object having bounds.
 type: docs
-weight: 74
+weight: 75
 url: /java/com.aspose.psd/objectwithbounds/
 ---
 

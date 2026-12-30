@@ -3,7 +3,7 @@ title: IPartialPixelLoader
 second_title: Aspose.PSD for Java API Reference
 description: Conforms to the pixels loaded partially.
 type: docs
-weight: 130
+weight: 131
 url: /java/com.aspose.psd/ipartialpixelloader/
 ---
 ```

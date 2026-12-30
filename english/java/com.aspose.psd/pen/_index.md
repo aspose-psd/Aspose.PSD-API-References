@@ -3,7 +3,7 @@ title: Pen
 second_title: Aspose.PSD for Java API Reference
 description: Defines an object used to draw lines curves and figures.
 type: docs
-weight: 77
+weight: 78
 url: /java/com.aspose.psd/pen/
 ---
 

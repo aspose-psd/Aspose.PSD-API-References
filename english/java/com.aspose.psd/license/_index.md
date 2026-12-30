@@ -3,7 +3,7 @@ title: License
 second_title: Aspose.PSD for Java API Reference
 description: Provides methods to license the component.
 type: docs
-weight: 65
+weight: 66
 url: /java/com.aspose.psd/license/
 ---
 

@@ -3,7 +3,7 @@ title: Image
 second_title: Aspose.PSD for Java API Reference
 description: The image is the base class for all type of images.
 type: docs
-weight: 54
+weight: 55
 url: /java/com.aspose.psd/image/
 ---
 

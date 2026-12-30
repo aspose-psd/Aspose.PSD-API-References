@@ -3,7 +3,7 @@ title: Matrix
 second_title: Aspose.PSD for Java API Reference
 description: Replaces the GDI Matrix.
 type: docs
-weight: 69
+weight: 70
 url: /java/com.aspose.psd/matrix/
 ---
 

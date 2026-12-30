@@ -3,7 +3,7 @@ title: ColorCompareMethod
 second_title: Aspose.PSD for Java API Reference
 description: Color comparison method to adjust to nearest neighbor
 type: docs
-weight: 23
+weight: 24
 url: /java/com.aspose.psd/colorcomparemethod/
 ---
 

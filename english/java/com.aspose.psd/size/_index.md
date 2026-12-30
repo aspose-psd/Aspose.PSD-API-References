@@ -3,7 +3,7 @@ title: Size
 second_title: Aspose.PSD for Java API Reference
 description: Represents size.
 type: docs
-weight: 98
+weight: 99
 url: /java/com.aspose.psd/size/
 ---
 

@@ -3,7 +3,7 @@ title: LineCap
 second_title: Aspose.PSD for Java API Reference
 description: Specifies the available cap styles with which a Pen object can end a line.
 type: docs
-weight: 66
+weight: 67
 url: /java/com.aspose.psd/linecap/
 ---
 

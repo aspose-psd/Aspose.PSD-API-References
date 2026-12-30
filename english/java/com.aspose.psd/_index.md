@@ -21,6 +21,7 @@ The package is the core for nested packages and the most basic objects used for 
 | [BuildVersionInfo](../com.aspose.psd/buildversioninfo) | Contains the current build version information. |
 | [Cache](../com.aspose.psd/cache) | Contains cache settings. |
 | [CacheType](../com.aspose.psd/cachetype) | Specifies the cache type to use. |
+| [CancelToken](../com.aspose.psd/canceltoken) | A lightweight cancellation token implementation used throughout the library. |
 | [CharacterSet](../com.aspose.psd/characterset) | Represents the character set used. |
 | [CmykColor](../com.aspose.psd/cmykcolor) | The CMYK color of pixel. |
 | [CmykColorHelper](../com.aspose.psd/cmykcolorhelper) | Helper methods to work with CMYK color presented as a signed 32-bit integer value. |

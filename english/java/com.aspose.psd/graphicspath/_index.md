@@ -3,7 +3,7 @@ title: GraphicsPath
 second_title: Aspose.PSD for Java API Reference
 description: Represents a series of connected lines and curves.
 type: docs
-weight: 50
+weight: 51
 url: /java/com.aspose.psd/graphicspath/
 ---
 

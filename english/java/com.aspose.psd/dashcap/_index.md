@@ -3,7 +3,7 @@ title: DashCap
 second_title: Aspose.PSD for Java API Reference
 description: Specifies the type of graphic shape to use on both ends of each dash in a dashed line.
 type: docs
-weight: 35
+weight: 36
 url: /java/com.aspose.psd/dashcap/
 ---
 

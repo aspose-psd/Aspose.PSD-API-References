@@ -3,7 +3,7 @@ title: IOrderedShape
 second_title: Aspose.PSD for Java API Reference
 description: Represents an ordered shape.
 type: docs
-weight: 127
+weight: 128
 url: /java/com.aspose.psd/iorderedshape/
 ---
 ```

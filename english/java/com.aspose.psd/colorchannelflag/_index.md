@@ -3,7 +3,7 @@ title: ColorChannelFlag
 second_title: Aspose.PSD for Java API Reference
 description: Specifies individual channels in the CMYK cyan magenta yellow black color space.
 type: docs
-weight: 22
+weight: 23
 url: /java/com.aspose.psd/colorchannelflag/
 ---
 

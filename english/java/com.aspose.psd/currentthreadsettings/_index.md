@@ -3,7 +3,7 @@ title: CurrentThreadSettings
 second_title: Aspose.PSD for Java API Reference
 description: Auxiliary class that allows to define default Locale for current thread
 type: docs
-weight: 33
+weight: 34
 url: /java/com.aspose.psd/currentthreadsettings/
 ---
 

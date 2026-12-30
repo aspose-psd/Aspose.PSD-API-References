@@ -3,7 +3,7 @@ title: ColorPaletteHelper
 second_title: Aspose.PSD for Java API Reference
 description: Helper class for color palettes manipulation.
 type: docs
-weight: 28
+weight: 29
 url: /java/com.aspose.psd/colorpalettehelper/
 ---
 

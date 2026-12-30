@@ -3,7 +3,7 @@ title: MatrixOrder
 second_title: Aspose.PSD for Java API Reference
 description: Specifies the order for matrix transform operations.
 type: docs
-weight: 70
+weight: 71
 url: /java/com.aspose.psd/matrixorder/
 ---
 

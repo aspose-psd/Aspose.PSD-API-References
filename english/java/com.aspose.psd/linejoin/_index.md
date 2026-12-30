@@ -3,7 +3,7 @@ title: LineJoin
 second_title: Aspose.PSD for Java API Reference
 description: Specifies how to join consecutive line or curve segments in a figure subpath contained in a GraphicsPath object.
 type: docs
-weight: 67
+weight: 68
 url: /java/com.aspose.psd/linejoin/
 ---
 

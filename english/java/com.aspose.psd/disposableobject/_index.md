@@ -3,7 +3,7 @@ title: DisposableObject
 second_title: Aspose.PSD for Java API Reference
 description: Represents disposable object.
 type: docs
-weight: 39
+weight: 40
 url: /java/com.aspose.psd/disposableobject/
 ---
 

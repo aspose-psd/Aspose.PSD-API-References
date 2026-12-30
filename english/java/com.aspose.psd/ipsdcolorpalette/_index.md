@@ -3,7 +3,7 @@ title: IPsdColorPalette
 second_title: Aspose.PSD for Java API Reference
 description: The pasd color palette
 type: docs
-weight: 132
+weight: 133
 url: /java/com.aspose.psd/ipsdcolorpalette/
 ---
 

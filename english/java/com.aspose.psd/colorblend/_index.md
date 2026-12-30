@@ -3,7 +3,7 @@ title: ColorBlend
 second_title: Aspose.PSD for Java API Reference
 description: Defines arrays of colors and positions used for interpolating color blending in a multicolor gradient.
 type: docs
-weight: 21
+weight: 22
 url: /java/com.aspose.psd/colorblend/
 ---
 

@@ -3,7 +3,7 @@ title: IPartialRawDataLoader
 second_title: Aspose.PSD for Java API Reference
 description: The partial data loader.
 type: docs
-weight: 131
+weight: 132
 url: /java/com.aspose.psd/ipartialrawdataloader/
 ---
 ```

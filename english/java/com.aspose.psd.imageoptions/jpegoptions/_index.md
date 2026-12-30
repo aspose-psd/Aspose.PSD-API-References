@@ -32,6 +32,7 @@ The jpeg file format create options.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getBitsPerChannel()](#getBitsPerChannel--) | Gets bits per channel for lossless jpeg image. |
 | [getBufferSizeHint()](#getBufferSizeHint--) | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [getCancelToken()](#getCancelToken--) | Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. |
 | [getClass()](#getClass--) |  |
 | [getCmykColorProfile()](#getCmykColorProfile--) | The destination CMYK color profile for CMYK jpeg images. |
 | [getColorType()](#getColorType--) | Gets the color type for jpeg image. |
@@ -68,6 +69,7 @@ The jpeg file format create options.
 | [notifyAll()](#notifyAll--) |  |
 | [setBitsPerChannel(byte value)](#setBitsPerChannel-byte-) | Sets bits per channel for lossless jpeg image. |
 | [setBufferSizeHint(int value)](#setBufferSizeHint-int-) | Gets or sets the buffer size hint which is defined max allowed size for all internal buffers. |
+| [setCancelToken(CancelToken value)](#setCancelToken-com.aspose.psd.CancelToken-) | Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. |
 | [setCmykColorProfile(StreamSource value)](#setCmykColorProfile-com.aspose.psd.sources.StreamSource-) | The destination CMYK color profile for CMYK jpeg images. |
 | [setColorType(int value)](#setColorType-int-) | Sets the color type for jpeg image. |
 | [setComment(String value)](#setComment-java.lang.String-) | Sets the jpeg file comment. |
@@ -204,6 +206,16 @@ Value: The buffer size hint, in megabytes. Non-positive value means no memory li
 
 **Returns:**
 int
+### getCancelToken() {#getCancelToken--}
+```
+public final CancelToken getCancelToken()
+```
+
+
+Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. This token is not serialized.
+
+**Returns:**
+[CancelToken](../../com.aspose.psd/canceltoken)
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -577,6 +589,19 @@ Value: The buffer size hint, in megabytes. Non-positive value means no memory li
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int |  |
+
+### setCancelToken(CancelToken value) {#setCancelToken-com.aspose.psd.CancelToken-}
+```
+public final void setCancelToken(CancelToken value)
+```
+
+
+Gets or sets the  CancelToken ([.getCancelToken](../../null/\#getCancelToken)/[.setCancelToken(CancelToken)](../../null/\#setCancelToken-CancelToken-)) used to cancel image creation operations. This token is not serialized.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [CancelToken](../../com.aspose.psd/canceltoken) |  |
 
 ### setCmykColorProfile(StreamSource value) {#setCmykColorProfile-com.aspose.psd.sources.StreamSource-}
 ```

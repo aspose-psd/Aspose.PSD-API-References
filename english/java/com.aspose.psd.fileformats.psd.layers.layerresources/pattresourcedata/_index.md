@@ -30,6 +30,7 @@ The class to store the pattern data for [PattResource](../../com.aspose.psd.file
 | [getDefaultPattern_internalized()](#getDefaultPattern-internalized--) | Creates the default pattern data. |
 | [getHeight()](#getHeight--) | Gets the height. |
 | [getImageMode()](#getImageMode--) | Gets the image mode. |
+| [getIndexColorTable_internalized()](#getIndexColorTable-internalized--) | Gets or sets the index color table. |
 | [getLength()](#getLength--) | Gets the length of the pattern. |
 | [getName()](#getName--) | Gets or sets the name. |
 | [getPatternData()](#getPatternData--) | Gets the pattern data. |
@@ -142,6 +143,16 @@ Value: The image mode.
 
 **Returns:**
 short
+### getIndexColorTable_internalized() {#getIndexColorTable-internalized--}
+```
+public final byte[] getIndexColorTable_internalized()
+```
+
+
+Gets or sets the index color table.
+
+**Returns:**
+byte[]
 ### getLength() {#getLength--}
 ```
 public final int getLength()

@@ -3,7 +3,7 @@ title: IPartialArgb64PixelLoader
 second_title: Aspose.PSD for Java API Reference
 description: The 64-bit ARGB pixels loader.
 type: docs
-weight: 129
+weight: 130
 url: /java/com.aspose.psd/ipartialargb64pixelloader/
 ---
 

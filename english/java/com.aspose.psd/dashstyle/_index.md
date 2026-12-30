@@ -3,7 +3,7 @@ title: DashStyle
 second_title: Aspose.PSD for Java API Reference
 description: Specifies the style of dashed lines drawn with a Pen object.
 type: docs
-weight: 36
+weight: 37
 url: /java/com.aspose.psd/dashstyle/
 ---
 
